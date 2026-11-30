@@ -3,7 +3,7 @@
 import { gefaltet } from "./data.js";
 
 const SVGNS = "http://www.w3.org/2000/svg";
-const GAP = 2;
+const GAP = 3;
 
 /** Squarified-Layout (Bruls, Huizing, van Wijk 2000). items: [{flaeche}], gibt Rechtecke zurück. */
 export function squarify(items, x, y, w, h) {
@@ -114,28 +114,30 @@ export function renderTreemap(container, knoten, opts) {
     const x = r.x + GAP / 2, y = r.y + GAP / 2, w = Math.max(0, r.w - GAP), h = Math.max(0, r.h - GAP);
     if (w < 1 || h < 1) continue;
     const g = el("g", { class: "tm-kachel" + (k.synthetisch ? " tm-rest" : "") + (k.kinder.length ? " tm-offen" : ""), role: "listitem", tabindex: 0 }, svg);
-    g.setAttribute("aria-label", `${k.name}: ${opts.wertText(k)}`);
-    el("rect", { x, y, width: w, height: h, rx: 4, class: "tm-flaeche" }, g);
+    g.setAttribute("aria-label", `${opts.label ? opts.label(k) : k.name}: ${opts.wertText(k)}${k.kinder.length ? ", hat Unterpunkte" : ""}`);
+    if (opts.ausgewaehlt && k.id === opts.ausgewaehlt) g.classList.add("tm-gewaehlt");
+    el("rect", { x, y, width: w, height: h, rx: Math.min(6, w / 4, h / 4), class: "tm-flaeche" }, g);
     // feine Unterteilung (zweite Ebene)
     const enkel = k.kinder.length > 1 ? gefaltet(k) : [];
     if (enkel.length > 1 && w > 40 && h > 40) {
       const sub = squarify(enkel, x, y, w, h);
       for (const s of sub) {
         if (s.w < 3 || s.h < 3) continue;
-        el("rect", { x: s.x + 1, y: s.y + 1, width: Math.max(0, s.w - 2), height: Math.max(0, s.h - 2), rx: 2, class: "tm-sub" }, g);
+        el("rect", { x: s.x + 0.5, y: s.y + 0.5, width: Math.max(0, s.w - 1), height: Math.max(0, s.h - 1), class: "tm-sub" }, g);
       }
     }
     // Beschriftung: Name (bis 3 Zeilen) + Wert, nur wenn es passt
-    const pad = 8;
-    const px = w > 220 && h > 110 ? 15 : w > 110 && h > 60 ? 13 : 12;
+    const pad = 10;
+    const px = w > 220 && h > 110 ? 15 : w > 110 && h > 60 ? 13.5 : 12;
+    const name = opts.label ? opts.label(k) : k.name;
     const innen = w - 2 * pad;
     if (innen > 34 && h > px * 2 + 10) {
       const maxZ = Math.max(1, Math.min(3, Math.floor((h - 2 * pad - px * 1.3) / (px * 1.25))));
-      const zeilen = umbrechen(k.name, innen, px, maxZ, 600);
+      let zeilen = umbrechen(name, innen, px, maxZ, 600);
+      if (zeilen.length && zeilen[0].replace("…", "").length < 7 && zeilen[0].endsWith("…")) zeilen = []; // keine Wortfetzen
       const wert = opts.wertText(k);
       const passtWert = textBreite(wert, px - 1) <= innen;
       if (zeilen.length) {
-        const plate = el("rect", { class: "tm-plate", x: x + pad - 4, y: y + pad - 3, rx: 3 }, g);
         const t = el("text", { x: x + pad, y: y + pad + px * 0.9, class: "tm-label" }, g);
         t.style.fontSize = px + "px";
         zeilen.forEach((z, i) => {
@@ -147,13 +149,6 @@ export function renderTreemap(container, knoten, opts) {
           ts.style.fontSize = px - 1 + "px";
           ts.textContent = wert;
         }
-        // halbtransparente Unterlage, damit die Schrift auf der Unterteilung lesbar bleibt
-        try {
-          const bb = t.getBBox();
-          plate.setAttribute("width", bb.width + 8);
-          plate.setAttribute("height", bb.height + 6);
-          plate.setAttribute("y", bb.y - 3);
-        } catch { plate.remove(); }
       }
     }
     const open = () => opts.onOpen(k);

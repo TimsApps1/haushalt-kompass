@@ -18,13 +18,14 @@
     <div class="marke">
       <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="16" height="28" rx="3"/><rect x="20" y="2" width="10" height="16" rx="3"/><rect x="20" y="20" width="10" height="10" rx="3"/></svg>
       <span>Haushalt-Kompass</span>
-      <span id="stand" class="stand"></span>
+      <button id="zahnrad" class="zahnrad" type="button" aria-label="Einstellungen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg></button>
     </div>
     <nav id="tabs" class="tabs" aria-label="Bereiche"></nav>
   </header>
   <main id="app" aria-live="polite"><p class="leer">Lade Daten …</p></main>
   <footer class="fuss">
-    Amtliche Daten: Bundesministerium der Finanzen, Finanzministerien der Länder, Stadt Iserlohn, Statistische Ämter. Einzelnachweise im Bereich „Quellen“. KI-Texte sind gekennzeichnet.
+    <p><a href="#tab=quellen" id="begriffe-link">Begriffe erklärt</a> · <span id="stand"></span></p>
+    <p>Amtliche Daten: Bundesministerium der Finanzen, Finanzministerien der Länder, Stadt Iserlohn, Statistische Ämter. Einzelnachweise im Bereich „Quellen“. KI-Texte sind gekennzeichnet.</p>
   </footer>
   <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
   <div id="meldung" class="meldung" role="status" hidden></div>

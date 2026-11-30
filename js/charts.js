@@ -30,14 +30,14 @@ export function rangliste(container, items, { onClick, onHover, max } = {}) {
   const top = Math.max(...pos.map((i) => i.wert), 1);
   const zeigen = max ? items.slice(0, max) : items;
   for (const it of zeigen) {
-    const li = h("li", "rang-zeile" + (it.klickbar ? " klickbar" : "") + (it.wert < 0 ? " negativ" : ""));
+    const li = h("li", "rang-zeile" + (it.klickbar ? " klickbar" : "") + (it.wert < 0 ? " negativ" : "") + (it.aktiv ? " aktiv" : ""));
     const kopf = h("div", "rang-kopf");
-    const name = h("span", "rang-name", it.name);
     const wert = h("span", "rang-wert", it.text);
-    kopf.append(name, wert);
+    if (it.anteil) wert.appendChild(h("span", "rang-anteil", it.anteil));
+    kopf.append(h("span", "rang-name", it.name), wert);
     const spur = h("div", "rang-spur");
     const bar = h("div", "rang-balken");
-    bar.style.width = it.wert > 0 ? Math.max(0.4, (it.wert / top) * 100) + "%" : "0";
+    bar.style.width = it.wert > 0 ? Math.max(0.6, (it.wert / top) * 100) + "%" : "0";
     spur.appendChild(bar);
     li.append(kopf, spur);
     if (it.sub) li.appendChild(h("div", "rang-sub", it.sub));
@@ -55,7 +55,7 @@ export function rangliste(container, items, { onClick, onHover, max } = {}) {
   }
   container.appendChild(list);
   if (max && items.length > max) {
-    const mehr = h("button", "knopf leise", `Alle ${items.length} Posten zeigen`);
+    const mehr = h("button", "knopf leise mehr-zeigen", `Alle ${items.length} Posten zeigen`);
     mehr.addEventListener("click", () => rangliste(container, items, { onClick, onHover }));
     container.appendChild(mehr);
   }
@@ -152,7 +152,7 @@ export function segmentbalken(container, teile, { skala, text, titel, onHover, o
   let zeigen = pos;
   if (pos.length > 6) {
     const rest = pos.slice(5);
-    zeigen = [...pos.slice(0, 5), { name: `Sonstige (${rest.length})`, wert: rest.reduce((s, t) => s + t.wert, 0), sonstige: rest, farbe: "var(--rest)" }];
+    zeigen = [...pos.slice(0, 5), { name: `Übrige (${rest.length})`, wert: rest.reduce((s, t) => s + t.wert, 0), sonstige: rest, farbe: "var(--rest)" }];
   }
   const summe = zeigen.reduce((s, t) => s + t.wert, 0);
   const wrap = h("figure", "segment-fig");
@@ -164,7 +164,7 @@ export function segmentbalken(container, teile, { skala, text, titel, onHover, o
     s.style.flex = `${t.wert} 0 0`;
     const farbe = t.farbe || SERIEN[i];
     s.style.background = farbe;
-    s.dataset.dunkel = farbe === SERIEN[3] || farbe === "var(--rest)" ? "1" : "";
+    s.dataset.dunkel = t.dunkel || t.sonstige || farbe === SERIEN[3] || farbe === "var(--rest)" ? "1" : "";
     const anteil = (t.wert / summe) * 100;
     s.setAttribute("aria-label", `${t.name}: ${text(t.wert)} (${anteil.toFixed(1).replace(".", ",")} %)`);
     s.tabIndex = 0;
@@ -179,7 +179,13 @@ export function segmentbalken(container, teile, { skala, text, titel, onHover, o
     bar.appendChild(s);
   });
   wrap.appendChild(bar);
-  wrap.appendChild(legende(zeigen.map((t, i) => ({ name: `${t.name} · ${text(t.wert)}`, farbe: t.farbe || SERIEN[i] }))));
+  const leg = h("ul", "seg-legende");
+  zeigen.forEach((t, i) => {
+    const sw = h("span", "leg-feld");
+    sw.style.setProperty("--c", t.farbe || SERIEN[i]);
+    leg.appendChild(h("li", null)).append(sw, h("span", "seg-name", t.name), h("span", "seg-wert", text(t.wert)));
+  });
+  wrap.appendChild(leg);
   container.appendChild(wrap);
   // Beschriftung nur, wenn sie in den Block passt
   requestAnimationFrame(() => bar.querySelectorAll(".seg").forEach((s) => {
@@ -203,13 +209,13 @@ export function gruppenbalken(container, zeilen, reihen, { onHover } = {}) {
     for (const w of z.werte) {
       const r = reihen[w.reihe];
       const zeile = h("div", "gruppe-zeile");
+      zeile.setAttribute("aria-label", `${r.name}: ${w.text}`);
       const spur = h("div", "rang-spur");
       const bar = h("div", "rang-balken");
-      bar.style.width = w.wert > 0 ? Math.max(0.4, (w.wert / max) * 100) + "%" : "0";
+      bar.style.width = w.wert > 0 ? Math.max(0.6, (w.wert / max) * 100) + "%" : "0";
       bar.style.background = r.farbe;
       spur.appendChild(bar);
-      const label = h("span", "gruppe-wert", `${r.name}: ${w.text}`);
-      zeile.append(spur, label);
+      zeile.append(h("span", "gruppe-kurz", r.kurz || r.name), spur, h("span", "gruppe-wert", w.text));
       if (onHover) {
         zeile.addEventListener("pointerenter", (e) => onHover({ ...w, zeile: z.name, reihe: r.name }, e));
         zeile.addEventListener("pointerleave", () => onHover(null));
@@ -218,7 +224,7 @@ export function gruppenbalken(container, zeilen, reihen, { onHover } = {}) {
     }
     list.appendChild(block);
   }
-  container.appendChild(legende(reihen.map((r) => ({ name: r.name, farbe: r.farbe }))));
+  container.appendChild(legende(reihen.map((r) => ({ name: r.kurz && r.kurz !== r.name ? `${r.kurz} = ${r.name}` : r.name, farbe: r.farbe }))));
   container.appendChild(list);
 }
 
