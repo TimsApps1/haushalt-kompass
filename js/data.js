@@ -195,14 +195,14 @@ const SYNONYME = {
   bafög: ["ausbildungsförderung"], ausbildungsförderung: ["bafög"], autobahn: ["fernstraße", "autobahn"], autobahnen: ["fernstraße"],
   bundeswehr: ["verteidigung", "streitkräfte", "bundeswehr"], militär: ["verteidigung", "streitkräfte"], rente: ["rentenversicherung", "rente"],
   bürgergeld: ["grundsicherung für arbeitsuchende", "bürgergeld"], grundsicherung: ["grundsicherung", "bürgergeld"], hartz: ["grundsicherung"],
-  bahn: ["eisenbahn", "schiene"], zug: ["eisenbahn"], schule: ["schul"], kita: ["kindertages", "kinderbetreuung"], polizei: ["polizei", "bundespolizei"],
+  bahn: ["eisenbahn", "schiene"], zug: ["eisenbahn"], schule: ["schul"], kita: ["kindertages", "kinderbetreuung", "tageseinrichtungen für kinder"], kitas: ["kindertages", "kinderbetreuung", "tageseinrichtungen für kinder"], kindergarten: ["kindertages", "tageseinrichtungen für kinder"], polizei: ["polizei", "bundespolizei"],
   zinsen: ["zinsen", "zinsausgaben"], schulden: ["schulden", "kredit", "zinsen"], ukraine: ["ukraine"], klima: ["klima"], wohngeld: ["wohngeld"],
 };
 function passt(text, wort) {
   return text.includes(wort) || (SYNONYME[wort] || []).some((s) => text.includes(s));
 }
 export function suche(ds, sicht, pl, q, max = 60) {
-  const w = q.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const w = q.toLowerCase().trim().split(/\s+/).filter((x) => x.length > 2 || /\d/.test(x));
   if (!w.length) return [];
   const treffer = [];
   for (const ea of ["A", "E"]) {

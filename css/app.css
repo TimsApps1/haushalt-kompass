@@ -98,6 +98,16 @@ main.laedt > * { opacity: .6; transition: opacity .2s; }
 /* Einstieg */
 .einstieg { position: relative; padding: 20px 56px 20px 20px; margin-bottom: 16px; background: linear-gradient(135deg, var(--accent-soft), var(--surface) 70%); }
 .einstieg h2 { font-size: 22px; }
+.einstieg.klein { padding: 12px 56px 12px 20px; background: var(--surface); }
+.einstieg.klein > summary { color: var(--accent); font-weight: 650; margin: 0; }
+.einstieg.klein[open] { padding-bottom: 20px; }
+.einstieg.klein[open] > summary { margin-bottom: 10px; }
+.filter-klapp { padding: 0; }
+.filter-klapp > summary { list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 14px; margin: 0; color: var(--ink); font-weight: 600; }
+.filter-klapp > summary::-webkit-details-marker { display: none; }
+.filter-kurz { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.filter-aendern { color: var(--accent); font-size: 14px; flex: none; }
+.filter-klapp > div { padding: 0 14px 14px; }
 .einstieg p { color: var(--ink-2); max-width: 720px; }
 .einstieg-knoepfe { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .x { position: absolute; top: 12px; right: 12px; width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--surface-2); color: var(--ink-2); font-size: 22px; line-height: 1; cursor: pointer; display: grid; place-items: center; }
@@ -176,7 +186,10 @@ select:hover, input:hover { border-color: var(--ink-2); }
 /* Hauptbereich */
 .layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 20px; align-items: start; }
 @media (min-width: 901px) { .detail.klebt { position: sticky; top: 112px; } }
-@media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .kopfbereich { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .layout { grid-template-columns: minmax(0, 1fr); } .kopfbereich { grid-template-columns: minmax(0, 1fr); } }
+.layout > *, .kopfbereich > *, .karte-kopf > *, .krumen, .kette { min-width: 0; }
+h1, h2, h3 { overflow-wrap: anywhere; }
+.zurueck-knopf { display: block; }
 .haupt-karte { scroll-margin-top: 112px; }
 .detail { scroll-margin-top: 112px; }
 
@@ -361,7 +374,8 @@ details summary { cursor: pointer; color: var(--accent); margin: 10px 0; }
   .kette { flex-wrap: nowrap; overflow: hidden; white-space: nowrap; }
   .kette .mitte { display: none; }
   .kette .auslassung { display: inline; }
-  .kette .hier { overflow: hidden; text-overflow: ellipsis; }
+  .kette .hier { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+  .titel-summe { white-space: normal; display: block; margin-top: 2px; }
   .gruppe-zeile { grid-template-columns: 2.8em minmax(0, 1fr) 5.6em; gap: 8px; }
   .einstieg-knoepfe { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x mandatory; margin: 12px -48px 0 -16px; padding: 0 16px 4px; scrollbar-width: none; }
   .einstieg-knoepfe::-webkit-scrollbar { display: none; }

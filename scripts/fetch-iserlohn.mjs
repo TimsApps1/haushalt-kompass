@@ -101,7 +101,7 @@ for (const d of DOKUMENTE) {
     datensaetze.push({
       ordner: "kommunen", jahr: d.jahr, art: "soll", status: d.status, statusText: d.statusText, stand: r.stand, lizenz: "Amtliches Werk (§ 5 UrhG)",
       quellen: [quelle], dict: { ep: { ...PB }, kap, grp: dictGrp }, zeilen,
-      meta: { sichten: ["ressort", "art"], zeilenJeSicht: true, ressortName: "Produktbereiche", hinweis: "Kommunaler Haushalt in doppelter Buchführung: Erträge und Aufwendungen statt Einnahmen und Ausgaben. Investitionen stehen im Finanzplan und sind hier nicht enthalten." },
+      meta: { sichten: ["ressort", "art"], zeilenJeSicht: true, ressortName: "Produktbereiche", hinweis: "Städte rechnen etwas anders als Bund und Länder: Die Posten heißen Aufwendungen und Erträge. Investitionen, etwa ein Schulneubau, sind hier nicht enthalten." },
     });
   }
   // Rechnungsergebnis von vor zwei Jahren (Spalte 0)

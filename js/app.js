@@ -40,19 +40,32 @@ function kurzname(k) {
   if (!k) return null;
   if (k.art === "f1") return KURZ_F1[k.code] || null;
   if (k.art === "g1" && haushalt()?.art !== "kommune") return KURZ_G1[k.code] || null;
+  if (k.art === "ep") return ministeriumKurz(k.name);
   return null;
 }
 function anzeigeName(k) { return kurzname(k) || k.name; }
+/** Kürzerer Name für Kacheln: ohne Klammerzusätze und Abkürzungen wie „u. Ä.“. */
+function kachelName(k) {
+  const n = anzeigeName(k).replace(/\s*\([^)]*\)/g, "").replace(/\s*(u\. ?Ä\.|einschl\.|und dgl\.|dgl\.|usw\.)/g, "").replace(/\s+/g, " ").trim();
+  return n || anzeigeName(k);
+}
+function ministeriumKurz(n) {
+  if (/^(Bundes)?[Mm]inisterium des Innern/.test(n)) return "Inneres" + n.replace(/^(Bundes)?[Mm]inisterium des Innern/, "");
+  const m = /^(?:Bundesministerium|Ministerium|Senatsverwaltung) (?:für|der|des) (.+)$/.exec(n);
+  return m ? m[1].charAt(0).toUpperCase() + m[1].slice(1) : null;
+}
 const EINHEITEN = { eur: "Euro", pct: "Prozent", kopf: "pro Kopf", bip: "Anteil am BIP" };
 const ART_TEXT = { soll: "Plan (Soll)", ist: "Ausgegeben (Ist)" };
 const STATUS_TEXT = { beschlossen: "beschlossen", entwurf: "Entwurf", vorlaeufig: "vorläufig", abgeschlossen: "abgeschlossen" };
 
 // ---------- Zustand (steht auch in der Adresszeile, damit Links genau diese Ansicht öffnen) ----------
-const S = { tab: "haushalt", h: "bund", t: "kern", j: null, a: "soll", r: "A", s: "aufgabe", e: "eur", p: [], v: "kacheln", vg: null, f: null };
+const START = { tab: "haushalt", h: "bund", t: "kern", j: null, a: "soll", r: "A", s: "aufgabe", e: "eur", p: [], v: "kacheln", vg: null, f: null };
+const S = { ...START };
 let pushNaechstes = false;
 let scrollZiel = null; // "karte" | "detail" nach dem nächsten Zeichnen
 function ausHash() {
   const q = new URLSearchParams(location.hash.slice(1));
+  Object.assign(S, START, { p: [] });
   for (const k of Object.keys(S)) if (q.has(k)) S[k] = q.get(k);
   S.j = S.j ? +S.j : null;
   S.p = typeof S.p === "string" ? S.p.split(",").filter(Boolean) : S.p || [];
@@ -165,6 +178,7 @@ function renderTabs() {
 function info(text) {
   const knopf = h("button", { class: "info", type: "button", "aria-label": "Was heißt das?", "aria-expanded": "false" }, "i");
   const blase = h("span", { class: "info-text", role: "note", hidden: true }, text);
+  blase.addEventListener("click", (e) => { e.stopPropagation(); blase.hidden = true; knopf.setAttribute("aria-expanded", "false"); });
   knopf.addEventListener("click", (e) => {
     e.preventDefault(); e.stopPropagation();
     const auf = blase.hidden;
@@ -190,6 +204,7 @@ function schalter(label, wert, optionen, onchange, infoText) {
 }
 
 let mehrOffen = false;
+let filterOffen = false;
 function standardSicht(ds, r) {
   const hat = (x) => ds && D.sichtVerfuegbar(ds, x);
   if (r === "E" && hat("art")) return "art";
@@ -238,14 +253,25 @@ function filterzeile(ds) {
     h("summary", {}, geaendert ? `Mehr Einstellungen (${geaendert} geändert)` : "Mehr Einstellungen"), mehr);
   det.addEventListener("toggle", () => { mehrOffen = det.open; });
   leiste.append(z, det);
+  if (innerWidth < 600) {
+    const kurz = [hh.name, S.j, S.r === "AE" ? "Beides" : wort(S.r, hh)].join(" · ");
+    const klapp = h("details", { class: "filterleiste filter-klapp", open: filterOffen || null },
+      h("summary", {}, h("span", { class: "filter-kurz" }, kurz), h("span", { class: "filter-aendern" }, "ändern")));
+    klapp.addEventListener("toggle", () => { filterOffen = klapp.open; });
+    leiste.classList.remove("filterleiste");
+    klapp.append(leiste);
+    return klapp;
+  }
   return leiste;
 }
 
 // ---------- Ansicht „Haushalt“ ----------
 function einstieg() {
   if (settings.get("einstiegZu")) return null;
-  const geh = (ziel) => () => { Object.assign(S, { t: "kern", a: "soll", j: null, e: "eur", v: "kacheln", f: null }, ziel); navigiere("karte"); };
-  const box = h("section", { class: "einstieg", "aria-label": "So funktioniert es" });
+  const geh = (ziel) => () => { settings.set("einstiegGenutzt", true); Object.assign(S, { t: "kern", a: "soll", j: null, e: "eur", v: "kacheln", f: null }, ziel); navigiere("karte"); };
+  const klein = settings.get("einstiegGenutzt") || settings.get("kachelGetippt");
+  const box = h(klein ? "details" : "section", { class: "einstieg" + (klein ? " klein" : ""), "aria-label": "So funktioniert es" });
+  if (klein) box.append(h("summary", {}, "So funktioniert’s"));
   box.append(
     h("button", { class: "x", "aria-label": "Hinweis schließen", onclick: () => { settings.set("einstiegZu", true); box.remove(); } }, "×"),
     h("h2", {}, "Wofür gibt der Staat sein Geld aus?"),
@@ -407,13 +433,14 @@ function suchfeld(ds) {
   return box;
 }
 
+function kuerzen(t, n) { if (t.length <= n) return t; const c = t.slice(0, n); return c.slice(0, Math.max(c.lastIndexOf(" "), n - 8)) + " …"; }
 function brotkrumen(baum, knoten) {
   const pfad = D.pfadVon(knoten);
   const nav = h("nav", { class: "krumen", "aria-label": "Wo du gerade bist" });
   const geh = (p) => () => { S.p = p; S.f = null; navigiere("karte"); };
   if (pfad.length) {
     const eltern = pfad.length > 1 ? pfad[pfad.length - 2] : null;
-    nav.append(h("button", { class: "zurueck-knopf", onclick: geh(pfad.slice(0, -1).map((x) => x.id)) }, h("span", { "aria-hidden": "true" }, "← "), eltern ? `Zurück zu „${anzeigeName(eltern)}“` : "Zurück zur Übersicht"));
+    nav.append(h("button", { class: "zurueck-knopf", onclick: geh(pfad.slice(0, -1).map((x) => x.id)) }, h("span", { "aria-hidden": "true" }, "← "), eltern ? `Zurück zu „${kuerzen(kachelName(eltern), 30)}“` : "Zurück zur Übersicht"));
   }
   const kette = h("div", { class: "kette" });
   kette.append(h("button", { onclick: geh([]) }, `${haushalt().name}: ${wort(S.r)}`));
@@ -454,7 +481,7 @@ function zeichneDiagramm(flaeche, knoten, gesamt, ds, hh) {
   if (S.v === "kacheln") {
     const hoehe = breite < 600 ? Math.round(breite * 1.15) : Math.min(Math.max(320, breite * 0.62), Math.max(360, innerHeight * 0.62));
     renderTreemap(flaeche, knoten, {
-      breite, hoehe, wertText: wt, label: anzeigeName, ausgewaehlt: S.f,
+      breite, hoehe, wertText: wt, label: kachelName, ausgewaehlt: S.f,
       onOpen: oeffne,
       onHover: (k, ev, anker) => {
         if (!k) return zeigeTip(null);
@@ -653,6 +680,7 @@ function renderBeides(root, ds, hh) {
     kredite ? ` Kredite, Rücklagen und Investitionszuschüsse machen zusammen ${F.euro(kredite.wert)} aus.` : ""));
   karte.append(h("p", { class: "hinweis" }, "Tippe auf einen Abschnitt, um ihn im Detail zu öffnen. Beide Balken haben denselben Maßstab."));
   root.append(karte);
+  if (scrollZiel) { scrollZiel = null; requestAnimationFrame(() => karte.scrollIntoView({ behavior: "smooth", block: "start" })); }
 }
 
 // ---------- Bild teilen ----------
@@ -796,8 +824,8 @@ async function renderVerlauf() {
     const reihe = await zeitreihe(hh, S.t, def.sicht, r, def.id, S.e === "pct" ? "eur" : S.e);
     const name = def.name;
     const farbe = SERIEN[i];
-    if (reihe.ist.length) serien.push({ name: `${name} (Ist)`, farbe, punkte: reihe.ist });
-    if (reihe.soll.length) serien.push({ name: `${name} (Soll)`, farbe, gestrichelt: true, punkte: reihe.soll });
+    if (reihe.ist.length) serien.push({ name: `${name}: tatsächlich`, farbe, punkte: reihe.ist });
+    if (reihe.soll.length) serien.push({ name: `${name}: Plan`, farbe, gestrichelt: true, punkte: reihe.soll });
     for (const art of ["soll", "ist"]) for (const p of reihe[art]) {
       const zz = tabZeilen.get(p.x) || {};
       zz[`${name} ${art}`] = p.y;
@@ -808,7 +836,7 @@ async function renderVerlauf() {
   const zeichne = () => linien(diag, serien, { breite: diag.clientWidth || 600, hoehe: 340, yFormat: fmt, tooltip: verlaufTip, titel: "Zeitverlauf" });
   requestAnimationFrame(zeichne);
   beiGroesse(diag, zeichne);
-  karte.append(h("p", { class: "hinweis" }, "Durchgezogen: tatsächliche Zahlen (Ist). Gestrichelt: Plan (Soll). Die Ist-Zahlen eines Jahres gibt es erst einige Monate nach Jahresende."
+  karte.append(h("p", { class: "hinweis" }, "Durchgezogen: tatsächlich ausgegeben. Gestrichelt: Plan. Die tatsächlichen Zahlen eines Jahres gibt es erst einige Monate nach Jahresende."
     + (S.p.length ? "" : hh.art === "kommune" ? " Liegen die Aufwendungen über den Erträgen, hat die Stadt ein Defizit, das sie aus Rücklagen oder Krediten decken muss." : hatArt ? " Einnahmen insgesamt sind immer so hoch wie die Ausgaben, weil Kredite und Rücklagen als Einnahme zählen. Deshalb sind hier Steuern und Kredite einzeln gezeigt." : "")
     + (S.e === "eur" ? " Beträge sind nicht um die Inflation bereinigt." : "")));
   const spalten = [...new Set([...tabZeilen.values()].flatMap((o) => Object.keys(o)))].sort();

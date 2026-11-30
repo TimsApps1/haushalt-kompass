@@ -71,18 +71,16 @@ function umbrechen(text, breite, px, maxZeilen, weight) {
   if (z && zeilen.length < maxZeilen) zeilen.push(z);
   const alles = zeilen.join(" ").length >= text.length;
   if (!zeilen.length) return [];
+  // Ein Wort, das allein nicht passt: lieber keine Beschriftung als Wortfetzen
+  if (zeilen.some((l) => textBreite(l, px, weight) > breite)) return [];
   if (!alles) {
-    let last = zeilen[zeilen.length - 1];
-    while (last.length > 1 && textBreite(last + "…", px, weight) > breite) last = last.slice(0, -1);
-    zeilen[zeilen.length - 1] = last + "…";
+    // an der letzten Wortgrenze kürzen
+    const worte = zeilen[zeilen.length - 1].split(" ");
+    while (worte.length > 1 && textBreite(worte.join(" ") + " …", px, weight) > breite) worte.pop();
+    if (textBreite(worte.join(" ") + " …", px, weight) > breite) return zeilen.length > 1 ? [...zeilen.slice(0, -2), zeilen[zeilen.length - 2] + " …"] : [];
+    zeilen[zeilen.length - 1] = worte.join(" ").replace(/[,;:]$/, "") + " …";
   }
-  // einzelnes zu langes Wort
-  return zeilen.map((l) => {
-    if (textBreite(l, px, weight) <= breite) return l;
-    let s = l;
-    while (s.length > 1 && textBreite(s + "…", px, weight) > breite) s = s.slice(0, -1);
-    return s + "…";
-  }).filter((l) => l !== "…");
+  return zeilen;
 }
 
 function el(name, attrs = {}, parent) {
@@ -134,7 +132,6 @@ export function renderTreemap(container, knoten, opts) {
     if (innen > 34 && h > px * 2 + 10) {
       const maxZ = Math.max(1, Math.min(3, Math.floor((h - 2 * pad - px * 1.3) / (px * 1.25))));
       let zeilen = umbrechen(name, innen, px, maxZ, 600);
-      if (zeilen.length && zeilen[0].replace("…", "").length < 7 && zeilen[0].endsWith("…")) zeilen = []; // keine Wortfetzen
       const wert = opts.wertText(k);
       const passtWert = textBreite(wert, px - 1) <= innen;
       if (zeilen.length) {
