@@ -485,9 +485,13 @@ function renderBeides(root, ds, hh) {
   const karte = h("section", { class: "karte" });
   karte.append(h("div", { class: "karte-kopf" }, h("h2", {}, "Woher das Geld kommt und wohin es geht"), h("button", { class: "knopf", onclick: () => bildBeides(ds, hh, e, a) }, "Bild teilen")));
   const text = (v) => wertText(v, null, hh, ds.meta.jahr, true, S.e === "pct" ? "eur" : S.e);
+  // Farbe folgt dem Bereich: gleiche Codes in beiden Balken bekommen dieselbe Farbe
+  const farbIdx = new Map();
+  for (const k of [...e.kinder.slice(0, 5), ...a.kinder.slice(0, 5)]) if (!farbIdx.has(k.code) && farbIdx.size < 8) farbIdx.set(k.code, SERIEN[farbIdx.size]);
+  const teile = (b) => b.kinder.map((k) => ({ name: k.name, wert: k.wert, id: k.id, farbe: farbIdx.get(k.code) }));
   const hover = (t, ev, anteil, anker) => t ? zeigeTip(tipZeilen(F.euro(t.wert), t.name, `${F.prozent(anteil)} des Ganzen`), ev, anker) : zeigeTip(null);
-  segmentbalken(karte, e.kinder.map((k) => ({ name: k.name, wert: k.wert, id: k.id })), { skala, text, titel: `${wort("E", hh)}: ${F.euro(e.wert)}`, onHover: hover, onClick: (t) => { if (t.id) { S.r = "E"; S.s = sicht; S.p = [t.id]; render(); } } });
-  segmentbalken(karte, a.kinder.map((k) => ({ name: k.name, wert: k.wert, id: k.id })), { skala, text, titel: `${wort("A", hh)}: ${F.euro(a.wert)}`, onHover: hover, onClick: (t) => { if (t.id) { S.r = "A"; S.s = sicht; S.p = [t.id]; render(); } } });
+  segmentbalken(karte, teile(e), { skala, text, titel: `${wort("E", hh)}: ${F.euro(e.wert)}`, onHover: hover, onClick: (t) => { if (t.id) { S.r = "E"; S.s = sicht; S.p = [t.id]; render(); } } });
+  segmentbalken(karte, teile(a), { skala, text, titel: `${wort("A", hh)}: ${F.euro(a.wert)}`, onHover: hover, onClick: (t) => { if (t.id) { S.r = "A"; S.s = sicht; S.p = [t.id]; render(); } } });
   const saldo = e.wert - a.wert;
   const kredite = sicht === "art" && hh.art !== "kommune" ? e.kinder.find((k) => k.code === "3") : null;
   karte.append(h("p", { class: "hinweis" },

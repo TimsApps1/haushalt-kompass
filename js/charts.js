@@ -152,7 +152,7 @@ export function segmentbalken(container, teile, { skala, text, titel, onHover, o
   let zeigen = pos;
   if (pos.length > 6) {
     const rest = pos.slice(5);
-    zeigen = [...pos.slice(0, 5), { name: `Sonstige (${rest.length})`, wert: rest.reduce((s, t) => s + t.wert, 0), sonstige: rest }];
+    zeigen = [...pos.slice(0, 5), { name: `Sonstige (${rest.length})`, wert: rest.reduce((s, t) => s + t.wert, 0), sonstige: rest, farbe: "var(--rest)" }];
   }
   const summe = zeigen.reduce((s, t) => s + t.wert, 0);
   const wrap = h("figure", "segment-fig");
@@ -162,8 +162,9 @@ export function segmentbalken(container, teile, { skala, text, titel, onHover, o
   zeigen.forEach((t, i) => {
     const s = h("div", "seg");
     s.style.flex = `${t.wert} 0 0`;
-    s.style.background = SERIEN[i];
-    s.dataset.dunkel = i === 3 ? "1" : "";
+    const farbe = t.farbe || SERIEN[i];
+    s.style.background = farbe;
+    s.dataset.dunkel = farbe === SERIEN[3] || farbe === "var(--rest)" ? "1" : "";
     const anteil = (t.wert / summe) * 100;
     s.setAttribute("aria-label", `${t.name}: ${text(t.wert)} (${anteil.toFixed(1).replace(".", ",")} %)`);
     s.tabIndex = 0;
@@ -178,7 +179,7 @@ export function segmentbalken(container, teile, { skala, text, titel, onHover, o
     bar.appendChild(s);
   });
   wrap.appendChild(bar);
-  wrap.appendChild(legende(zeigen.map((t, i) => ({ name: `${t.name} · ${text(t.wert)}`, farbe: SERIEN[i] }))));
+  wrap.appendChild(legende(zeigen.map((t, i) => ({ name: `${t.name} · ${text(t.wert)}`, farbe: t.farbe || SERIEN[i] }))));
   container.appendChild(wrap);
   // Beschriftung nur, wenn sie in den Block passt
   requestAnimationFrame(() => bar.querySelectorAll(".seg").forEach((s) => {
