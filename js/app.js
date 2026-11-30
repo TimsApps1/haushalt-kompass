@@ -296,12 +296,13 @@ async function renderHaushalt() {
   const ansichtWahl = schalter("", S.v, [["kacheln", "Kacheln"], ["liste", "Liste"], ["tabelle", "Tabelle"]], (v) => { S.v = v; render(); });
   const teilenKnopf = h("button", { class: "knopf", onclick: () => bildTeilen(ds, hh, knoten, gesamt) }, "Bild teilen");
   const titel = knoten.id === "root" ? `${wort(S.r, hh)} nach ${S.s === "ressort" && ds.meta.ressortName ? dativ(ds.meta.ressortName) : SICHTEN[S.s]}` : anzeigeName(knoten);
-  karte.append(brotkrumen(baum, knoten), h("div", { class: "karte-kopf" }, h("div", {}, h("h2", {}, titel),
-    h("p", { class: "karte-unter" }, `${F.euro(knoten.wert)}${knoten.id === "root" ? "" : ` · ${F.prozent((knoten.wert / gesamt) * 100)} aller ${wort(S.r, hh)}`}`)),
+  if (knoten.id !== "root") karte.append(brotkrumen(baum, knoten));
+  karte.append(h("div", { class: "karte-kopf" }, h("h2", {}, titel, " ",
+    h("span", { class: "titel-summe" }, `${F.euro(knoten.wert)}${knoten.id === "root" ? "" : ` · ${F.prozent((knoten.wert / gesamt) * 100)} aller ${wort(S.r, hh)}`}`)),
     h("div", { class: "karte-knoepfe" }, ansichtWahl, teilenKnopf)));
-  if (S.v === "kacheln") karte.append(h("p", { class: "karte-hinweis" }, "Tippe auf eine Kachel. Kacheln mit feinen Linien darin haben weitere Unterpunkte."));
   const flaeche = h("div", { class: "diagramm" + (S.r === "E" ? " ea-E" : "") });
   karte.append(flaeche);
+  if (S.v === "kacheln" && !settings.get("kachelGetippt")) karte.append(h("p", { class: "hinweis" }, "Tippe auf eine Kachel, um hineinzuschauen. Kacheln mit feinen Linien darin haben weitere Unterpunkte."));
   const zeichne = () => zeichneDiagramm(flaeche, knoten, gesamt, ds, hh);
   requestAnimationFrame(zeichne);
   beiGroesse(flaeche, zeichne);
@@ -312,6 +313,8 @@ async function renderHaushalt() {
     karte.append(h("p", { class: "hinweis" }, `Enthält ${neg.length === 1 ? "einen Abzugsposten" : neg.length + " Abzugsposten"} (zum Beispiel geplante Einsparungen ohne festen Zweck) von zusammen ${F.euro(neg.reduce((s, k) => s + k.wert, 0))}. Sie stehen in der Liste.`));
   }
   await renderDetail(detail, knoten, gesamt, ds, hh);
+  const kleben = () => detail.classList.toggle("klebt", detail.scrollHeight < innerHeight - 128);
+  kleben(); setTimeout(kleben, 400);
   const ziel = scrollZiel; scrollZiel = null;
   if (ziel === "detail" && innerWidth < 900) detail.scrollIntoView({ behavior: "smooth", block: "start" });
   else if (ziel === "karte") { const r = karte.getBoundingClientRect(); if (r.top < 60 || r.top > innerHeight * 0.6) karte.scrollIntoView({ behavior: "smooth", block: "start" }); }
@@ -344,7 +347,11 @@ function heldenzahl(ds, hh, baum) {
   const sub = [];
   if (bz.einwohner) sub.push(`${F.proKopf(baum.wert / bz.einwohner)} pro Kopf`);
   if (bz.bip) sub.push(`${F.prozent((baum.wert / bz.bip) * 100)} der Wirtschaftsleistung`);
-  if (sub.length) wrap.append(h("div", { class: "held-sub" }, sub.join(" · "), bz.bip ? info(INFO.bip) : null));
+  if (sub.length) {
+    const text = sub.join(" · ");
+    const i = text.lastIndexOf(" ");
+    wrap.append(h("div", { class: "held-sub" }, text.slice(0, i + 1), h("span", { class: "nowrap" }, text.slice(i + 1), bz.bip ? info(INFO.bip) : null)));
+  }
   const top = baum.kinder[0];
   if (top && baum.wert > 0) wrap.append(h("p", { class: "held-anker" }, ankerSatz(top.wert / baum.wert, anzeigeName(top), S.r, hh)));
   if (S.r === "E" && hh.art !== "kommune" && D.sichtVerfuegbar(ds, "art")) {
@@ -421,6 +428,7 @@ function brotkrumen(baum, knoten) {
 }
 
 function oeffne(k) {
+  settings.set("kachelGetippt", true);
   if (k.kinder.length) {
     // Ebenen mit nur einem Kind überspringen
     let z = k;
@@ -444,7 +452,7 @@ function zeichneDiagramm(flaeche, knoten, gesamt, ds, hh) {
   const breite = flaeche.clientWidth || 600;
   const wt = (k) => wertText(k.wert, gesamt, hh, ds.meta.jahr, true);
   if (S.v === "kacheln") {
-    const hoehe = Math.min(Math.max(320, breite * 0.62), Math.max(360, innerHeight * 0.62));
+    const hoehe = breite < 600 ? Math.round(breite * 1.15) : Math.min(Math.max(320, breite * 0.62), Math.max(360, innerHeight * 0.62));
     renderTreemap(flaeche, knoten, {
       breite, hoehe, wertText: wt, label: anzeigeName, ausgewaehlt: S.f,
       onOpen: oeffne,
@@ -626,7 +634,8 @@ function renderBeides(root, ds, hh) {
   const e = D.buildTree(ds, sicht, "E", PL);
   const a = D.buildTree(ds, sicht, "A", PL);
   if (!e.kinder.length || !a.kinder.length) { root.append(h("p", { class: "hinweis" }, `Für diese Zahlen enthält die Quelle nur ${a.kinder.length ? wort("A", hh) : wort("E", hh)}. Bitte die Richtung einzeln wählen.`)); return; }
-  const skala = Math.max(e.flaeche, a.flaeche);
+  const posSumme = (b) => b.kinder.reduce((x, k) => x + Math.max(0, k.wert), 0);
+  const skala = Math.max(posSumme(e), posSumme(a));
   const karte = h("section", { class: "karte" });
   karte.append(h("div", { class: "karte-kopf" }, h("h2", {}, "Woher das Geld kommt und wohin es geht"), h("button", { class: "knopf", onclick: () => bildBeides(ds, hh, e, a) }, "Bild teilen")));
   const text = (v) => wertText(v, null, hh, ds.meta.jahr, true, S.e === "pct" ? "eur" : S.e);
@@ -754,13 +763,13 @@ async function renderVerlauf() {
   const root = app();
   root.textContent = "";
   const z = h("div", { class: "filter" });
-  z.append(auswahl("Haushalt", S.h, sichtbar().map((x) => [x.id, x.name]), (v) => { S.h = v; S.p = []; S.t = "kern"; render(); }));
+  z.append(auswahl("Haushalt", S.h, sichtbar().map((x) => [x.id, x.name]), (v) => { S.h = v; S.p = []; S.t = "kern"; navigiere(); }));
   const tl = teile(hh);
-  if (tl.length > 1) z.append(auswahl("Bereich", S.t, tl.map((t) => [t.id, t.name]), (v) => { S.t = v; S.p = []; render(); }));
+  if (tl.length > 1) z.append(auswahl("Bereich", S.t, tl.map((t) => [t.id, t.id === "kern" ? "Normaler Haushalt" : "Sondertöpfe (Sondervermögen)"]), (v) => { S.t = v; S.p = []; navigiere(); }, INFO.bereich));
   const einh = Object.entries(EINHEITEN).filter(([k]) => k !== "pct" && (k !== "kopf" || hh.einwohner) && (k !== "bip" || hh.bip));
   if (S.e === "pct") S.e = "eur";
-  z.append(auswahl("Einheit", S.e, einh, (v) => { S.e = v; render(); }));
-  root.append(z);
+  z.append(auswahl("Einheit", S.e, einh, (v) => { S.e = v; navigiere(); }, INFO.einheit));
+  root.append(h("div", { class: "filterleiste" }, z));
   inHash();
   const karte = h("section", { class: "karte" });
   root.append(karte);
