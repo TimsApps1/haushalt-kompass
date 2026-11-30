@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Haushalt-Kompass</title>
+  <meta name="description" content="Öffentliche Haushalte in Deutschland verständlich aufgeschlüsselt: Bund, Länder und Iserlohn, mit Quellen.">
+  <meta name="theme-color" content="#1757ac">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Haushalt">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="viz-root">
+  <header class="kopfzeile">
+    <div class="marke">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="16" height="28" rx="3"/><rect x="20" y="2" width="10" height="16" rx="3"/><rect x="20" y="20" width="10" height="10" rx="3"/></svg>
+      <span>Haushalt-Kompass</span>
+      <span id="stand" class="stand"></span>
+    </div>
+    <nav id="tabs" class="tabs" aria-label="Bereiche"></nav>
+  </header>
+  <main id="app" aria-live="polite"><p class="leer">Lade Daten …</p></main>
+  <footer class="fuss">
+    Amtliche Daten: Bundesministerium der Finanzen, Finanzministerien der Länder, Stadt Iserlohn, Statistische Ämter. Einzelnachweise im Bereich „Quellen“. KI-Texte sind gekennzeichnet.
+  </footer>
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <div id="meldung" class="meldung" role="status" hidden></div>
+  <dialog id="ki-dialog" class="ki-dialog" aria-label="KI fragen"></dialog>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

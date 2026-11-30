@@ -1,0 +1,457 @@
+{
+ "stand": "2026-11-30",
+ "repo": "TimsApps1/haushalt-kompass",
+ "haushalte": [
+  {
+   "id": "bund",
+   "name": "Bund",
+   "art": "bund",
+   "beschreibung": "Bundeshaushalt bis auf jeden einzelnen Titel. Getrennt davon die Sondervermögen (zum Beispiel Infrastruktur und Klimaneutralität, Bundeswehr, Klima- und Transformationsfonds). Plan (Soll) und tatsächliche Zahlen (Ist) seit 2016.",
+   "teile": {
+    "kern": {
+     "name": "Kernhaushalt"
+    },
+    "sv": {
+     "name": "Sondervermögen"
+    }
+   },
+   "quellen": [
+    {
+     "titel": "Bundesministerium der Finanzen: Bundeshaushalt digital, Download-Portal",
+     "url": "https://www.bundeshaushalt.de/DE/Download-Portal/download-portal.html"
+    },
+    {
+     "titel": "Bundesministerium der Finanzen: Funktionenplan und Gruppierungsplan",
+     "url": "https://www.bundesfinanzministerium.de/Web/DE/Themen/Oeffentliche_Finanzen/Bundeshaushalt/Haushaltsrecht_und_Haushaltssystematik/haushaltsrecht_systematik.html"
+    }
+   ],
+   "datensaetze": [
+    {
+     "teil": "kern",
+     "jahr": 2016,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2016-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2016,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2016-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2017,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2017-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2017,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2017-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2018,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2018-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2018,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2018-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2019,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2019-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2019,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2019-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2020,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2020-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2020,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2020-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2021,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2021-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2021,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2021-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2022,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2022-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2022,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2022-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2023,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2023-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2023,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2023-soll.json"
+    },
+    {
+     "teil": "sv",
+     "jahr": 2023,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/sv-2023-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2024,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2024-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2024,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2024-soll.json"
+    },
+    {
+     "teil": "sv",
+     "jahr": 2024,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/sv-2024-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2025,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2025-ist.json"
+    },
+    {
+     "teil": "sv",
+     "jahr": 2025,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/sv-2025-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2025,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2025-soll.json"
+    },
+    {
+     "teil": "sv",
+     "jahr": 2025,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/sv-2025-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2026,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2026-soll.json"
+    },
+    {
+     "teil": "sv",
+     "jahr": 2026,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-09-29",
+     "datei": "bund/sv-2026-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2027,
+     "art": "soll",
+     "status": "entwurf",
+     "stand": "2026-09-29",
+     "datei": "bund/kern-2027-soll.json"
+    },
+    {
+     "teil": "sv",
+     "jahr": 2027,
+     "art": "soll",
+     "status": "entwurf",
+     "stand": "2026-09-29",
+     "datei": "bund/sv-2027-soll.json"
+    }
+   ],
+   "zeitreihen": "bund/zeitreihen.json",
+   "einwohner": {
+    "2012": 80385040,
+    "2013": 80517106,
+    "2014": 80757894,
+    "2015": 81346177,
+    "2016": 81866731,
+    "2017": 82037627,
+    "2018": 82156542,
+    "2019": 82203086,
+    "2020": 82126299,
+    "2021": 81994612,
+    "2022": 82529300,
+    "2023": 83287277,
+    "2024": 83516596,
+    "2025": 83524000
+   },
+   "bip": {
+    "2012": 2799280000000,
+    "2013": 2866480000000,
+    "2014": 2984470000000,
+    "2015": 3087030000000,
+    "2016": 3195210000000,
+    "2017": 3333110000000,
+    "2018": 3434030000000,
+    "2019": 3537280000000,
+    "2020": 3450720000000,
+    "2021": 3682340000000,
+    "2022": 3989390000000,
+    "2023": 4219310000000,
+    "2024": 4328970000000,
+    "2025": 4469910000000
+   },
+   "einwohnerQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen",
+   "bipQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen"
+  },
+  {
+   "id": "nrw",
+   "name": "Nordrhein-Westfalen",
+   "art": "land",
+   "datensaetze": [],
+   "einwohner": {
+    "2012": 17546226,
+    "2013": 17552064,
+    "2014": 17584148,
+    "2015": 17715545,
+    "2016": 17821399,
+    "2017": 17825718,
+    "2018": 17828712,
+    "2019": 17826099,
+    "2020": 17801283,
+    "2021": 17762684,
+    "2022": 17855019,
+    "2023": 17990970,
+    "2024": 18025987,
+    "2025": 18018891
+   },
+   "bip": {
+    "2012": 594499439000,
+    "2013": 605845086000,
+    "2014": 630617792000,
+    "2015": 651168631000,
+    "2016": 665568548000,
+    "2017": 694883184000,
+    "2018": 717538740000,
+    "2019": 732420905000,
+    "2020": 717750994000,
+    "2021": 760077843000,
+    "2022": 813531993000,
+    "2023": 858784543000,
+    "2024": 879843094000,
+    "2025": 909410812000
+   },
+   "einwohnerQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen",
+   "bipQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen"
+  },
+  {
+   "id": "by",
+   "name": "Bayern",
+   "art": "land",
+   "datensaetze": [],
+   "einwohner": {
+    "2012": 12472612,
+    "2013": 12533994,
+    "2014": 12598396,
+    "2015": 12693660,
+    "2016": 12786501,
+    "2017": 12835973,
+    "2018": 12880776,
+    "2019": 12914000,
+    "2020": 12913857,
+    "2021": 12903931,
+    "2022": 13003714,
+    "2023": 13140824,
+    "2024": 13212677,
+    "2025": 13251418
+   },
+   "bip": {
+    "2012": 504079699000,
+    "2013": 520192865000,
+    "2014": 541963221000,
+    "2015": 564915585000,
+    "2016": 587375167000,
+    "2017": 615576878000,
+    "2018": 629956203000,
+    "2019": 651765798000,
+    "2020": 635044872000,
+    "2021": 674485500000,
+    "2022": 730123950000,
+    "2023": 782395866000,
+    "2024": 796174304000,
+    "2025": 824243229000
+   },
+   "einwohnerQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen",
+   "bipQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen"
+  },
+  {
+   "id": "be",
+   "name": "Berlin",
+   "art": "land",
+   "datensaetze": [],
+   "einwohner": {
+    "2012": 3343977,
+    "2013": 3377987,
+    "2014": 3413586,
+    "2015": 3452940,
+    "2016": 3493491,
+    "2017": 3528037,
+    "2018": 3551358,
+    "2019": 3566356,
+    "2020": 3563006,
+    "2021": 3552935,
+    "2022": 3592264,
+    "2023": 3647617,
+    "2024": 3673823,
+    "2025": 3693713
+   },
+   "bip": {
+    "2012": 112479523000,
+    "2013": 116189463000,
+    "2014": 122336553000,
+    "2015": 129505882000,
+    "2016": 136465312000,
+    "2017": 144495462000,
+    "2018": 152314703000,
+    "2019": 159937594000,
+    "2020": 159512047000,
+    "2021": 170252057000,
+    "2022": 185846834000,
+    "2023": 199751954000,
+    "2024": 208449010000,
+    "2025": 218287933000
+   },
+   "einwohnerQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen",
+   "bipQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen"
+  },
+  {
+   "id": "st",
+   "name": "Sachsen-Anhalt",
+   "art": "land",
+   "datensaetze": [],
+   "einwohner": {
+    "2012": 2267234,
+    "2013": 2249266,
+    "2014": 2234995,
+    "2015": 2232076,
+    "2016": 2228078,
+    "2017": 2212791,
+    "2018": 2195161,
+    "2019": 2177094,
+    "2020": 2159068,
+    "2021": 2141243,
+    "2022": 2141421,
+    "2023": 2147405,
+    "2024": 2140084,
+    "2025": 2126193
+   },
+   "bip": {
+    "2012": 55128442000,
+    "2013": 55580764000,
+    "2014": 56743303000,
+    "2015": 57652866000,
+    "2016": 59177372000,
+    "2017": 61429903000,
+    "2018": 62460490000,
+    "2019": 65371194000,
+    "2020": 64307457000,
+    "2021": 67707003000,
+    "2022": 74322156000,
+    "2023": 78188303000,
+    "2024": 79513981000,
+    "2025": 81755341000
+   },
+   "einwohnerQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen",
+   "bipQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen"
+  },
+  {
+   "id": "iserlohn",
+   "name": "Stadt Iserlohn",
+   "art": "kommune",
+   "datensaetze": []
+  }
+ ]
+}
