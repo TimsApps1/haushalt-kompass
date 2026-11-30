@@ -124,29 +124,39 @@ export function renderTreemap(container, knoten, opts) {
         el("rect", { x: s.x + 0.5, y: s.y + 0.5, width: Math.max(0, s.w - 1), height: Math.max(0, s.h - 1), class: "tm-sub" }, g);
       }
     }
-    // Beschriftung: Name (bis 3 Zeilen) + Wert, nur wenn es passt
-    const pad = 10;
-    const px = w > 220 && h > 110 ? 15 : w > 110 && h > 60 ? 13.5 : 12;
+    // Beschriftung: Name (bis 3 Zeilen) + Wert. Stufen: kleinere Schrift, dann erstes Wort, zuletzt nur der Wert.
+    const pad = w < 90 || h < 60 ? 7 : 10;
     const name = opts.label ? opts.label(k) : k.name;
     const innen = w - 2 * pad;
-    if (innen > 34 && h > px * 2 + 10) {
-      const maxZ = Math.max(1, Math.min(3, Math.floor((h - 2 * pad - px * 1.3) / (px * 1.25))));
-      let zeilen = umbrechen(name, innen, px, maxZ, 600);
-      const wert = opts.wertText(k);
-      const passtWert = textBreite(wert, px - 1) <= innen;
-      if (zeilen.length) {
-        const t = el("text", { x: x + pad, y: y + pad + px * 0.9, class: "tm-label" }, g);
-        t.style.fontSize = px + "px";
-        zeilen.forEach((z, i) => {
-          const ts = el("tspan", { x: x + pad, dy: i ? px * 1.2 : 0, "font-weight": 600 }, t);
-          ts.textContent = z;
-        });
-        if (passtWert) {
-          const ts = el("tspan", { x: x + pad, dy: px * 1.3, class: "tm-wert" }, t);
-          ts.style.fontSize = px - 1 + "px";
-          ts.textContent = wert;
-        }
+    const wert = opts.wertText(k);
+    const start = w > 220 && h > 110 ? 15 : w > 110 && h > 60 ? 13.5 : 12;
+    let px = start, zeilen = [];
+    if (innen > 30 && h > 22) {
+      for (const groesse of [start, 12, 11].filter((v, i, a) => v <= start && a.indexOf(v) === i)) {
+        px = groesse;
+        if (h < px * 2 + 10) continue;
+        const maxZ = Math.max(1, Math.min(3, Math.floor((h - 2 * pad - px * 1.3) / (px * 1.25))));
+        zeilen = umbrechen(name, innen, px, maxZ, 600);
+        if (zeilen.length) break;
       }
+      if (!zeilen.length && h >= px * 2 + 10) {
+        const erstes = name.split(" ")[0].replace(/[,;:]$/, "");
+        const t = erstes + (erstes.length < name.length ? " …" : "");
+        if (textBreite(t, px, 600) <= innen) zeilen = [t];
+      }
+      const passtWert = textBreite(wert, px - 1) <= innen;
+      const t = el("text", { x: x + pad, y: y + pad + px * 0.9, class: "tm-label" }, g);
+      t.style.fontSize = px + "px";
+      zeilen.forEach((z, i) => {
+        const ts = el("tspan", { x: x + pad, dy: i ? px * 1.2 : 0, "font-weight": 600 }, t);
+        ts.textContent = z;
+      });
+      if (passtWert && (zeilen.length ? h >= pad * 2 + px * (zeilen.length * 1.2 + 1.1) : true)) {
+        const ts = el("tspan", { x: x + pad, dy: zeilen.length ? px * 1.3 : 0, class: "tm-wert" }, t);
+        ts.style.fontSize = px - 1 + "px";
+        ts.textContent = wert;
+      }
+      if (!t.childNodes.length) t.remove();
     }
     const open = () => opts.onOpen(k);
     g.addEventListener("click", open);

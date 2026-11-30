@@ -98,12 +98,15 @@ main.laedt > * { opacity: .6; transition: opacity .2s; }
 /* Einstieg */
 .einstieg { position: relative; padding: 20px 56px 20px 20px; margin-bottom: 16px; background: linear-gradient(135deg, var(--accent-soft), var(--surface) 70%); }
 .einstieg h2 { font-size: 22px; }
-.einstieg.klein { padding: 12px 56px 12px 20px; background: var(--surface); }
+.einstieg.klein { padding: 2px 0; background: none; border: 0; box-shadow: none; }
+.einstieg.klein:not([open]) .x { display: none; }
+.einstieg.klein[open] { padding: 16px 56px 20px 20px; background: var(--surface); border: 1px solid var(--ring); box-shadow: var(--shadow); }
 .einstieg.klein > summary { color: var(--accent); font-weight: 650; margin: 0; }
 .einstieg.klein[open] { padding-bottom: 20px; }
 .einstieg.klein[open] > summary { margin-bottom: 10px; }
 .filter-klapp { padding: 0; }
-.filter-klapp > summary { list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 14px; margin: 0; color: var(--ink); font-weight: 600; }
+.filter-klapp > summary { list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; min-height: 52px; margin: 0; color: var(--ink); font-weight: 600; line-height: 1.2; }
+.filter-aendern::after { content: " ⌄"; }
 .filter-klapp > summary::-webkit-details-marker { display: none; }
 .filter-kurz { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .filter-aendern { color: var(--accent); font-size: 14px; flex: none; }
@@ -165,7 +168,8 @@ select:hover, input:hover { border-color: var(--ink-2); }
 .status-hinweis { flex-basis: 100%; margin: 0; }
 
 /* Kennzahl und Suche */
-.kopfbereich { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 380px); gap: 16px 32px; align-items: end; margin-bottom: 18px; }
+.kopfbereich { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 16px 20px; align-items: start; margin-bottom: 18px; }
+@media (min-width: 901px) { .kopfbereich .suche { margin-top: 22px; } }
 .held-ober { font-size: 13px; font-weight: 650; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
 .held-zeile { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
 .held-zahl { font-size: clamp(40px, 6vw, 56px); font-weight: 750; letter-spacing: -.025em; line-height: 1.1; }
@@ -288,8 +292,9 @@ table.daten { width: 100%; border-collapse: collapse; font-size: 14px; }
 .seg:hover { filter: brightness(1.08); }
 .seg-text { color: #fff; font-size: 13px; font-weight: 650; white-space: nowrap; }
 .seg[data-dunkel="1"] .seg-text { color: #14181f; }
-.seg-legende { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 340px)); gap: 6px 36px; font-size: 14px; }
-.seg-legende li { display: grid; grid-template-columns: 14px minmax(0, 1fr) auto; align-items: center; gap: 8px; }
+.seg-legende { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 380px)); gap: 6px 36px; font-size: 14px; }
+.seg-legende li { display: grid; grid-template-columns: 14px auto auto; justify-content: start; align-items: center; gap: 8px; }
+.seg-legende .seg-wert { color: var(--ink-2); font-weight: 500; }
 .seg-name { color: var(--ink); }
 .seg-wert { font-variant-numeric: tabular-nums; font-weight: 600; }
 
@@ -386,7 +391,7 @@ details summary { cursor: pointer; color: var(--accent); margin: 10px 0; }
   .einstieg-knoepfe { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x mandatory; margin: 12px -48px 0 -16px; padding: 0 16px 4px; scrollbar-width: none; }
   .einstieg-knoepfe::-webkit-scrollbar { display: none; }
   .einstieg-knoepfe .chip-knopf { white-space: nowrap; flex: none; scroll-snap-align: start; }
-  .feld-breit { flex-basis: 100%; }
+  .feld-breit { flex: 1 1 100%; }
   .chip-knopf { white-space: nowrap; }
   .seg-legende { grid-template-columns: 1fr; }
   .ki-dialog { padding: 18px; }

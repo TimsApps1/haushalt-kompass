@@ -46,7 +46,7 @@ function kurzname(k) {
 function anzeigeName(k) { return kurzname(k) || k.name; }
 /** Kürzerer Name für Kacheln: ohne Klammerzusätze und Abkürzungen wie „u. Ä.“. */
 function kachelName(k) {
-  const n = anzeigeName(k).replace(/\s*\([^)]*\)/g, "").replace(/\s*(u\. ?Ä\.|einschl\.|und dgl\.|dgl\.|usw\.)/g, "").replace(/\s+/g, " ").trim();
+  const n = anzeigeName(k).replace(/\s*\([^)]*\)/g, "").replace(/\s*einschl\.\s*/g, " und ").replace(/\s*(u\. ?Ä\.|und dgl\.|dgl\.|usw\.)/g, "").replace(/\s+/g, " ").replace(/ und und /g, " und ").trim();
   return n || anzeigeName(k);
 }
 function ministeriumKurz(n) {
