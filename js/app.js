@@ -254,7 +254,7 @@ function filterzeile(ds) {
   det.addEventListener("toggle", () => { mehrOffen = det.open; });
   leiste.append(z, det);
   if (innerWidth < 600) {
-    const kurz = [hh.name, S.j, S.r === "AE" ? "Beides" : wort(S.r, hh)].join(" · ");
+    const kurz = [KUERZEL[hh.id] === "IS" ? "Iserlohn" : (KUERZEL[hh.id] || hh.name), S.j, S.r === "AE" ? "Beides" : wort(S.r, hh)].join(" · ");
     const klapp = h("details", { class: "filterleiste filter-klapp", open: filterOffen || null },
       h("summary", {}, h("span", { class: "filter-kurz" }, kurz), h("span", { class: "filter-aendern" }, "ändern")));
     klapp.addEventListener("toggle", () => { filterOffen = klapp.open; });

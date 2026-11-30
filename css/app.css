@@ -370,7 +370,13 @@ details summary { cursor: pointer; color: var(--accent); margin: 10px 0; }
   .schalter button { padding: 0 10px; font-size: 14px; }
   .einstieg { padding: 16px 48px 16px 16px; }
   .einstieg h2 { font-size: 19px; }
-  .held-zahl { font-size: 40px; }
+  .held-zahl { font-size: 38px; }
+  .status { margin-bottom: 10px; }
+  .status-quelle { display: none; }
+  .held-sub { font-size: 14px; }
+  .held-anker { font-size: 15px; margin-top: 6px; }
+  .kopfbereich { gap: 12px; margin-bottom: 14px; }
+  .filterleiste, .einstieg { margin-bottom: 10px; }
   .kette { flex-wrap: nowrap; overflow: hidden; white-space: nowrap; }
   .kette .mitte { display: none; }
   .kette .auslassung { display: inline; }
