@@ -371,6 +371,7 @@ details summary { cursor: pointer; color: var(--accent); margin: 10px 0; }
   .filterleiste { padding: 12px; }
   .filter { gap: 10px 12px; }
   .filter > .feld { flex: 1 1 140px; }
+  .filter > .feld:first-child { flex-basis: 100%; }
   .filter > .feld select { width: 100%; }
   .schalter button { padding: 0 10px; font-size: 14px; }
   .einstieg { padding: 16px 48px 16px 16px; }

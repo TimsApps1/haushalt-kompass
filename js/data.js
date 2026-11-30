@@ -194,7 +194,7 @@ export function pfadVon(knoten) {
 const SYNONYME = {
   bafög: ["ausbildungsförderung"], ausbildungsförderung: ["bafög"], autobahn: ["fernstraße", "autobahn"], autobahnen: ["fernstraße"],
   bundeswehr: ["verteidigung", "streitkräfte", "bundeswehr"], militär: ["verteidigung", "streitkräfte"], rente: ["rentenversicherung", "rente"],
-  bürgergeld: ["grundsicherung für arbeitsuchende", "bürgergeld"], grundsicherung: ["grundsicherung", "bürgergeld"], hartz: ["grundsicherung"],
+  bürgergeld: ["grundsicherung für arbeitsuchende", "bürgergeld"], grundsicherung: ["grundsicherung", "bürgergeld"], hartz: ["bürgergeld"],
   bahn: ["eisenbahn", "schiene"], zug: ["eisenbahn"], schule: ["schul"], kita: ["kindertages", "kinderbetreuung", "tageseinrichtungen für kinder"], kitas: ["kindertages", "kinderbetreuung", "tageseinrichtungen für kinder"], kindergarten: ["kindertages", "tageseinrichtungen für kinder"], polizei: ["polizei", "bundespolizei"],
   zinsen: ["zinsen", "zinsausgaben"], schulden: ["schulden", "kredit", "zinsen"], ukraine: ["ukraine"], klima: ["klima"], wohngeld: ["wohngeld"],
 };
@@ -215,7 +215,9 @@ export function suche(ds, sicht, pl, q, max = 60) {
       stack.push(...n.kinder);
     }
   }
-  treffer.sort((a, b) => Math.abs(b.knoten.wert) - Math.abs(a.knoten.wert));
+  // Treffer im Namen selbst (statt über Synonyme) zuerst, dann nach Betrag
+  const direkt = (t) => w.every((x) => t.knoten.name.toLowerCase().includes(x)) ? 1 : 0;
+  treffer.sort((a, b) => direkt(b) - direkt(a) || Math.abs(b.knoten.wert) - Math.abs(a.knoten.wert));
   return treffer.slice(0, max);
 }
 

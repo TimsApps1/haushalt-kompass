@@ -46,7 +46,7 @@ function kurzname(k) {
 function anzeigeName(k) { return kurzname(k) || k.name; }
 /** Kürzerer Name für Kacheln: ohne Klammerzusätze und Abkürzungen wie „u. Ä.“. */
 function kachelName(k) {
-  const n = anzeigeName(k).replace(/\s*\([^)]*\)/g, "").replace(/\s*einschl\.\s*/g, " und ").replace(/\s*(u\. ?Ä\.|und dgl\.|dgl\.|usw\.)/g, "").replace(/\s+/g, " ").replace(/ und und /g, " und ").trim();
+  const n = anzeigeName(k).replace(/\s*\([^)]*\)/g, "").replace(/\s*einschl\.\s*/g, " mit ").replace(/\s*(u\. ?Ä\.|und dgl\.|dgl\.|usw\.)/g, "").replace(/\s+/g, " ").replace(/ und und /g, " und ").trim();
   return n || anzeigeName(k);
 }
 function ministeriumKurz(n) {
@@ -275,7 +275,7 @@ function einstieg() {
   box.append(
     h("button", { class: "x", "aria-label": "Hinweis schließen", onclick: () => { settings.set("einstiegZu", true); box.remove(); } }, "×"),
     h("h2", {}, "Wofür gibt der Staat sein Geld aus?"),
-    h("p", {}, "Jede Kachel ist ein Bereich: je größer, desto mehr Geld. Tippe eine Kachel an, um hineinzuschauen. Mit „Zurück“ oder der Zurück-Geste geht es eine Ebene nach oben."),
+    h("p", {}, "Jede Kachel ist ein Bereich: je größer, desto mehr Geld. Tippe sie an, um hineinzuschauen."),
     h("div", { class: "einstieg-knoepfe" },
       h("button", { class: "chip-knopf", onclick: geh({ h: "bund", r: "A", s: "aufgabe", p: [], v: "liste" }) }, "Wofür gibt der Bund am meisten aus?"),
       h("button", { class: "chip-knopf", onclick: geh({ h: "bund", r: "A", s: "aufgabe", p: ["f1:2", "f2:22"] }) }, "Was kostet die Rente?"),
@@ -419,6 +419,7 @@ function suchfeld(ds) {
       const treffer = D.suche(ds, S.s, PL, input.value);
       ergebnis.textContent = "";
       ergebnis.hidden = !input.value.trim();
+      if (/kita|kindergarten|kindertages/i.test(input.value) && haushalt().art === "bund") ergebnis.append(h("li", { class: "leer" }, "Kitas bezahlen vor allem Länder und Städte. Schau bei NRW, Berlin oder Iserlohn nach."));
       if (!treffer.length && input.value.trim()) ergebnis.append(h("li", { class: "leer" }, "Nichts gefunden. Tipp: Amtliche Titel nutzen oft andere Wörter, zum Beispiel „Fernstraßen“ statt „Autobahn“. Die Suche gilt für das gewählte Jahr und den gewählten Bereich."));
       for (const t of treffer) {
         const pfad = D.pfadVon(t.knoten);
@@ -433,7 +434,12 @@ function suchfeld(ds) {
   return box;
 }
 
-function kuerzen(t, n) { if (t.length <= n) return t; const c = t.slice(0, n); return c.slice(0, Math.max(c.lastIndexOf(" "), n - 8)) + " …"; }
+function kuerzen(t, n) {
+  if (t.length <= n) return t;
+  const c = t.slice(0, n + 1);
+  const i = c.lastIndexOf(" ");
+  return (i > 0 ? c.slice(0, i) : t.split(" ")[0]).replace(/[,;:]$/, "") + " …";
+}
 function brotkrumen(baum, knoten) {
   const pfad = D.pfadVon(knoten);
   const nav = h("nav", { class: "krumen", "aria-label": "Wo du gerade bist" });
@@ -448,7 +454,7 @@ function brotkrumen(baum, knoten) {
   pfad.forEach((k, i) => {
     const mitte = i < pfad.length - 2 ? " mitte" : "";
     kette.append(h("span", { class: "trenner" + mitte, "aria-hidden": "true" }, "›"));
-    kette.append(i === pfad.length - 1 ? h("span", { class: "hier", "aria-current": "page" }, anzeigeName(k)) : h("button", { class: mitte.trim(), onclick: geh(pfad.slice(0, i + 1).map((x) => x.id)) }, anzeigeName(k)));
+    kette.append(i === pfad.length - 1 ? h("span", { class: "hier", "aria-current": "page" }, kachelName(k)) : h("button", { class: mitte.trim(), onclick: geh(pfad.slice(0, i + 1).map((x) => x.id)) }, kachelName(k)));
   });
   nav.append(kette);
   return nav;
