@@ -101,6 +101,13 @@ function bezugswerte(hh, jahr) {
   return { einwohner: D.bezug(hh, "einwohner", jahr)?.wert, bip: D.bezug(hh, "bip", jahr)?.wert };
 }
 
+/** „Ausgaben/Einnahmen“, bei Kommunen „Aufwendungen/Erträge“. */
+function wort(ea, hh = haushalt()) {
+  const k = hh?.art === "kommune";
+  return ea === "E" ? (k ? "Erträge" : "Einnahmen") : (k ? "Aufwendungen" : "Ausgaben");
+}
+function dativ(n) { return /e$/.test(n) ? n + "n" : n; }
+
 function wertIn(wert, gesamt, hh, jahr, einheit = S.e) {
   return F.inEinheit(wert, einheit, { gesamt, ...bezugswerte(hh, jahr) });
 }
@@ -149,7 +156,7 @@ function filterzeile(ds) {
     return [j, j + (e?.status === "entwurf" ? " (Entwurf)" : "") + (!e ? " (nur " + (S.a === "soll" ? "Ist" : "Soll") + ")" : "")];
   }), (v) => { S.j = +v; if (!D.findEintrag(hh, S.t, S.j, S.a)) S.a = S.a === "soll" ? "ist" : "soll"; render(); }));
   if (arten.length) z.append(schalter("Zahlen", S.a, arten.map((a) => [a, ART_TEXT[a]]), (v) => { S.a = v; render(); }));
-  z.append(schalter("Richtung", S.r, [["A", "Ausgaben"], ["E", "Einnahmen"], ["AE", "Beides"]], (v) => { S.r = v; S.p = []; render(); }));
+  z.append(schalter("Richtung", S.r, [["A", wort("A", hh)], ["E", wort("E", hh)], ["AE", "Beides"]], (v) => { S.r = v; S.p = []; render(); }));
   if (S.r !== "AE" && ds) {
     const sichten = Object.entries(SICHTEN).filter(([k]) => D.sichtVerfuegbar(ds, k)).map(([k, n]) => [k, k === "ressort" ? (ds.meta.ressortName || n) : n]);
     if (!sichten.some(([k]) => k === S.s)) S.s = sichten[0]?.[0] || "ressort";
@@ -174,6 +181,10 @@ async function renderHaushalt() {
   if (S.r === "AE") return renderBeides(root, ds, hh);
 
   const baum = D.buildTree(ds, S.s, S.r, PL);
+  if (!baum.kinder.length) {
+    root.append(h("p", { class: "hinweis" }, `Für diese Auswahl enthält die Quelle keine ${wort(S.r, hh)}. ${ds.meta.hinweis || ""}`));
+    return;
+  }
   const { knoten, pfad } = D.knotenFuerPfad(baum, S.p);
   S.p = pfad;
   inHash();
@@ -192,7 +203,7 @@ async function renderHaushalt() {
   // Kopf der Karte
   const ansichtWahl = schalter("Darstellung", S.v, [["kacheln", "Kacheln"], ["liste", "Rangliste"], ["tabelle", "Tabelle"]], (v) => { S.v = v; render(); });
   const teilenKnopf = h("button", { class: "knopf", onclick: () => bildTeilen(ds, hh, knoten, gesamt) }, "Bild teilen");
-  karte.append(h("div", { class: "karte-kopf" }, h("h2", {}, knoten.id === "root" ? `${S.r === "E" ? "Einnahmen" : "Ausgaben"} nach ${SICHTEN[S.s] === "Ministerien" && ds.meta.ressortName ? ds.meta.ressortName : SICHTEN[S.s]}` : knoten.name), h("div", { class: "karte-knoepfe" }, ansichtWahl, teilenKnopf)));
+  karte.append(h("div", { class: "karte-kopf" }, h("h2", {}, knoten.id === "root" ? `${wort(S.r, hh)} nach ${S.s === "ressort" && ds.meta.ressortName ? dativ(ds.meta.ressortName) : SICHTEN[S.s]}` : knoten.name), h("div", { class: "karte-knoepfe" }, ansichtWahl, teilenKnopf)));
   const flaeche = h("div", { class: "diagramm" + (S.r === "E" ? " ea-E" : "") });
   karte.append(flaeche);
   const zeichne = () => zeichneDiagramm(flaeche, knoten, gesamt, ds, hh);
@@ -226,7 +237,7 @@ function heldenzahl(ds, hh, baum) {
   const zeilen = [];
   if (bz.einwohner) zeilen.push(`${F.proKopf(baum.wert / bz.einwohner)} pro Kopf`);
   if (bz.bip) zeilen.push(`${F.prozent((baum.wert / bz.bip) * 100)} der Wirtschaftsleistung`);
-  wrap.append(h("div", { class: "held-sub" }, `${S.r === "E" ? "Einnahmen" : "Ausgaben"} ${ds.meta.jahr}, ${ART_TEXT[ds.meta.art]}` + (zeilen.length ? " · " + zeilen.join(" · ") : "")));
+  wrap.append(h("div", { class: "held-sub" }, `${wort(S.r, hh)} ${ds.meta.jahr}, ${ART_TEXT[ds.meta.art]}` + (zeilen.length ? " · " + zeilen.join(" · ") : "")));
   vorjahr(ds, baum.id, baum).then((v) => { if (v) wrap.append(h("div", { class: "held-delta" }, v)); });
   return wrap;
 }
@@ -275,7 +286,7 @@ function brotkrumen(baum, knoten) {
   const nav = h("nav", { class: "krumen", "aria-label": "Pfad" });
   const pfad = D.pfadVon(knoten);
   const ebene = (p) => () => { S.p = p; render(); };
-  nav.append(h("button", { onclick: ebene([]) }, `${haushalt().name}: ${baum.name}`));
+  nav.append(h("button", { onclick: ebene([]) }, `${haushalt().name}: ${wort(S.r)}`));
   pfad.forEach((k, i) => {
     nav.append(h("span", { class: "trenner", "aria-hidden": "true" }, "›"));
     nav.append(i === pfad.length - 1 ? h("span", { class: "hier", "aria-current": "page" }, k.name) : h("button", { onclick: ebene(pfad.slice(0, i + 1).map((x) => x.id)) }, k.name));
@@ -315,13 +326,13 @@ function zeichneDiagramm(flaeche, knoten, gesamt, ds, hh) {
   } else if (S.v === "liste") {
     rangliste(flaeche, knoten.kinder.map((k) => ({
       id: k.id, name: k.name, wert: wertIn(k.wert, gesamt, hh, ds.meta.jahr), text: wertText(k.wert, gesamt, hh, ds.meta.jahr),
-      sub: k.zeile ? `Kapitel ${k.zeile[1]}, Titel ${D.titelLesbar(k.zeile[2])}` : `${F.prozent(knoten.wert ? (k.wert / knoten.wert) * 100 : 0)} von „${knoten.id === "root" ? "allem" : knoten.name}“`,
+      sub: k.zeile ? `Kapitel ${D.kapLesbar(k.zeile[1])}, Titel ${D.titelLesbar(k.zeile[2])}` : `${F.prozent(knoten.wert ? (k.wert / knoten.wert) * 100 : 0)} von „${knoten.id === "root" ? "allem" : knoten.name}“`,
       klickbar: true, k,
     })), { onClick: (it) => oeffne(it.k), max: 40 });
   } else {
     flaeche.textContent = "";
     tabelle(flaeche, ["Posten", "Betrag", "Anteil", EINHEITEN[S.e] === "Euro" ? "" : EINHEITEN[S.e]].filter(Boolean), knoten.kinder.map((k) => [
-      k.zeile ? `${k.name} (Kap. ${k.zeile[1]}, Titel ${D.titelLesbar(k.zeile[2])})` : k.name,
+      k.zeile ? `${k.name} (Kap. ${D.kapLesbar(k.zeile[1])}, Titel ${D.titelLesbar(k.zeile[2])})` : k.name,
       F.euro(k.wert, { genau: true }),
       F.prozent(knoten.wert ? (k.wert / knoten.wert) * 100 : 0),
       S.e === "eur" ? null : wertText(k.wert, gesamt, hh, ds.meta.jahr),
@@ -349,8 +360,8 @@ async function renderDetail(box, knoten, gesamt, ds, hh) {
   const k = fokus || knoten;
   const bz = bezugswerte(hh, ds.meta.jahr);
   box.textContent = "";
-  box.append(h("h2", {}, k.id === "root" ? `${haushalt().name}: ${k.name} ${ds.meta.jahr}` : k.name));
-  if (k.zeile) box.append(h("p", { class: "titelnr" }, `Kapitel ${k.zeile[1]} · Titel ${D.titelLesbar(k.zeile[2])}` + (k.zeile[4] ? ` · Funktion ${k.zeile[4]}` : "") + (k.zeile[5] ? ` · Gruppe ${k.zeile[5]}` : "")));
+  box.append(h("h2", {}, k.id === "root" ? `${haushalt().name}: ${wort(S.r, hh)} ${ds.meta.jahr}` : k.name));
+  if (k.zeile) box.append(h("p", { class: "titelnr" }, `Kapitel ${D.kapLesbar(k.zeile[1])} · Titel ${D.titelLesbar(k.zeile[2])}` + (k.zeile[4] ? ` · Funktion ${k.zeile[4]}` : "") + (k.zeile[5] ? ` · Gruppe ${k.zeile[5]}` : "")));
   const dl = h("dl", { class: "werte" });
   const zeile = (dt, dd) => dl.append(h("dt", {}, dt), h("dd", {}, dd));
   zeile("Betrag", F.euro(k.wert, { genau: k.wert < 1e7 }));
@@ -379,7 +390,7 @@ async function renderDetail(box, knoten, gesamt, ds, hh) {
   const q = (ds.meta.quellen || [])[0];
   box.append(h("h3", {}, "Quelle"), h("p", { class: "quelle" },
     q ? h("a", { href: q.url, target: "_blank", rel: "noopener" }, q.titel) : "–",
-    k.zeile ? `, Kapitel ${k.zeile[1]}, Titel ${D.titelLesbar(k.zeile[2])}` : "",
+    k.zeile ? `, Kapitel ${D.kapLesbar(k.zeile[1])}, Titel ${D.titelLesbar(k.zeile[2])}` : "",
     ` · Datenstand ${F.datum(ds.meta.stand)}` + (ds.meta.lizenz ? ` · Lizenz ${ds.meta.lizenz}` : "")));
 
   // Erklärung
@@ -466,19 +477,21 @@ function verlaufTip(x, werte, ev) {
 // ---------- „Beides“: Einnahmen und Ausgaben übereinander ----------
 function renderBeides(root, ds, hh) {
   inHash();
-  const e = D.buildTree(ds, "art", "E", PL);
-  const a = D.buildTree(ds, "art", "A", PL);
+  const sicht = ["art", "ressort", "aufgabe"].find((x) => D.sichtVerfuegbar(ds, x));
+  const e = D.buildTree(ds, sicht, "E", PL);
+  const a = D.buildTree(ds, sicht, "A", PL);
+  if (!e.kinder.length || !a.kinder.length) { root.append(h("p", { class: "hinweis" }, `Für diese Zahlen enthält die Quelle nur ${a.kinder.length ? wort("A", hh) : wort("E", hh)}. Bitte die Richtung einzeln wählen.`)); return; }
   const skala = Math.max(e.flaeche, a.flaeche);
   const karte = h("section", { class: "karte" });
   karte.append(h("div", { class: "karte-kopf" }, h("h2", {}, "Woher das Geld kommt und wohin es geht"), h("button", { class: "knopf", onclick: () => bildBeides(ds, hh, e, a) }, "Bild teilen")));
   const text = (v) => wertText(v, null, hh, ds.meta.jahr, true, S.e === "pct" ? "eur" : S.e);
   const hover = (t, ev, anteil, anker) => t ? zeigeTip(tipZeilen(F.euro(t.wert), t.name, `${F.prozent(anteil)} des Ganzen`), ev, anker) : zeigeTip(null);
-  segmentbalken(karte, e.kinder.map((k) => ({ name: k.name, wert: k.wert, id: k.id })), { skala, text, titel: `Einnahmen: ${F.euro(e.wert)}`, onHover: hover, onClick: (t) => { if (t.id) { S.r = "E"; S.s = "art"; S.p = [t.id]; render(); } } });
-  segmentbalken(karte, a.kinder.map((k) => ({ name: k.name, wert: k.wert, id: k.id })), { skala, text, titel: `Ausgaben: ${F.euro(a.wert)}`, onHover: hover, onClick: (t) => { if (t.id) { S.r = "A"; S.s = "art"; S.p = [t.id]; render(); } } });
+  segmentbalken(karte, e.kinder.map((k) => ({ name: k.name, wert: k.wert, id: k.id })), { skala, text, titel: `${wort("E", hh)}: ${F.euro(e.wert)}`, onHover: hover, onClick: (t) => { if (t.id) { S.r = "E"; S.s = sicht; S.p = [t.id]; render(); } } });
+  segmentbalken(karte, a.kinder.map((k) => ({ name: k.name, wert: k.wert, id: k.id })), { skala, text, titel: `${wort("A", hh)}: ${F.euro(a.wert)}`, onHover: hover, onClick: (t) => { if (t.id) { S.r = "A"; S.s = sicht; S.p = [t.id]; render(); } } });
   const saldo = e.wert - a.wert;
-  const kredite = e.kinder.find((k) => k.code === "3");
+  const kredite = sicht === "art" && hh.art !== "kommune" ? e.kinder.find((k) => k.code === "3") : null;
   karte.append(h("p", { class: "hinweis" },
-    Math.abs(saldo) < 1e6 ? "Einnahmen und Ausgaben sind im Haushaltsplan gleich hoch: Was an Steuern und anderen Einnahmen fehlt, wird über Kredite und Rücklagen gedeckt." : `Unterschied: ${F.euro(saldo)}.`,
+    Math.abs(saldo) < 1e6 ? "Einnahmen und Ausgaben sind im Haushaltsplan gleich hoch: Was an Steuern und anderen Einnahmen fehlt, wird über Kredite und Rücklagen gedeckt." : `${saldo < 0 ? "Fehlbetrag" : "Überschuss"}: ${F.euro(Math.abs(saldo))}.`,
     kredite ? ` Schuldenaufnahmen und Rücklagenentnahmen (Hauptgruppe 3) machen ${F.euro(kredite.wert)} aus.` : ""));
   karte.append(h("p", { class: "hinweis" }, "Tippe auf einen Abschnitt, um ihn im Detail zu öffnen. Beide Balken haben denselben Maßstab."));
   root.append(karte);
@@ -496,7 +509,7 @@ async function bildTeilen(ds, hh, knoten, gesamt) {
     } else {
       svg = offscreenSvg((box) => balkenSvg(box, knoten.kinder.slice(0, 25).map((k) => ({ name: k.name, wert: wertIn(k.wert, gesamt, hh, ds.meta.jahr), text: wertText(k.wert, gesamt, hh, ds.meta.jahr) })), W), W);
     }
-    const blob = await alsPng({ titel, untertitel, quelle: quelleText(ds) + (knoten.zeile ? `, Kapitel ${knoten.zeile[1]}` : ""), svg });
+    const blob = await alsPng({ titel, untertitel, quelle: quelleText(ds) + (knoten.zeile ? `, Kapitel ${D.kapLesbar(knoten.zeile[1])}` : ""), svg });
     await teilen(blob, `haushalt-${hh.id}-${ds.meta.jahr}.png`);
   } catch (e) { meldung(e.message); }
 }
@@ -521,7 +534,7 @@ function kontextText(k, gesamt, ds, hh) {
     `Jahr: ${ds.meta.jahr}, ${ART_TEXT[ds.meta.art]}, Status: ${STATUS_TEXT[ds.meta.status] || ds.meta.status || "unbekannt"}`,
     `Richtung: ${S.r === "E" ? "Einnahmen" : "Ausgaben"}, gegliedert nach ${SICHTEN[S.s]}`,
     `Posten: ${k.id === "root" ? "Gesamthaushalt" : pfad}`,
-    k.zeile ? `Kapitel ${k.zeile[1]}, Titel ${D.titelLesbar(k.zeile[2])}, Funktion ${k.zeile[4] || "–"}, Gruppe ${k.zeile[5] || "–"}` : null,
+    k.zeile ? `Kapitel ${D.kapLesbar(k.zeile[1])}, Titel ${D.titelLesbar(k.zeile[2])}, Funktion ${k.zeile[4] || "–"}, Gruppe ${k.zeile[5] || "–"}` : null,
     `Betrag: ${F.euro(k.wert, { genau: true })} (${F.prozent((k.wert / gesamt) * 100)} des Gesamthaushalts von ${F.euro(gesamt)})`,
     bz.einwohner ? `Pro Kopf: ${F.proKopf(k.wert / bz.einwohner)}` : null,
     k.kinder.length ? "Größte Unterposten:\n" + k.kinder.slice(0, 12).map((c) => `- ${c.name}: ${F.euro(c.wert)}`).join("\n") : null,
@@ -603,14 +616,21 @@ async function renderVerlauf() {
   const karte = h("section", { class: "karte" });
   root.append(karte);
   const fokusName = S.p.length ? (await nameFuerPfad(hh)) : null;
-  karte.append(h("div", { class: "karte-kopf" }, h("h2", {}, `${hh.name}: ${fokusName ? fokusName : "Ausgaben, Steuern und Kredite"} im Zeitverlauf`)));
+  karte.append(h("div", { class: "karte-kopf" }, h("h2", {}, `${hh.name}: ${fokusName ? fokusName : hh.art === "kommune" ? "Aufwendungen, Erträge und Steuern" : "Ausgaben, Steuern und Kredite"} im Zeitverlauf`)));
   const diag = h("div", { class: "diagramm" });
   karte.append(diag);
   const id = S.p.length ? S.p[S.p.length - 1] : "root";
   // Gesamtansicht: Ausgaben, Steuern und Kredite. (Einnahmen insgesamt = Ausgaben, weil Kredite als Einnahme zählen.)
+  const aktDs = await aktuellerDatensatz();
+  const hatArt = aktDs && D.sichtVerfuegbar(aktDs, "art");
+  const grundSicht = aktDs && D.sichtVerfuegbar(aktDs, S.s) ? S.s : ["aufgabe", "ressort", "art"].find((x) => aktDs && D.sichtVerfuegbar(aktDs, x));
   const reihenDef = S.p.length
     ? [{ r: S.r === "AE" ? "A" : S.r, sicht: S.s, id, name: fokusName }]
-    : [{ r: "A", sicht: S.s, id: "root", name: "Ausgaben" }, { r: "E", sicht: "art", id: "g1:0", name: "Steuern und Abgaben" }, { r: "E", sicht: "art", id: "g2:32", name: "Kredite (Kreditmarkt)" }];
+    : hh.art === "kommune"
+      ? [{ r: "A", sicht: "art", id: "root", name: "Aufwendungen" }, { r: "E", sicht: "art", id: "root", name: "Erträge" }, { r: "E", sicht: "art", id: "g3:101", name: "Steuern" }]
+      : hatArt
+        ? [{ r: "A", sicht: grundSicht, id: "root", name: "Ausgaben" }, { r: "E", sicht: "art", id: "g1:0", name: "Steuern und Abgaben" }, { r: "E", sicht: "art", id: "g2:32", name: "Kredite (Kreditmarkt)" }]
+        : [{ r: "A", sicht: grundSicht, id: "root", name: "Ausgaben" }, { r: "E", sicht: grundSicht, id: "root", name: "Einnahmen" }];
   const serien = [];
   const tabZeilen = new Map();
   for (const [i, def] of reihenDef.entries()) {
@@ -631,7 +651,7 @@ async function renderVerlauf() {
   requestAnimationFrame(zeichne);
   beiGroesse(diag, zeichne);
   karte.append(h("p", { class: "hinweis" }, "Durchgezogen: tatsächliche Zahlen (Ist). Gestrichelt: Plan (Soll). Die Ist-Zahlen eines Jahres gibt es erst einige Monate nach Jahresende."
-    + (S.p.length ? "" : " Einnahmen insgesamt sind immer so hoch wie die Ausgaben, weil Kredite und Rücklagen als Einnahme zählen. Deshalb sind hier Steuern und Kredite einzeln gezeigt.")
+    + (S.p.length ? "" : hh.art === "kommune" ? " Liegen die Aufwendungen über den Erträgen, hat die Stadt ein Defizit, das sie aus Rücklagen oder Krediten decken muss." : hatArt ? " Einnahmen insgesamt sind immer so hoch wie die Ausgaben, weil Kredite und Rücklagen als Einnahme zählen. Deshalb sind hier Steuern und Kredite einzeln gezeigt." : "")
     + (S.e === "eur" ? " Beträge sind nicht um die Inflation bereinigt." : "")));
   const spalten = [...new Set([...tabZeilen.values()].flatMap((o) => Object.keys(o)))].sort();
   const tab = h("details", { class: "tabelle-wrap" }, h("summary", {}, "Als Tabelle zeigen"));
@@ -730,7 +750,7 @@ function renderQuellen() {
     sek.append(art);
   }
   sek.append(h("h3", {}, "Aktualisieren"));
-  sek.append(h("p", {}, `Die Bundesdaten werden einmal im Monat automatisch geprüft. Letzte Datenzusammenstellung: ${F.datum(IDX.stand)}.`));
+  sek.append(h("p", {}, `Die Bundesdaten werden einmal im Monat automatisch geprüft. Zuletzt geprüft: ${F.datum(IDX.stand)}. Bei Bayern, Sachsen-Anhalt, Berlin und Iserlohn erkennt die automatische Prüfung neue Jahrgänge noch nicht von selbst; dafür bitte Claude Bescheid geben.`));
   const status = h("p", { class: "hinweis" });
   sek.append(h("button", { class: "knopf haupt", onclick: async () => { status.textContent = "Starte …"; status.textContent = await aktualisieren(IDX); } }, "Daten jetzt aktualisieren"), status);
   sek.append(h("h3", {}, "Begriffe"));
@@ -823,7 +843,7 @@ async function start() {
     app().replaceChildren(fehlerBox(e));
     return;
   }
-  $("#stand").textContent = `Datenstand ${F.datum(IDX.stand)}`;
+  $("#stand").textContent = `Zuletzt geprüft ${F.datum(IDX.stand)}`;
   await render();
   window.addEventListener("hashchange", () => { ausHash(); render(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") zeigeTip(null); });

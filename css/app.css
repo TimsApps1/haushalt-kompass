@@ -250,3 +250,10 @@ table.daten { width: 100%; border-collapse: collapse; font-size: .9rem; }
 details summary { cursor: pointer; color: var(--accent); margin: 8px 0; }
 @media print { .kopfzeile, .filter, .suche, .karte-knoepfe, .fuss { display: none; } body { background: #fff; } }
 .werte dd .klein { display: block; font-size: .8rem; color: var(--ink-2); }
+@media (max-width: 600px) {
+  main { padding: 12px; }
+  .filter { gap: 8px 10px; }
+  .schalter button { padding: 6px 8px; font-size: .9rem; }
+  select { min-height: 36px; padding: 6px 8px; }
+  .karte, .detail { padding: 12px; }
+}

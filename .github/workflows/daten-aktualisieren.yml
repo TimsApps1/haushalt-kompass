@@ -1,0 +1,56 @@
+# Lädt die amtlichen Haushaltsdaten neu und veröffentlicht sie.
+# Läuft automatisch am 3. jedes Monats und jederzeit über „Run workflow“ (auch über den Knopf in der App).
+name: Daten aktualisieren
+
+on:
+  schedule:
+    - cron: "17 4 3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daten
+  cancel-in-progress: false
+
+jobs:
+  aktualisieren:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Werkzeuge installieren
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+          pip install -q xlrd openpyxl
+      - name: Bund
+        run: node scripts/fetch-bund.mjs
+      - name: Nordrhein-Westfalen
+        continue-on-error: true
+        run: python3 scripts/fetch_nrw.py
+      - name: Berlin
+        continue-on-error: true
+        run: node scripts/fetch-be.mjs
+      - name: Bayern und Sachsen-Anhalt
+        continue-on-error: true
+        run: node scripts/fetch-funktionen-pdf.mjs
+      - name: Iserlohn
+        continue-on-error: true
+        run: node scripts/fetch-iserlohn.mjs
+      - name: Prüfen
+        run: node scripts/pruefen.mjs
+      - name: Veröffentlichen
+        run: |
+          git config user.name "Haushalt-Kompass (automatisch)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Keine Änderungen."; exit 0; fi
+          git commit -m "Daten aktualisiert ($(date -u +%Y-%m-%d))"
+          git push

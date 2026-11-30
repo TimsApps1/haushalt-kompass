@@ -78,8 +78,8 @@ function nameFuer(prefix, code, ds, pl) {
   switch (prefix) {
     case "ep": return d.ep?.[code] || `Einzelplan ${code}`;
     case "kap": return d.kap?.[code] || `Kapitel ${code}`;
-    case "f1": case "f2": case "f3": return d.fkz?.[code] || pl?.funktionen?.[code] || `Funktion ${code}`;
-    case "g1": case "g2": case "g3": return d.grp?.[code] || (pl?.gruppen?.[code]) || `Gruppe ${code}`;
+    case "f1": case "f2": case "f3": return d.fkz?.[code] || pl?.funktionen?.[code] || null;
+    case "g1": case "g2": case "g3": return d.grp?.[code] || pl?.gruppen?.[code] || null;
   }
   return code;
 }
@@ -97,27 +97,34 @@ export function buildTree(ds, sicht, ea, pl) {
   let prefixe = SICHT_PREFIX[sicht];
   if (sicht === "ressort" && ds.meta.ohneEinzelplan) { ebenen = ebenen.slice(1); prefixe = prefixe.slice(1); }
   const root = { id: "root", name: ea === "E" ? "Einnahmen" : "Ausgaben", wert: 0, flaeche: 0, kinder: [], ebene: 0, map: new Map() };
+  const spalte = { ressort: 1, aufgabe: 4, art: 5 }[sicht];
   for (const z of ds.zeilen) {
     if (z[0] !== ea) continue;
+    if (ds.meta.zeilenJeSicht && !z[spalte]) continue; // Zeile gehört zu einer anderen Gliederung
     let node = root;
     for (let i = 0; i < ebenen.length; i++) {
       const code = ebenen[i](z);
       const id = `${prefixe[i]}:${code}`;
       let k = node.map.get(id);
       if (!k) {
-        k = { id, code, name: nameFuer(prefixe[i], code, ds, pl), wert: 0, flaeche: 0, kinder: [], ebene: i + 1, map: new Map(), eltern: node, art: prefixe[i] };
+        const nm = nameFuer(prefixe[i], code, ds, pl) || (node.id !== "root" ? node.name : (prefixe[i][0] === "f" ? `Funktion ${code}` : `Gruppe ${code}`));
+        k = { id, code, name: nm, wert: 0, flaeche: 0, kinder: [], ebene: i + 1, map: new Map(), eltern: node, art: prefixe[i] };
         node.map.set(id, k);
         node.kinder.push(k);
       }
       node = k;
     }
+    if (!z[2]) { node.eigen = (node.eigen || 0) + z[6]; continue; } // nur bis zur Funktion bekannt
     const tid = `t:${z[1]}:${z[2]}`;
     const blatt = { id: tid, code: z[2], name: z[3] || `Titel ${z[2]}`, wert: z[6], flaeche: Math.max(0, z[6]), kinder: [], ebene: ebenen.length + 1, eltern: node, art: "titel", zeile: z };
     node.kinder.push(blatt);
   }
   // Summen von unten nach oben
   (function summe(n) {
-    if (!n.kinder.length) return;
+    if (!n.kinder.length) {
+      if (n.eigen != null) { n.wert = n.eigen; n.flaeche = Math.max(0, n.eigen); }
+      return;
+    }
     n.wert = 0; n.flaeche = 0;
     for (const k of n.kinder) { summe(k); n.wert += k.wert; n.flaeche += Math.max(0, k.flaeche); }
     n.kinder.sort((a, b) => b.flaeche - a.flaeche || b.wert - a.wert);
@@ -210,6 +217,14 @@ export function suche(ds, sicht, pl, q, max = 60) {
   }
   treffer.sort((a, b) => Math.abs(b.knoten.wert) - Math.abs(a.knoten.wert));
   return treffer.slice(0, max);
+}
+
+/** Kapitelnummer lesbar: Bund "1101", NRW "03110" → "03 110", Berlin-Bezirk "313300" → "3300" */
+export function kapLesbar(k) {
+  if (!k) return "";
+  if (k.length === 5) return `${k.slice(0, 2)} ${k.slice(2)}`;
+  if (k.length === 6) return k.slice(2);
+  return k;
 }
 
 /** Titelnummer lesbar: "63601" → "636 01" */

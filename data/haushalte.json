@@ -291,7 +291,72 @@
    "id": "nrw",
    "name": "Nordrhein-Westfalen",
    "art": "land",
-   "datensaetze": [],
+   "datensaetze": [
+    {
+     "teil": "kern",
+     "jahr": 2022,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2023-12-01",
+     "datei": "laender/nrw-kern-2022-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2022,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2022-11-29",
+     "datei": "laender/nrw-kern-2022-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2023,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2024-12-02",
+     "datei": "laender/nrw-kern-2023-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2023,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2023-02-10",
+     "datei": "laender/nrw-kern-2023-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2024,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2025-11-27",
+     "datei": "laender/nrw-kern-2024-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2024,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2025-01-13",
+     "datei": "laender/nrw-kern-2024-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2025,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2025-01-27",
+     "datei": "laender/nrw-kern-2025-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2026,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-02-12",
+     "datei": "laender/nrw-kern-2026-soll.json"
+    }
+   ],
    "einwohner": {
     "2012": 17546226,
     "2013": 17552064,
@@ -325,13 +390,58 @@
     "2025": 909410812000
    },
    "einwohnerQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen",
-   "bipQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen"
+   "bipQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen",
+   "beschreibung": "Landeshaushalt Nordrhein-Westfalen bis auf jeden Titel: Plan 2022–2026, tatsächliche Zahlen (Ist) aus den Haushaltsrechnungen.",
+   "quellen": [
+    {
+     "titel": "Ministerium der Finanzen NRW: Haushaltsdaten",
+     "url": "https://www.haushalt.fm.nrw.de/"
+    },
+    {
+     "titel": "open.nrw: Haushaltsplan und Haushaltsrechnung NRW (Rohdaten)",
+     "url": "https://open.nrw/dataset/nrw__haushaltsplan__1572506725"
+    }
+   ],
+   "zeitreihen": "laender/nrw-zeitreihen.json"
   },
   {
    "id": "by",
    "name": "Bayern",
    "art": "land",
-   "datensaetze": [],
+   "datensaetze": [
+    {
+     "teil": "kern",
+     "jahr": 2024,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-05-15",
+     "datei": "laender/by-kern-2024-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2025,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-05-15",
+     "datei": "laender/by-kern-2025-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2026,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-05-15",
+     "datei": "laender/by-kern-2026-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2027,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-05-15",
+     "datei": "laender/by-kern-2027-soll.json"
+    }
+   ],
    "einwohner": {
     "2012": 12472612,
     "2013": 12533994,
@@ -365,13 +475,54 @@
     "2025": 824243229000
    },
    "einwohnerQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen",
-   "bipQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen"
+   "bipQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen",
+   "beschreibung": "Staatshaushalt Bayern nach Aufgabenbereichen (Funktionen, dreistellig): Plan 2026 und 2027 (Doppelhaushalt), tatsächliche Ausgaben 2024 und 2025. Bayern veröffentlicht die Titel nur als PDF, deshalb gibt es hier keine Gliederung nach Ministerien und Titeln.",
+   "quellen": [
+    {
+     "titel": "Bayerisches Staatsministerium der Finanzen und für Heimat: Haushaltspläne",
+     "url": "https://www.stmfh.bayern.de/haushalt/haushaltsplaene/"
+    }
+   ],
+   "zeitreihen": "laender/by-zeitreihen.json"
   },
   {
    "id": "be",
    "name": "Berlin",
    "art": "land",
-   "datensaetze": [],
+   "datensaetze": [
+    {
+     "teil": "kern",
+     "jahr": 2024,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2025-02-18",
+     "datei": "laender/be-kern-2024-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2025,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2025-02-18",
+     "datei": "laender/be-kern-2025-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2026,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-02-12",
+     "datei": "laender/be-kern-2026-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2027,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-02-12",
+     "datei": "laender/be-kern-2027-soll.json"
+    }
+   ],
    "einwohner": {
     "2012": 3343977,
     "2013": 3377987,
@@ -405,13 +556,50 @@
     "2025": 218287933000
    },
    "einwohnerQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen",
-   "bipQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen"
+   "bipQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen",
+   "beschreibung": "Landeshaushalt Berlin bis auf jeden Titel, einschließlich der zwölf Bezirke. Doppelhaushalte 2024/2025 und 2026/2027 (Plan). Ältere Haushalte und Ist-Zahlen stellt Berlin nicht als Tabelle für den automatischen Abruf bereit.",
+   "quellen": [
+    {
+     "titel": "Senatsverwaltung für Finanzen Berlin: Haushaltsdaten (Open Data)",
+     "url": "https://www.berlin.de/sen/finanzen/service/daten/"
+    },
+    {
+     "titel": "Berlin: Haushalt und Finanzen",
+     "url": "https://www.berlin.de/sen/finanzen/haushalt/"
+    }
+   ],
+   "zeitreihen": "laender/be-zeitreihen.json"
   },
   {
    "id": "st",
    "name": "Sachsen-Anhalt",
    "art": "land",
-   "datensaetze": [],
+   "datensaetze": [
+    {
+     "teil": "kern",
+     "jahr": 2024,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-11-30",
+     "datei": "laender/st-kern-2024-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2025,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-11-30",
+     "datei": "laender/st-kern-2025-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2026,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-11-30",
+     "datei": "laender/st-kern-2026-soll.json"
+    }
+   ],
    "einwohner": {
     "2012": 2267234,
     "2013": 2249266,
@@ -445,13 +633,88 @@
     "2025": 81755341000
    },
    "einwohnerQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen",
-   "bipQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen"
+   "bipQuelle": "Arbeitskreis VGR der Länder, Reihe 1 Band 1, Berechnungsstand August 2025/Februar 2026, statistikportal.de (Einwohner: Jahresdurchschnitt; BIP: jeweilige Preise) – https://www.statistikportal.de/de/vgrdl/publikationen",
+   "beschreibung": "Landeshaushalt Sachsen-Anhalt nach Aufgabenbereichen (Funktionen, dreistellig): Plan 2024, 2025 und 2026. Sachsen-Anhalt veröffentlicht die Titel nur als PDF, deshalb gibt es hier keine Gliederung nach Ministerien und Titeln. Für 2027 gibt es noch keinen beschlossenen Haushalt.",
+   "quellen": [
+    {
+     "titel": "Ministerium der Finanzen Sachsen-Anhalt: Haushalt",
+     "url": "https://mf.sachsen-anhalt.de/finanzen/haushalt/page"
+    }
+   ],
+   "zeitreihen": "laender/st-zeitreihen.json"
   },
   {
    "id": "iserlohn",
    "name": "Stadt Iserlohn",
    "art": "kommune",
-   "datensaetze": []
+   "datensaetze": [
+    {
+     "teil": "kern",
+     "jahr": 2022,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-11-30",
+     "datei": "kommunen/iserlohn-kern-2022-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2023,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-11-30",
+     "datei": "kommunen/iserlohn-kern-2023-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2024,
+     "art": "ist",
+     "status": "abgeschlossen",
+     "stand": "2026-11-30",
+     "datei": "kommunen/iserlohn-kern-2024-ist.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2024,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-11-30",
+     "datei": "kommunen/iserlohn-kern-2024-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2025,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-11-30",
+     "datei": "kommunen/iserlohn-kern-2025-soll.json"
+    },
+    {
+     "teil": "kern",
+     "jahr": 2026,
+     "art": "soll",
+     "status": "beschlossen",
+     "stand": "2026-11-30",
+     "datei": "kommunen/iserlohn-kern-2026-soll.json"
+    }
+   ],
+   "beschreibung": "Haushalt der Stadt Iserlohn (Ergebnisplan nach NKF): Plan 2024–2026 nach Produktbereichen und Produktgruppen sowie nach Ertrags- und Aufwandsarten, tatsächliche Ergebnisse 2022–2024 nach Arten.",
+   "quellen": [
+    {
+     "titel": "Stadt Iserlohn: Städtische Finanzen (Haushaltspläne, Haushaltssatzungen, interaktiver Haushalt)",
+     "url": "https://www.iserlohn.de/rathaus-politik/rathaus/staedtische-finanzen"
+    }
+   ],
+   "zeitreihen": "kommunen/iserlohn-zeitreihen.json",
+   "einwohner": {
+    "2018": 92666,
+    "2019": 92174,
+    "2020": 91815,
+    "2021": 91873,
+    "2022": 92001,
+    "2023": 91884,
+    "2024": 91811
+   },
+   "einwohnerQuelle": "IT.NRW, Kommunalprofil Iserlohn, Bevölkerung am 31.12. (Landesdatenbank, Stand 15.01.2026) – https://statistik.nrw/sites/default/files/municipalprofiles/l05962024.pdf"
   }
  ]
 }
