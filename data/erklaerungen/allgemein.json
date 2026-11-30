@@ -1,1 +1,790 @@
-{}
+{
+ "f1:0": {
+  "text": "Hier steht das Geld für die Grundaufgaben des Staates: Parlamente und Ministerien, auswärtige Angelegenheiten, Verteidigung, Polizei und Brandschutz, Gerichte und Justizvollzug sowie die Steuer- und Zollverwaltung. Auch der Bundesnachrichtendienst und die Bundesnetzagentur zählen dazu.\n\nIn diesem Bereich stecken viele Pensionen. Der Funktionenplan ordnet Versorgung und Beihilfen ehemaliger Beschäftigter oft der Aufgabe zu, für die sie gearbeitet haben, etwa der öffentlichen Sicherheit oder der Finanzverwaltung. Was dort nicht erfasst ist, sammelt die Funktion 018. Die Verteidigung ist laut Plan eine reine Bundesaufgabe und fehlt deshalb in Landeshaushalten.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f1:1": {
+  "text": "Dieser Bereich bezahlt Schulen und Hochschulen, BAföG, Volkshochschulen und die Forschung außerhalb der Universitäten, etwa an Max-Planck- oder Fraunhofer-Instituten. Dazu kommen Theater, Museen, Bibliotheken, Denkmalschutz und Zuschüsse an Religionsgemeinschaften.\n\nEiniges liegt woanders, als man erwartet. Kitas stehen bei der sozialen Sicherung (Oberfunktion 27). Die Hochschulen der Bundeswehr und die Wehrforschung gehören zur Verteidigung, deutsche Schulen im Ausland zu den auswärtigen Angelegenheiten. Umgekehrt zählen bei den Ländern die Pensionen und Beihilfen ehemaliger Beschäftigter von Schulen und Hochschulen hierher (Funktionen 118 und 138).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f1:2": {
+  "text": "Hier stehen Zuschüsse an Renten-, Kranken-, Pflege- und Arbeitslosenversicherung, Kindergeld und Elterngeld, Wohngeld, die Grundsicherung für Arbeitsuchende nach dem SGB II, Sozialhilfe, Kinder- und Jugendhilfe und die Kindertagesbetreuung.\n\nRenten erscheinen hier nicht als Einzelzahlungen. Die Rentenversicherung ist ein eigener Träger im öffentlichen Bereich; der Haushalt zahlt ihr Zuschüsse (Funktion 221). Zwei Zuordnungen überraschen: Das Wohngeld steht hier und nicht beim Wohnungswesen, und die Kitas zählen zur sozialen Sicherung statt zur Bildung. Einige Zuschüsse an die Sozialversicherung sind laut Plan reine Bundesaufgaben, etwa an die Rentenversicherung und die Bundesagentur für Arbeit.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "f1:3": {
+  "text": "Dazu gehören die Finanzierung von Krankenhäusern, Arznei- und Lebensmittelkontrolle, Sportanlagen und Schwimmbäder, Parks und Spielplätze sowie Umwelt- und Naturschutz. Auch die Zwischen- und Endlagerung radioaktiver Abfälle ist hier eingeordnet.\n\nMehrere Kliniken stehen woanders: Hochschulkliniken bei den Hochschulen, Bundeswehrkrankenhäuser bei der Verteidigung, Gefängniskrankenhäuser beim Justizvollzug. Die Zuschüsse an die Krankenversicherung zählen zur sozialen Sicherung (Funktion 224). Der Maßregelvollzug gehört dagegen zu den Krankenhäusern in diesem Bereich (Funktion 312).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f1:4": {
+  "text": "Hier geht es um sozialen Wohnungsbau und die Modernisierung von Wohngebäuden, um Kataster und Vermessung, Landes- und Regionalplanung und die Städtebauförderung, etwa für die Erneuerung historischer Stadtkerne. Dazu kommen kommunale Gemeinschaftsdienste wie Dorfgemeinschaftshäuser und Mehrzweckhallen.\n\nDas Wohngeld gehört zur sozialen Sicherung (Funktion 233), Wohnheime für Studierende zur Bildungsförderung (Funktion 142). Abwasser, Abfall und Straßenreinigung führt der Plan bei der Energie- und Wasserwirtschaft (Oberfunktion 64), die Straßenbeleuchtung beim Verkehr (Funktion 726). Die Wohnungsbauprämie ist laut Plan eine reine Bundesaufgabe.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f1:5": {
+  "text": "Dieser Bereich bezahlt die Agrar- und Forstverwaltung, Flurbereinigung und Dorferneuerung, Marktstützung und EU-Marktordnung, Tierzucht, Tiergesundheit und Tierschutz sowie Forstbetriebe und die Förderung der Fischerei. Dazu gehören Maßnahmen der Gemeinschaftsaufgabe „Verbesserung der Agrarstruktur und des Küstenschutzes“.\n\nNicht alles aus dieser Gemeinschaftsaufgabe landet hier. Küstenschutz und wasserwirtschaftliche Maßnahmen zählt der Plan zur Wasserwirtschaft (Oberfunktion 62). Die Alterssicherung der Landwirte steht bei der Sozialversicherung (Funktion 226), landwirtschaftliche Lehr- und Versuchsanstalten bei der Forschung (Funktion 165).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f1:6": {
+  "text": "Hier stehen Wirtschaftsförderung und Versorgung: Hochwasser- und Küstenschutz, Hilfen für Bergbau, Werften und Stahlindustrie, Förderung von Handwerk und Mittelstand, Energieversorgung, Exportförderung und Tourismus sowie regionale Wirtschaftsförderung. Auch Behörden wie das Bundeskartellamt gehören dazu.\n\nAbwasser, Abfallwirtschaft und Straßenreinigung sind ebenfalls hier eingeordnet (Oberfunktion 64). Bürgschaften, Garantien und sonstige Gewährleistungen führt der Plan unter Oberfunktion 68. Der Rückbau kerntechnischer Versuchsanlagen zählt zur Kernenergie in diesem Bereich, die Endlagerung radioaktiver Abfälle dagegen zur Hauptfunktion 3.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f1:7": {
+  "text": "Dieser Bereich bezahlt Straßen von der Autobahn bis zur Gemeindestraße, Wasserstraßen und Häfen, Eisenbahnen und öffentlichen Nahverkehr, die Luftfahrt sowie Post, Telekommunikation und Rundfunk. Dazu gehören Behörden wie das Kraftfahrt-Bundesamt und das Eisenbahn-Bundesamt.\n\nEinige Zuordnungen überraschen. Die Deutsche Welle ist als Rundfunkanstalt hier eingeordnet (Funktion 772). Die Straßenbeleuchtung zählt zum Straßenverkehr, die Straßenreinigung zur Hauptfunktion 6. Die Schülerbeförderung gehört zur Bildungsförderung (Funktion 145), der Wetterdienst einschließlich Flugwetterdienst zur öffentlichen Sicherheit (Funktion 046).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f1:8": {
+  "text": "Dieser Bereich sammelt Einnahmen und Ausgaben, die den Haushalt als Ganzes betreffen: Steuern und Finanzausgleich, Kredite und Zinsen, Grund- und Kapitalvermögen, Rücklagen und Globalposten.\n\nWer hier eine Fachaufgabe sucht, findet keine. Auf der Einnahmenseite stehen die Steuern, auf der Ausgabenseite die Zinsen für die Schulden. Auch zentral veranschlagte Beihilfen für Beschäftigte und haushaltstechnische Verrechnungen gehören dazu. Globale Minderausgaben, also zum Ausgleich des Haushalts geplante Einsparungen ohne festen Zweck, können den Wert in diesem Bereich senken.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "f2:01": {
+  "text": "Hierzu gehören Bundespräsident, Parlamente und Fraktionen, Regierung und Ministerien, Rechnungshöfe und Datenschutzbeauftragte sowie die Ausgaben für Wahlen. Auch Bezirksregierungen, Landratsämter und das Bundesverwaltungsamt zählen dazu.\n\nZwei Posten erwartet man hier kaum. Funktion 018 sammelt Versorgung und Beihilfen aller Pensionärinnen und Pensionäre, die nicht bei Verteidigung, Sicherheit, Justiz, Finanzverwaltung, Schulen oder Hochschulen gezählt werden. Und unter „Sonstige allgemeine Staatsaufgaben“ (Funktion 019) stehen der Bundesnachrichtendienst und die Bundesnetzagentur. Ministerien buchen hier ihre Personal- und Sachausgaben, soweit diese keiner Fachaufgabe zugeordnet sind.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:02": {
+  "text": "Hier stehen die diplomatischen und konsularischen Vertretungen des Bundes, Beiträge an internationale Organisationen wie OSZE und OECD, humanitäre Hilfe im Ausland und die Pflege kultureller Beziehungen, etwa über das Goethe-Institut und den Deutschen Akademischen Austauschdienst.\n\nDie Entwicklungszusammenarbeit ist ebenfalls hier eingeordnet (Funktion 023). Dazu zählen bilaterale Technische und Finanzielle Zusammenarbeit, die GIZ und Zahlungen an die Weltbankgruppe. Auch die Förderung deutscher Schulen im Ausland gehört hierher und nicht zum Schulwesen. Die Auslandsvertretungen führt der Plan ausdrücklich als Bundesaufgabe.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:03": {
+  "text": "Diese Oberfunktion umfasst die Streitkräfte mit ihren Dienststellen, die zivile Bundeswehrverwaltung, Militärseelsorge, Wehrforschung und die Beiträge zur NATO. Sie ist laut Funktionenplan eine reine Bundesaufgabe und fehlt daher in Landeshaushalten.\n\nMehreres gehört hierher, was man anderswo suchen würde. Bundeswehrkrankenhäuser und die Hochschulen der Bundeswehr zählen zur Verteidigung, nicht zum Gesundheits- oder Hochschulwesen. Auch die Versorgung ehemaliger Soldatinnen und Soldaten (Funktion 039) und Leistungen an Reservistendienst Leistende nach dem Unterhaltssicherungsgesetz (Funktion 037) stehen hier.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:04": {
+  "text": "Hierzu gehören Polizei, Brandschutz, Bevölkerungs- und Katastrophenschutz, Verfassungsschutz und allgemeine Ordnungsaufgaben wie die Glücksspielaufsicht. Beim Bund fallen etwa die Bundespolizei, das Technische Hilfswerk und das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe darunter.\n\nZwei Zuordnungen überraschen: Rettungsdienste und Kampfmittelbeseitigung zählen zum Katastrophenschutz, und auch der Wetterdienst ist hier eingeordnet (Funktion 046). Den Brandschutz beschreibt der Plan als Maßnahmen und Einrichtungen der Länder. Die Pensionen ehemaliger Beschäftigter in diesem Bereich werden mitgezählt (Funktion 048).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:05": {
+  "text": "Hier stehen Gerichte und Staatsanwaltschaften sowie die Justizvollzugsanstalten mit ihren Gefängniskrankenhäusern. Selbst die Arbeitslosenversicherung für Inhaftierte zählt der Plan dazu.\n\nUnter „Sonstige Rechtsschutzaufgaben“ steht das Deutsche Patent- und Markenamt, außerdem Schiedsgerichte und sonstiges Schlichtungswesen. Der Maßregelvollzug gehört dagegen zum Gesundheitswesen (Funktion 312). Bei den Ländern kommen Pensionen und Beihilfen ehemaliger Beschäftigter im Rechtsschutz hinzu (Funktion 058, laut Plan nur Länder).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:06": {
+  "text": "Diese Oberfunktion bezahlt die Steuer- und Zollverwaltung, beim Bund etwa Hauptzollämter, das Bundeszentralamt für Steuern und das Informationstechnikzentrum Bund. Dazu kommen Schulden- und Vermögensverwaltung, Kassenverwaltungen und zentrale Besoldungs- und Versorgungsstellen.\n\nSie ist leicht mit der Hauptfunktion 8 zu verwechseln. Hier stehen die Behörden, die Steuern erheben und Schulden verwalten. Die Steuereinnahmen selbst und die Zinsen führt der Plan unter Finanzwirtschaft (Oberfunktionen 82 und 83). Pensionen ehemaliger Beschäftigter der Finanzverwaltung zählen hier mit (Funktion 068).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:11": {
+  "text": "Hier stehen alle allgemeinbildenden und beruflichen Schulen, öffentliche wie private: Grundschulen, Gymnasien, Gesamtschulen, Förderschulen, Berufsschulen und Fachschulen. Gezählt werden Personal einschließlich der Referendarinnen und Referendare, Schulbau und Unterhaltung, Lehr- und Lernmittel und schulische Betreuungsangebote.\n\nBei den Ländern gehören auch Pensionen und Beihilfen ehemaliger Beschäftigter der Schulen hierher (Funktion 118, laut Plan nur Länder). Einige Schulkosten stehen woanders: Schülerbeförderung und Zuschüsse für Schulbücher oder Klassenfahrten bei der Förderung für Schülerinnen und Schüler (Oberfunktion 14), deutsche Schulen im Ausland bei den auswärtigen Angelegenheiten. Schulturnhallen zählen dagegen zu den Schulen.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:12": {
+  "text": "Hier stehen alle allgemeinbildenden und beruflichen Schulen, öffentliche wie private: Grundschulen, Gymnasien, Gesamtschulen, Förderschulen, Berufsschulen und Fachschulen. Gezählt werden Personal einschließlich der Referendarinnen und Referendare, Schulbau und Unterhaltung, Lehr- und Lernmittel und schulische Betreuungsangebote.\n\nBei den Ländern gehören auch Pensionen und Beihilfen ehemaliger Beschäftigter der Schulen hierher (Funktion 118, laut Plan nur Länder). Einige Schulkosten stehen woanders: Schülerbeförderung und Zuschüsse für Schulbücher oder Klassenfahrten bei der Förderung für Schülerinnen und Schüler (Oberfunktion 14), deutsche Schulen im Ausland bei den auswärtigen Angelegenheiten. Schulturnhallen zählen dagegen zu den Schulen.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:13": {
+  "text": "Diese Oberfunktion bezahlt Universitäten, Fachhochschulen, Musik- und Kunsthochschulen, duale Hochschulen und Berufsakademien, deren Abschluss einem Hochschulabschluss gleichgestellt ist. Dazu kommen die Hochschulkliniken, Zahlungen von Bund und Ländern an die Deutsche Forschungsgemeinschaft und Einrichtungen wie Wissenschaftsrat und Stiftung für Hochschulzulassung.\n\nDie Unikliniken zählen also zu den Hochschulen, nicht zum Gesundheitswesen. Bei den Ländern sind auch Pensionen ehemaliger Hochschulbeschäftigter enthalten (Funktion 138, laut Plan nur Länder). Das BAföG steht bei Oberfunktion 14, die Forschung außerhalb der Hochschulen bei Oberfunktion 16 und die Hochschulen der Bundeswehr bei der Verteidigung.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:14": {
+  "text": "Hier steht die finanzielle Förderung von Menschen in Ausbildung: BAföG für Schülerinnen, Schüler und Studierende, Stipendien, Zuschüsse an Studentenwerke und das „Meister-BAföG“ für Teilnehmende an Aufstiegsfortbildungen.\n\nZwei Posten erwartet man hier kaum. Die Schülerbeförderung gehört dazu, also Fahrtkostenzuschüsse an Familien und Zahlungen an Bus- und Nahverkehrsunternehmen (Funktion 145). Auch Bau und Betrieb von Wohnheimen für Studierende zählt der Plan zur Förderung der Studierenden und nicht zum Wohnungswesen. Individuelle Zuschüsse für Schulbücher und Klassenfahrten stehen ebenfalls hier.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:15": {
+  "text": "Hierzu gehören Volkshochschulen und andere Weiterbildung, etwa Sprach-, Informatik- oder Umweltkurse, überbetriebliche Lehrwerkstätten, Sprachkurse für Spätaussiedlerinnen und Spätaussiedler sowie die Bundeszentrale und die Landeszentralen für politische Bildung. Auch Studienseminare für die Ausbildung von Lehrkräften und Fortbildungsstätten für Lehrkräfte stehen hier.\n\nDie Bezüge der Referendarinnen und Referendare zählen allerdings zu den Schulen (Oberfunktion 11/12). Musikschulen ordnet der Plan der Kultur zu, Jugendbildungsstätten der Jugendhilfe. Zuschüsse an Teilnehmende von Umschulungen im Rahmen der Arbeitsmarktförderung stehen bei der Arbeitsmarktpolitik (Funktion 253).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:16": {
+  "text": "Diese Oberfunktion bezahlt Forschung außerhalb der Hochschulen. Dazu gehören die gemeinsam von Bund und Ländern geförderten Helmholtz-Zentren, Max-Planck-, Fraunhofer- und Leibniz-Institute, außerdem staatliche Forschungsanstalten, geologische Landesämter, Materialprüfämter, wissenschaftliche Bibliotheken, Archive und Museen sowie Beiträge an CERN und EMBL.\n\nZwei Forschungsbereiche fehlen hier: Wehrforschung steht bei der Verteidigung (Funktion 036), die Deutsche Forschungsgemeinschaft bei den Hochschulen (Funktion 137). Umweltforschung ordnet der Plan dagegen ausdrücklich hier ein (Funktion 165), ebenso landwirtschaftliche Lehr- und Versuchsanstalten.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:18": {
+  "text": "Hier stehen Theater und Opernhäuser, Orchester und Chöre, Museen und Ausstellungen, Büchereien, Musikschulen, Filmförderung, Denkmalschutz und Gedenkstätten. Auch Zoos, Tierparks und botanische Gärten zählt der Funktionenplan zur Kultur. Unter „Kirchliche Angelegenheiten“ (Funktion 199) stehen Zuschüsse an Religionsgemeinschaften.\n\nZuschüsse an Religionsgemeinschaften für Schulen, soziale Einrichtungen oder Gesundheitseinrichtungen stehen allerdings bei der jeweiligen Fachaufgabe. Kulturarbeit im Ausland, etwa das Goethe-Institut, gehört zu den auswärtigen Angelegenheiten. Wissenschaftliche Bibliotheken und Museen führt der Plan bei der Forschung (Oberfunktion 16).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:19": {
+  "text": "Hier stehen Theater und Opernhäuser, Orchester und Chöre, Museen und Ausstellungen, Büchereien, Musikschulen, Filmförderung, Denkmalschutz und Gedenkstätten. Auch Zoos, Tierparks und botanische Gärten zählt der Funktionenplan zur Kultur. Unter „Kirchliche Angelegenheiten“ (Funktion 199) stehen Zuschüsse an Religionsgemeinschaften.\n\nZuschüsse an Religionsgemeinschaften für Schulen, soziale Einrichtungen oder Gesundheitseinrichtungen stehen allerdings bei der jeweiligen Fachaufgabe. Kulturarbeit im Ausland, etwa das Goethe-Institut, gehört zu den auswärtigen Angelegenheiten. Wissenschaftliche Bibliotheken und Museen führt der Plan bei der Forschung (Oberfunktion 16).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:21": {
+  "text": "Diese Oberfunktion bezahlt die Verwaltung im Sozialbereich: Personal, Sachkosten, Bauten und Beschaffungen der Sozial-, Jugend- und Versorgungsverwaltung, von Landeswohlfahrtsverbänden und der Aufsicht über die Sozialversicherung. Auch Erstattungen von Verwaltungskosten gehören dazu.\n\nDie Sozialleistungen selbst stehen in den Oberfunktionen 22 bis 29. Was bei einer Sozialbehörde für laufende Zwecke veranschlagt ist, ordnet der Plan dem jeweiligen Zweck zu. Zusätzlich gibt es die Verwaltungskostenerstattung nach dem SGB II (Funktion 211), die laut Plan nur der Bund verwendet.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:22": {
+  "text": "Hier stehen Zahlungen des Haushalts an die Sozialversicherungen: Zuschüsse an die allgemeine und die knappschaftliche Rentenversicherung, Leistungen an Kranken- und Pflegeversicherung, Zuschüsse an die Bundesagentur für Arbeit und für die Alterssicherung der Landwirte. Auch Zusatzversorgungskassen des öffentlichen Dienstes zählen dazu.\n\nRenten oder Leistungen der Krankenkassen werden hier nicht einzeln bezahlt. Die Sozialversicherungsträger gehören als eigene Einheiten zum öffentlichen Bereich und erhalten Zuschüsse oder Erstattungen. Die Zuschüsse an Renten- und Arbeitslosenversicherung und die Alterssicherung der Landwirte sind laut Plan Sache des Bundes. Als Träger der Unfallversicherung treten dagegen Bund und Länder auf.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "f2:23": {
+  "text": "Diese Oberfunktion umfasst Kindergeld und Kinderzuschlag, Elterngeld und Mutterschutz, Wohngeld, Leistungen nach dem Unterhaltsvorschussgesetz und die Förderung der Wohlfahrtspflege. Dazu kommen soziale Einrichtungen, etwa für Menschen mit Behinderungen, Wohnungslose und Pflegebedürftige sowie für Asylbewerberinnen und Asylbewerber.\n\nDas Wohngeld zählt damit zur sozialen Sicherung und nicht zum Wohnungswesen. Einrichtungen der Kinder- und Jugendhilfe und Kitas haben eigene Oberfunktionen (26 und 27). Zuschüsse an die Wohlfahrtspflege, die für individuelle Hilfen bestimmt sind, führt der Plan bei der Sozialhilfe (Oberfunktion 28).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:24": {
+  "text": "Hier stehen Leistungen der Sozialen Entschädigung nach dem SGB XIV, nach dem Häftlingshilfegesetz und den Rehabilitierungsgesetzen sowie die Wiedergutmachung für Opfer der nationalsozialistischen Verfolgung. Dazu kommen Hilfen für Spätaussiedlerinnen, Spätaussiedler und Vertriebene, Kriegsgräber, der Suchdienst und die Beseitigung deutscher Munition auf Grundstücken, die nicht dem Bund gehören.\n\nSeit dem Haushaltsjahr 2024 bündelt der Funktionenplan die Soziale Entschädigung an dieser Stelle. Mehrere andere Funktionen, etwa die Versorgung der Soldatinnen und Soldaten, der Katastrophenschutz oder der Gesundheitsschutz, verweisen seither für solche Leistungen ausdrücklich auf Funktion 241.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:25": {
+  "text": "Diese Oberfunktion bezahlt die Grundsicherung für Arbeitsuchende nach dem SGB II, also das Arbeitslosengeld II und die Leistungen für Unterkunft und Heizung, sowie die aktive Arbeitsmarktpolitik. Dazu zählen Fortbildung und Umschulung, Qualifizierung etwa für ältere Beschäftigte und Eingliederungsleistungen nach § 16 SGB II.\n\nDie Arbeitslosenversicherung gehört nicht hierher. Zuschüsse an die Bundesagentur für Arbeit stehen bei der Sozialversicherung (Funktion 225). Auch die Grundsicherung im Alter und bei Erwerbsminderung ist anders eingeordnet, nämlich bei den Leistungen nach dem SGB XII (Funktion 282).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:26": {
+  "text": "Hier steht die Kinder- und Jugendhilfe nach dem SGB VIII ohne Kitas: Jugendarbeit und Jugendverbandsarbeit, Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz, Förderung der Erziehung in der Familie, Hilfen zur Erziehung und weitere Aufgaben der Jugendhilfe. Gezählt werden Leistungen öffentlicher und anderer Träger sowie Bau und Betrieb von Einrichtungen.\n\nKitas und Tagespflege haben eine eigene Oberfunktion (27). Die Eingliederungshilfe für Menschen mit Behinderungen nach dem SGB IX steht bei Oberfunktion 28, die Jugendverwaltung bei der Sozialverwaltung (Funktion 219).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:27": {
+  "text": "Diese Oberfunktion bezahlt die Kindertagesbetreuung nach dem SGB VIII: Kindertageseinrichtungen öffentlicher und anderer Träger sowie die Tagespflege durch Tagesmütter und Tagesväter. Bau, Erhaltung und Betrieb eigener Einrichtungen zählen ebenso dazu wie die Förderung von Einrichtungen Dritter.\n\nKitas gehören im Funktionenplan zur sozialen Sicherung. Die Oberfunktion 15 „Sonstiges Bildungswesen“ schließt Tageseinrichtungen für Kinder ausdrücklich aus. Wo der Kita-Besuch ganz oder teilweise beitragsfrei ist, werden die Ausgaben dafür ebenfalls hier gezählt. Auch Sonderkindergärten nach dem SGB VIII stehen hier und nicht bei den Förderschulen.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:28": {
+  "text": "Hier stehen die Leistungen nach dem SGB XII und dem Asylbewerberleistungsgesetz sowie die Eingliederungshilfe für Menschen mit Behinderungen nach dem SGB IX. Dazu gehören Hilfe zum Lebensunterhalt, Grundsicherung im Alter und bei Erwerbsminderung und Hilfe zur Pflege.\n\nAuch Zuschüsse an die freie Wohlfahrtspflege werden hier gezählt, wenn sie für individuelle Hilfen bestimmt sind. Institutionelle oder pauschale Förderung steht dagegen bei Funktion 236. Alle Einnahmen im Zusammenhang mit Leistungen nach dem SGB XII gehören ebenfalls hierher, beim Asylbewerberleistungsgesetz etwa Kostenbeiträge und Erstattungen anderer Sozialleistungsträger. Flächenländer, die nicht weiter aufteilen können, nutzen die Sammelfunktion 286.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:29": {
+  "text": "Diese Oberfunktion sammelt soziale Aufgaben ohne eigene Funktion: familienpolitische Programme, Schuldnerberatung und Zahlungen nach dem SGB IX wie Ausgleichsabgaben oder den Ersatz von Fahrgeldausfällen für die unentgeltliche Beförderung schwerbehinderter Menschen. Auch Hilfsmaßnahmen bei Naturkatastrophen stehen hier.\n\nDazu kommen Maßnahmen zu Zuwanderung, Integration und Gleichstellung, soweit sie sich keiner Fachaufgabe zuordnen lassen. In der seit 2024 gültigen Fassung fehlen die Leistungen an Opfer von Gewalttaten; Leistungen der Sozialen Entschädigung stehen jetzt bei Funktion 241.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:31": {
+  "text": "Hierzu gehören die Gesundheitsverwaltung, die Finanzierung von Krankenhäusern, der Arbeitsschutz und der Gesundheitsschutz, etwa Arznei- und Lebensmittelkontrolle oder gesundheitliche Aufklärung. Auch der Maßregelvollzug zählt zu den Krankenhäusern.\n\nMehrere Klinikarten stehen woanders: Hochschulkliniken bei den Hochschulen (Funktion 132), Bundeswehrkrankenhäuser bei der Verteidigung, Gefängniskrankenhäuser bei den Justizvollzugsanstalten. Die Zuschüsse an die Krankenversicherung gehören zur Sozialversicherung (Funktion 224). Arbeitsschutz für die eigene Verwaltung, etwa personalärztliche Dienste, ist beim Arbeitsschutz ausdrücklich ausgenommen.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:32": {
+  "text": "Diese Oberfunktion bezahlt Park- und Gartenanlagen, Spielplätze, Kleingärten, Bundes- und Landesgartenschauen sowie den Sport: Sportanlagen, Schwimmbäder, Turn- und Sporthallen und Zuwendungen an Sportverbände und -vereine.\n\nSchulturnhallen und der Schulsport gehören allerdings zu den Schulen (Oberfunktion 11/12 und Funktion 129). Zoos und botanische Gärten führt der Plan bei der Kultur, Landschaftsparks dagegen hier bei den Park- und Gartenanlagen. Ein eigenes Sportamt nennt der Plan nur für die Stadtstaaten.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:33": {
+  "text": "Hier stehen das Umweltbundesamt, das Bundesamt für Naturschutz und die Umweltverwaltungen der Länder sowie Naturschutz und Landschaftspflege, Immissionsschutz, Bodenschutz und die Sanierung von Altlasten. Auch Strategien zum Klimaschutz und der Emissionshandel gehören dazu.\n\nAbwasser und Abfall stehen bei der Energie- und Wasserwirtschaft (Oberfunktion 64). Umweltforschung zählt zur Forschung (Funktion 165), die Lagerung radioaktiver Abfälle zur nuklearen Sicherheit (Oberfunktion 34). Gewässerschutz steht hier, soweit er nicht die Abwasserentsorgung betrifft.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:34": {
+  "text": "Diese Oberfunktion bezahlt das Bundesamt für Strahlenschutz, das Bundesamt für die Sicherheit der nuklearen Entsorgung und Maßnahmen der nuklearen Sicherheit. Dazu gehören die End- und Zwischenlagerung radioaktiver Abfälle, die staatliche Verwahrung von Kernbrennstoffen, Untersuchungen zur Sicherheit kerntechnischer Einrichtungen und gesetzliche Ausgleichsansprüche.\n\nAuch die Beteiligung an internationalen Aktions- und Sanierungsprogrammen zählt dazu. Stilllegung und Rückbau kerntechnischer Versuchs- und Demonstrationsanlagen stehen dagegen bei der Kernenergie (Funktion 641), ebenso die Beiträge an die Internationale Atomenergie-Organisation.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:41": {
+  "text": "Hier stehen Darlehen, Zuweisungen und Zuschüsse für den sozialen Wohnungsbau, für Instandsetzung und Modernisierung von Wohngebäuden und für die Wohnungsfürsorge für Verwaltungsangehörige. Auch Rückflüsse aus Wohnungsbaudarlehen und Ausgleichszahlungen aus der „Fehlbelegungsabgabe“ werden hier gebucht.\n\nDas Wohngeld gehört nicht hierher, es steht bei der sozialen Sicherung (Funktion 233). Wohnheime für Studierende zählen zur Förderung der Studierenden. Die Wohnungsbauprämie (Funktion 412) ist laut Plan eine Bundesaufgabe.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:42": {
+  "text": "Diese Oberfunktion umfasst Kataster- und Vermessungsverwaltung, Landes- und Regionalplanung, Landschaftsplanung und Planungswettbewerbe sowie die Städtebauförderung nach dem Baugesetzbuch. Mit Städtebauförderung sind etwa die Erneuerung denkmalwerter Gebäude und historischer Stadtkerne, die Weiterentwicklung großer Neubaugebiete und Maßnahmen zur Verkehrsberuhigung gemeint.\n\nAuch Zuschüsse und Beiträge an Verbände des Städtebaus und der Raumplanung gehören dazu. Die Bauleitplanung nennt der Plan hier nur für die Stadtstaaten. Die Förderung des Wohnungsbaus selbst steht bei Oberfunktion 41.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:43": {
+  "text": "Hier stehen staatliche Zuschüsse an kommunale Einrichtungen und die eigenen Einrichtungen der Stadtstaaten, soweit sie keinem anderen Bereich zugeordnet sind. Beispiele aus dem Plan sind Dorf- und Gemeinschaftshäuser, Stadt- und Mehrzweckhallen und Einrichtungen des kommunalen Marktwesens.\n\nDer Name der Oberfunktion schließt drei Bereiche ausdrücklich aus. Die Straßenbeleuchtung steht beim Straßenverkehr (Funktion 726), Abwasserentsorgung und Abfallwirtschaft bei der Energie- und Wasserwirtschaft (Oberfunktion 64). Auch öffentliche Ordnung, Parks und Sportanlagen sind eigenen Funktionen zugeordnet.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:51": {
+  "text": "Diese Oberfunktion bezahlt die Verwaltung im Agrarbereich: Personal, Sachkosten, Bauten und Beschaffungen der Agrarstruktur- und Agrarordnungsverwaltung sowie der Forst-, Jagd- und Fischereiverwaltung.\n\nFördergelder und Fachaufgaben stehen in den Oberfunktionen 52 und 53. Die Forstverwaltung zählt nur hierher, soweit sie nicht Teil eines Forstbetriebs ist. Der Plan trennt in diesem Gebiet ausdrücklich die Verwaltung von den Fachaufgaben, wie auch bei Schulen, Sozialem, Gesundheit, Umwelt und Verkehr.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:52": {
+  "text": "Hier stehen Agrarstruktur und ländlicher Raum, etwa Flurbereinigung, Dorferneuerung und Maßnahmen der Gemeinschaftsaufgabe „Verbesserung der Agrarstruktur und des Küstenschutzes“. Dazu kommen Marktstützung und EU-Marktordnung, Absatzförderung, Hilfen bei außergewöhnlichen Notständen, Tierzucht, Tiergesundheit und Tierschutz sowie staatliche Domänen und Weingüter.\n\nKüstenschutz und wasserwirtschaftliche Maßnahmen derselben Gemeinschaftsaufgabe zählt der Plan zur Wasserwirtschaft (Oberfunktion 62). Versuchsgüter, die zu Schulen, Hochschulen oder Forschungseinrichtungen gehören, stehen in der Hauptfunktion 1. Die Alterssicherung der Landwirte ist bei der Sozialversicherung eingeordnet.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:53": {
+  "text": "Diese Oberfunktion umfasst Forstwirtschaft und Jagd sowie die Fischerei. Genannt sind die Forstbetriebe, Fischereischutzboote und die Förderung der Fischerei.\n\nDie Forst-, Jagd- und Fischereiverwaltung zählt nur dann hierzu, wenn sie Teil des Betriebs ist; sonst gehört sie zur Verwaltung in Oberfunktion 51. Einnahmen aus Holzverkäufen und anderer Bewirtschaftung der Forsten führt der Gruppierungsplan als Einnahmen aus wirtschaftlicher Tätigkeit (Gruppe 125). Jagd- und Fischereipachten sind dort Einnahmen aus der Bereitstellung natürlicher Ressourcen (Gruppe 126).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "f2:61": {
+  "text": "Hier steht die Verwaltung für Wirtschaft, Energie und Wasser: Bergverwaltung und Wasserwirtschaftsverwaltung, beim Bund etwa das Bundeskartellamt und das Bundesamt für Wirtschaft und Ausfuhrkontrolle.\n\nWie bei anderen Verwaltungsfunktionen zählen hier Personal- und Sachausgaben, Erstattungen von Verwaltungsausgaben und Verwaltungsgebäude. Förderprogramme stehen in den Oberfunktionen 62 bis 69. Die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen ist trotz ihres Aufgabengebiets bei den allgemeinen Staatsaufgaben eingeordnet (Funktion 019).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:62": {
+  "text": "Diese Oberfunktion bezahlt Talsperren und Hochwasserrückhaltebecken, den Küstenschutz sowie wasserwirtschaftliche und kulturbautechnische Maßnahmen. Ein Teil davon läuft über die Gemeinschaftsaufgabe „Verbesserung der Agrarstruktur und des Küstenschutzes“, deren übrige Maßnahmen bei der Landwirtschaft stehen (Funktion 521).\n\nWasserversorgung und Abwasser gehören zu Oberfunktion 64. Gewässerschutz zählt zum Umwelt- und Naturschutz, Wasserstraßen und Häfen zum Verkehr. Die Wasserwirtschaftsverwaltung führt der Plan bei Oberfunktion 61.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:63": {
+  "text": "Hier stehen Hilfen für Kohlenbergbau und sonstigen Bergbau, für die verarbeitende Industrie, etwa Werften und Stahlindustrie, für Handwerk und Kleingewerbe sowie für das Baugewerbe. Beim Handwerk nennt der Plan Beratungsstellen, Beratung für Existenzgründungen und Finanzierungshilfen für mittelständische Unternehmen.\n\nAllgemeine Wirtschaftsförderung ohne Branchenbezug steht bei Oberfunktion 68, regionale Förderprogramme für strukturschwache Gebiete bei Oberfunktion 69. Ausbildungszentren der Handwerks-, Industrie- und Handelskammern und überbetriebliche Lehrwerkstätten zählen zur Weiterbildung (Oberfunktion 15).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:64": {
+  "text": "Diese Oberfunktion umfasst Kernenergie, erneuerbare Energien, Strom-, Gas- und Fernwärmeversorgung, Wasserversorgung, Abwasser, Abfallwirtschaft mit Deponien und die Straßenreinigung. Auch die Steinkohlenbevorratung für Krisenzeiten und Beiträge zu internationalen Rohstoffübereinkommen stehen hier.\n\nAbwasser und Abfall sind bei den kommunalen Gemeinschaftsdiensten (Oberfunktion 43) ausdrücklich ausgenommen und deshalb hier zu finden. Zur Kernenergie zählen Stilllegung und Rückbau von Versuchs- und Demonstrationsanlagen sowie Beiträge an die Internationale Atomenergie-Organisation. End- und Zwischenlagerung gehören zur nuklearen Sicherheit (Oberfunktion 34).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:65": {
+  "text": "Hier steht die Förderung von Handel und Tourismus: Beratungsstellen für Unternehmen und Existenzgründungen, Exportförderung mit Auslandsmessen und Unterstützung von Außenhandelskammern, Inlandsmessen und Ausstellungen, Verbraucherberatungen sowie Fremdenverkehrsverbände und das Hotel-, Gaststätten- und Beherbergungsgewerbe.\n\nVerbraucherberatungen stehen nur hier, soweit sie sich nicht anders zuordnen lassen. Einrichtungen des kommunalen Marktwesens führt der Plan bei den kommunalen Gemeinschaftsdiensten (Oberfunktion 43). Auch die Pflege der Wirtschaftsbeziehungen zum Ausland, etwa Außenwirtschaftsberatung, gehört hierher.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:68": {
+  "text": "Hier stehen Bürgschaften, Garantien und sonstige Gewährleistungen, außerdem die Förderung des Normenwesens und der Gütekennzeichnung, die Deutsche Akkreditierungsstelle, Beiträge an internationale Organisationen mit Sitz im Ausland und nicht aufgeteilte Maßnahmen der allgemeinen Wirtschaftsförderung.\n\nZahlungen fallen bei Bürgschaften und Garantien an, wenn sie in Anspruch genommen werden. Der Gruppierungsplan führt diese Ausgaben als eigene Art (Obergruppe 87). Rückflüsse und andere Einnahmen aus solchen Fällen stehen auf der Einnahmenseite in Obergruppe 14.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "f2:69": {
+  "text": "Diese Oberfunktion bezahlt regionale Wirtschaftsförderung: Hilfen für betriebliche Investitionen in strukturschwachen Gebieten, für Ansiedlung, Erweiterung und Modernisierung gewerblicher Betriebe, Existenzgründungsprogramme sowie Programme zur Verbesserung der regionalen Wirtschafts- und Infrastruktur.\n\nDer Plan grenzt eng ab. Einzeln veranschlagte oder objektbezogene Maßnahmen sind bei den entsprechenden Fachfunktionen nachzuweisen. Ein einzeln veranschlagtes Projekt steht deshalb bei der Funktion, zu der es fachlich gehört, auch wenn es aus einem regionalen Programm stammt.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:71": {
+  "text": "Hier steht die Verwaltung des Verkehrs: Straßen- und Brückenbauverwaltung, Wasserstraßen- und Hafenverwaltung und beim Bund Behörden wie Kraftfahrt-Bundesamt, Eisenbahn-Bundesamt, Fernstraßen-Bundesamt, Bundesamt für Logistik und Mobilität und Bundesanstalt für Straßenwesen.\n\nGezählt werden Personal- und Sachausgaben der Behörden sowie gegebenenfalls Bauten und Beschaffungen. Was eine Verkehrsbehörde für laufende Fachaufgaben veranschlagt, ordnet der Plan den Oberfunktionen 72 bis 79 zu. Das Luftfahrt-Bundesamt steht bei der Luftfahrt selbst (Oberfunktion 75).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:72": {
+  "text": "Diese Oberfunktion bezahlt Straßen aller Ebenen: Bundesautobahnen, Bundesstraßen sowie Landes-, Kreis- und Gemeindestraßen. Dazu kommen die Straßenbeleuchtung und Maßnahmen für mehr Verkehrssicherheit, etwa Aufklärung zur Vermeidung von Unfällen.\n\nAuch Maßnahmen nach dem Eisenbahnkreuzungsgesetz an Kreuzungen von Straße und Schiene zählen zur jeweiligen Straßenart. Die Straßenreinigung gehört dagegen zur Energie- und Wasserwirtschaft (Funktion 647). Die Verwaltung für Straßen- und Brückenbau steht separat bei Oberfunktion 71.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:73": {
+  "text": "Hier stehen Aus- und Neubau, Unterhaltung und Betrieb der Wasserstraßen und landeseigenen Häfen sowie die Förderung der Schifffahrt. Beim Bund gehören Einrichtungen wie die Bundesanstalt für Gewässerkunde, die Bundesanstalt für Wasserbau, das Bundesamt für Seeschifffahrt und Hydrographie und die Lotseinrichtungen dazu.\n\nAuch Schiffssicherheitsaufgaben, Zuweisungen an Kommunen für ihre Hafenanlagen sowie Hafen-, Umschlag- und Kaibetriebe zählt der Plan hierher. Die Verwaltung für Wasserstraßen und Häfen steht bei Oberfunktion 71, Hochwasser- und Küstenschutz bei der Wasserwirtschaft (Oberfunktion 62).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:74": {
+  "text": "Diese Oberfunktion bezahlt Eisenbahnen und öffentlichen Personennahverkehr. Beim Nahverkehr nennt der Plan Finanzhilfen nach dem Regionalisierungsgesetz, dem Gemeindeverkehrsfinanzierungsgesetz und Landesgesetzen, etwa für den Bau von Verkehrswegen, Betriebshöfen, Werkstätten und P+R-Plätzen. Bei den Eisenbahnen geht es um Darlehen und Baukostenzuschüsse für Schienenwege und um die Abgeltung von Belastungen im Schienenverkehr.\n\nDie Schülerbeförderung steht trotz Bus und Bahn bei der Bildungsförderung (Funktion 145). Behörden wie das Eisenbahn-Bundesamt zählen zur Verkehrsverwaltung (Oberfunktion 71).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:75": {
+  "text": "Hier stehen Flugsicherung, Flughäfen und Luftverkehr sowie die Förderung der Luftfahrt. Der Plan nennt Beiträge an EUROCONTROL und die Internationale Zivilluftfahrt-Organisation, Luftaufsicht auf Flugplätzen, das Luftfahrt-Bundesamt und die Bundesstelle für Flugunfalluntersuchung. Genannt sind sogar Flugsicherungsdienststellen in Grönland und Island.\n\nAnders als Straßen und Wasserstraßen hat die Luftfahrt keine eigene Verwaltungsfunktion in Oberfunktion 71; ihre Behörden stehen direkt hier. Der Flugwetterdienst gehört zum Wetterdienst und damit zur öffentlichen Sicherheit (Funktion 046).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:77": {
+  "text": "Diese Oberfunktion umfasst Post und Telekommunikation sowie Rundfunk und Fernsehen. Als einziges Beispiel beim Rundfunk nennt der Plan die Rundfunkanstalt „Deutsche Welle“.\n\nDie Deutsche Welle steht damit beim Nachrichtenwesen und nicht bei der Kultur oder den auswärtigen Angelegenheiten. Die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen führt der Plan bei den allgemeinen Staatsaufgaben (Funktion 019). Öffentlichkeitsarbeit von Regierungen über Presse, Rundfunk und Internet zählt zum Informationswesen (Funktion 013).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:79": {
+  "text": "Hier stehen nicht aufgeteilte Maßnahmen zur allgemeinen Förderung des Verkehrs, etwa Beiträge und Zuschüsse an nationale und internationale Vereine und Organisationen. Als einziges Projekt nennt der Plan den Transrapid.\n\nDiese Oberfunktion ist eine Auffangposition. Lässt sich eine Ausgabe einem Verkehrsträger zuordnen, gehört sie zu Straßen, Wasserstraßen, Schiene, Luftfahrt oder Nachrichtenwesen. Umfasst eine Zweckbestimmung mehrere Funktionen, wird laut Plan nach dem Schwerpunkt zugeordnet.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:81": {
+  "text": "Diese Oberfunktion umfasst Vermögen, das keiner Fachaufgabe dient. Zum Grundvermögen zählen etwa vermietete Wohn- und Geschäftsgrundstücke, Erbbaurechte und Grundstücke, deren Verwendung noch offen ist, jeweils mit Mieten, Kauf, Verkauf und Unterhaltung. Zum Kapitalvermögen gehören Wertpapiere, Bankguthaben, Beteiligungen zur reinen Kapitalanlage und Zinseinnahmen aus Darlehen.\n\nAuch Erbschaften des Fiskus stehen hier, soweit es sich nicht um Sachwerte handelt. Sondervermögen erscheinen in Funktion 813 nur, wenn sie nicht nach ihrem Zweck einer anderen Funktion zugeordnet sind.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "f2:82": {
+  "text": "Hier stehen die Steuern und die allgemeinen Finanzzuweisungen zwischen Bund, Ländern und Gemeinden. Der Funktionenplan gibt dazu keine weiteren Hinweise. Der Gruppierungsplan zeigt, was dazugehört: Gemeinschaftsteuern wie Lohn-, Einkommen-, Körperschaft- und Umsatzsteuer, Bundes-, Landes- und Gemeindesteuern sowie Zuweisungen im gesetzlich geregelten Finanzausgleich.\n\nDiese Gelder sind nicht zweckgebunden. Sie fließen als allgemeine Deckungsmittel in den Gesamthaushalt und finanzieren damit die anderen Aufgaben mit. Auf der Ausgabenseite können hier Zahlungen in den Finanzausgleich stehen, etwa an Gemeinden.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "f2:83": {
+  "text": "Diese Oberfunktion umfasst Einnahmen und Ausgaben im Zusammenhang mit der Schuldenaufnahme. Auf der Ausgabenseite sind das Zinsen und Tilgung für Anleihen, Darlehen und andere Kredite, auf der Einnahmenseite die neu aufgenommenen Kredite.\n\nDer Gruppierungsplan führt Schuldenaufnahmen als eigene Einnahmeart (Hauptgruppe 3) und veranschlagt sie mit dem Nominalbetrag; beim Bund gilt bei Wertpapieren der kassenwirksame Betrag. Zinsen und Tilgung zählen dort zur Hauptgruppe 5. Die Behörden, die die Schulden verwalten, stehen bei der Finanzverwaltung (Funktion 062).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "f2:84": {
+  "text": "Hier stehen Beihilfen, Fürsorgeleistungen und Unterstützungen für aktive Beschäftigte, die zentral veranschlagt sind und sich keiner Fachaufgabe zuordnen lassen. Dazu gehören laut Gruppierungsplan Beihilfen an Beamtinnen, Beamte, Richterinnen, Richter und Arbeitnehmende sowie Heilfürsorge, Unfallfürsorge, Reihenuntersuchungen und Schutzimpfungen. Auch nicht aufteilbare sonstige personalbezogene Ausgaben wie Trennungsgeld und Umzugskosten zählen dazu.\n\nBeihilfen für Pensionärinnen und Pensionäre sind ausgenommen. Sie stehen bei den Versorgungsfunktionen, etwa Funktion 018.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "f2:85": {
+  "text": "Diese Oberfunktion zeigt Geld, das in Rücklagen, Fonds und Stöcke fließt oder aus ihnen entnommen wird. Dazu gehören allgemeine Rücklagen und spezielle Rücklagen für bestimmte Aufgaben; der Gruppierungsplan nennt etwa die Betriebsmittelrücklage und die Konjunkturausgleichsrücklage.\n\nEine Zuführung an eine Rücklage ist im Haushalt eine Ausgabe (Obergruppe 91), obwohl das Geld nicht verbraucht wird. Umgekehrt gilt eine Entnahme als Einnahme (Obergruppe 35), auch wenn dabei kein neues Geld hinzukommt.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "f2:87": {
+  "text": "Hier stehen Abrechnungen früherer Haushaltsjahre: die Abdeckung von Fehlbeträgen aus Vorjahren nach § 25 der Bundes- oder Landeshaushaltsordnung und die Übertragung von Überschüssen.\n\nDie Deckung eines Fehlbetrags aus einem Vorjahr erscheint als Ausgabe (Obergruppe 96 im Gruppierungsplan). Ein Überschuss aus einem Vorjahr kommt als Einnahme in einen späteren Haushalt (Obergruppe 36). Beide Beträge gehören zu keiner Fachaufgabe des laufenden Jahres.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "f2:88": {
+  "text": "Globalposten sind Beträge, die noch keinem Zweck zugeordnet sind: globale Mehr- oder Mindereinnahmen, globale Mehr- oder Minderausgaben und Verstärkungsmittel für Personalausgaben.\n\nEine **globale Minderausgabe** ist laut Gruppierungsplan eine zum Ausgleich des Haushaltsplans vorgesehene Einsparung, ohne dass sie schon einzelnen Zwecken zugeordnet ist. Sie wird mit negativem Betrag veranschlagt und kann diese Oberfunktion insgesamt ins Minus bringen. In der Kachelansicht dieser App erscheinen negative Beträge nicht als Fläche.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "f2:89": {
+  "text": "Hier stehen haushaltstechnische Verrechnungen, also Buchungen innerhalb des Haushalts. Der Gruppierungsplan nennt Verrechnungen zwischen Einzelplänen und Kapiteln, etwa anteilige Versorgungsausgaben, und durchlaufende Posten wie Durchlaufspenden, die in gleicher Höhe weitergeleitet werden. Für einige Stadtstaaten sieht er zusätzlich interne Zahlungsströme vor.\n\nVerrechnungen zwischen Kapiteln heben sich auf: Die Einnahmen der Gruppe 381 müssen den Ausgaben der Gruppe 981 entsprechen. Solche Beträge sind Umbuchungen und bringen kein zusätzliches Geld.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "g1:0": {
+  "text": "Hier stehen die Steuern: Gemeinschaftsteuern wie Lohnsteuer, veranlagte Einkommensteuer, Körperschaftsteuer und Umsatzsteuer, dazu Bundessteuern wie Energie- und Tabaksteuer, Landessteuern wie Grunderwerb- und Erbschaftsteuer und Gemeindesteuern wie Grund-, Gewerbe- und Hundesteuer. Steuerähnliche Abgaben, etwa von Spielbanken, gehören ebenfalls dazu.\n\nBeim Bund zählen auch die EU-Eigenmittel zu dieser Hauptgruppe, darunter Zölle und Mehrwertsteuer-Eigenmittel. Der Solidaritätszuschlag ist eine Bundessteuer. Gemeinden erhalten Anteile an Lohn- und Einkommensteuer sowie an der Umsatzsteuer; der Plan führt sie als eigene Gruppen (071 und 076).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "g1:1": {
+  "text": "Diese Hauptgruppe sammelt Einnahmen aus eigener Tätigkeit und eigenem Vermögen: Gebühren und Entgelte, Geldstrafen und Bußgelder, Gewinne aus Unternehmen und Beteiligungen, Konzessionsabgaben, Erträge staatlicher Lotterien, Mieten und Pachten, Holzverkäufe und Erlöse aus dem Verkauf von Grundstücken oder Beteiligungen. Auch Einnahmen aus Mobilfunkfrequenzen gehören dazu.\n\n„Einnahmen aus Schuldendienst“ im Namen meint Geld, das andere an den Haushalt zahlen: Zinsen und Rückzahlungen für Darlehen, die die öffentliche Hand vergeben hat. Eigene Kredite stehen dagegen in Hauptgruppe 3.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "g1:2": {
+  "text": "Hier steht Geld, das ein Haushalt von anderen für laufende Zwecke erhält. Zuweisungen kommen aus dem öffentlichen Bereich, etwa im Finanzausgleich, als Landesumlage oder als Erstattung des Bundes für Wahlen oder seinen Anteil am Wohngeld. Zuschüsse kommen von außerhalb, etwa von der EU, von Stiftungen oder als Spenden.\n\nZum öffentlichen Bereich zählt der Gruppierungsplan auch die Sozialversicherungsträger und die Bundesagentur für Arbeit. Zahlungen für Investitionen stehen in Hauptgruppe 3. Marktübliche Entgelte und öffentliche Abgaben sind laut Definition weder Zuweisungen noch Zuschüsse.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "g1:3": {
+  "text": "Hier stehen die **Kredite**, die ein Haushalt aufnimmt, am Kreditmarkt oder bei anderen öffentlichen Stellen. Dazu kommen Zuweisungen und Zuschüsse für Investitionen, etwa vom Bund, von der EU oder als Anliegerbeiträge, sowie besondere Finanzierungseinnahmen: Entnahmen aus Rücklagen, Überschüsse aus Vorjahren, globale Mehr- und Mindereinnahmen und haushaltstechnische Verrechnungen.\n\nWeil Kredite und Rücklagenentnahmen als Einnahmen gebucht werden, kann ein Plan ausgeglichen sein, auch wenn Steuern und andere Einnahmen nicht reichen. Kredite werden mit dem Nominalbetrag veranschlagt; beim Bund gilt bei Wertpapieren der kassenwirksame Betrag.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "g1:4": {
+  "text": "Hier stehen alle Ausgaben für das eigene Personal: Bezüge von Beamtinnen, Beamten, Richterinnen und Richtern, Entgelte der Arbeitnehmerinnen und Arbeitnehmer, Anwärterbezüge, Aufwendungen für Abgeordnete, Beihilfen, Trennungsgeld und Umzugskosten.\n\nAuch die Versorgungsbezüge zählen dazu, also Ruhegehälter ehemaliger Beamtinnen und Beamter und Bezüge ihrer Hinterbliebenen. Beim Bund kommen die Versorgungsbezüge der Soldatinnen und Soldaten hinzu. Honorare für Sachverständige und andere Leistungen aus Werkverträgen gehören laut Plan nicht zu den Personalausgaben; Sachverständige stehen bei den sächlichen Verwaltungsausgaben (Hauptgruppe 5).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "g1:5": {
+  "text": "Diese Hauptgruppe umfasst den laufenden Sachbedarf der Verwaltung: Geschäftsbedarf, Geräte bis 5.000 € im Einzelfall, Mieten, Bewirtschaftung und Unterhaltung von Gebäuden, Dienstreisen, Fortbildung, Sachverständige und Öffentlichkeitsarbeit.\n\nZwei Dinge stehen hier, die man unter dem Namen kaum vermutet. Militärische Beschaffungen zählen beim Bund zu dieser Hauptgruppe (Obergruppe 55) und nicht zu den Investitionen; der Gruppierungsplan verweist bei Rüstungskäufen ausdrücklich dorthin. Und Zinsen und Tilgung für Schulden stehen ebenfalls hier (Obergruppen 56 bis 59).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "g1:6": {
+  "text": "Hier stehen laufende Zahlungen an andere: allgemeine Zuweisungen im Länder- und im kommunalen Finanzausgleich, zweckgebundene Zuweisungen wie Erstattungen für Sozialhilfe oder Unterkunftskosten nach dem SGB II, Zuschüsse an Sozialversicherungen, Unternehmen und Einrichtungen sowie Zahlungen ins Ausland.\n\nViele Sozialleistungen landen hier. Barleistungen an Personen, etwa der Sozial- und Jugendhilfe, sind „Renten, Unterstützungen und sonstige Geldleistungen an natürliche Personen“ (Gruppe 681). Zahlungen an die Sozialversicherungsträger gelten als Zuweisungen, weil diese zum öffentlichen Bereich gehören. Beim Bund steht hier auch die Abführung der Eigenmittel an die EU (Gruppe 688).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "g1:7": {
+  "text": "Diese Hauptgruppe umfasst eigene Baumaßnahmen: Neubauten, Um- und Erweiterungsbauten im Hochbau, Straßen-, Wasser- und Eisenbahnbau, Stadtbau und Landespflege. Eingeschlossen sind dauerhafte Einbauten wie Heizung und elektrische Anlagen sowie Baunebenkosten, etwa für Architekten, Ingenieure und Richtfeste.\n\nDie laufende Unterhaltung von Gebäuden zählt nicht dazu; sie steht bei den sächlichen Verwaltungsausgaben (Gruppe 519). Zuschüsse an andere für deren Bauten stehen in Hauptgruppe 8 (Obergruppen 88 und 89). Grundstückskäufe gehören nur hierher, soweit sie nicht als Erwerb von unbeweglichen Sachen (Obergruppe 82) veranschlagt sind.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "g1:8": {
+  "text": "Hier stehen Investitionen außer eigenen Bauten: Fahrzeuge, Geräte und Ausstattung über 5.000 € im Einzelfall, Grundstücke, Beteiligungen an Unternehmen, Darlehen an andere, Zahlungen aus Bürgschaften und Garantien sowie Zuweisungen und Zuschüsse, mit denen andere investieren.\n\nEinige Zuordnungen überraschen. Fahrzeuge zählen ohne Wertgrenze als Investition, auch Fahrräder. Darlehen gelten hier als Investitionsausgabe, obwohl sie zurückgezahlt werden sollen. Rüstungskäufe des Bundes stehen dagegen bei den militärischen Beschaffungen in Hauptgruppe 5. Auch Wohnungsbauprämien sind als Zuschüsse für Investitionen eingeordnet (Gruppe 893).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "g1:9": {
+  "text": "Diese Hauptgruppe enthält besondere Finanzierungsausgaben: Zuführungen an Rücklagen, Fonds und Stöcke, etwa an die Betriebsmittelrücklage oder die Konjunkturausgleichsrücklage, die Deckung von Fehlbeträgen aus Vorjahren, globale Mehr- und Minderausgaben und haushaltstechnische Verrechnungen wie durchlaufende Posten.\n\nDer Wert kann negativ werden. Das liegt an der globalen Minderausgabe, einer zum Ausgleich des Haushaltsplans vorgesehenen Einsparung, die mit negativem Betrag hier steht. Zuführungen an Rücklagen sind Ausgaben, obwohl das Geld zurückgelegt wird.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ }
+}

@@ -1,1 +1,372 @@
-{}
+{
+ "ep:01": {
+  "text": "Dieser Einzelplan bezahlt das Amt des Bundespräsidenten mit Personal, Gebäuden und Reisen. Im Plan 2026 stehen 67,4 Mio. €. Der größte Teil entfällt auf das Bundespräsidialamt mit 48,5 Mio. €; allein die Mieten im Einheitlichen Liegenschaftsmanagement kosten 16,0 Mio. €. Für Staatsbesuche und Reisen des Bundespräsidenten im Ausland sind 1,6 Mio. € eingeplant.\n\nZwei Posten erwartet man hier kaum: 2,0 Mio. € für die Deutsche Künstlerhilfe und 3,2 Mio. € für das Büro der Gemeinsamen Wissenschaftskonferenz, das als eigenes Kapitel in diesem Einzelplan steht.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:02": {
+  "text": "Dieser Einzelplan finanziert den Bundestag: Abgeordnete, ihre Mitarbeiterinnen und Mitarbeiter, die Fraktionen und die Bundestagsverwaltung. Für 2026 sind 1,28 Mrd. € geplant, davon 793,7 Mio. € Personalausgaben.\n\nDer größte Titel sind die Mitarbeiter der Abgeordneten mit 280,6 Mio. €. Die Fraktionen erhalten 141,6 Mio. €. Entschädigungen und Amtszulagen der Abgeordneten machen 87,5 Mio. € aus, die Altersentschädigung ehemaliger Abgeordneter und die Hinterbliebenenversorgung 61,0 Mio. €. Auch der Wehrbeauftragte (5,6 Mio. €), der Polizeibeauftragte und die Beauftragte für die Opfer der SED-Diktatur (je 2,3 Mio. €) haben hier eigene Kapitel.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:03": {
+  "text": "Dieser Einzelplan bezahlt den Betrieb des Bundesrats: Personal, Gebäude und Öffentlichkeitsarbeit. Im Plan 2026 stehen 41,0 Mio. €, mehr als die Hälfte davon (22,9 Mio. €) für Personal. Größte Titel sind die Bezüge der Beamtinnen und Beamten mit 9,8 Mio. € und die Entgelte der Arbeitnehmerinnen und Arbeitnehmer mit 6,2 Mio. €.\n\nFür die Gebäude fallen 3,2 Mio. € Unterhaltung und 3,1 Mio. € Bewirtschaftung an. Versorgungsbezüge ehemaliger Beschäftigter kosten 3,4 Mio. €. Für Öffentlichkeitsarbeit sind 1,5 Mio. € eingeplant, für Kostenbeiträge für Besuchergruppen 1,4 Mio. €.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:04": {
+  "text": "Dieser Einzelplan umfasst das Kanzleramt selbst (260,3 Mio. €) und mehrere große Bereiche, die organisatorisch dazugehören. Für 2026 sind 5,00 Mrd. € geplant.\n\nKnapp die Hälfte entfällt auf den Beauftragten der Bundesregierung für Kultur und Medien mit 2,35 Mrd. €, darunter 395,4 Mio. € für die Deutsche Welle und 250,0 Mio. € als Anreiz für Film- und Serienproduktion. Der Zuschuss an den Bundesnachrichtendienst beträgt 1,51 Mrd. €. Auch Sport (386,5 Mio. €), das Bundesarchiv (204,8 Mio. €) und das Presse- und Informationsamt der Bundesregierung (137,6 Mio. €) gehören zu diesem Einzelplan.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:05": {
+  "text": "Dieser Einzelplan bezahlt die Außenpolitik: das Ministerium samt Auslandsvertretungen (2,07 Mrd. €), humanitäre Hilfe, Beiträge an internationale Organisationen und Kulturarbeit im Ausland. Für 2026 sind 6,03 Mrd. € geplant.\n\nGrößter Titel ist die humanitäre Hilfe im Ausland mit 1,05 Mrd. €. An die Vereinten Nationen gehen 517,2 Mio. € Beitrag. Die Pflege kultureller Beziehungen zum Ausland kostet 978,2 Mio. €, darunter 227,7 Mio. € für das Goethe-Institut, 213,5 Mio. € für deutsche Auslandsschulen und 207,9 Mio. € für den Deutschen Akademischen Austauschdienst. Die Einnahmen von 192,8 Mio. € stammen vor allem aus Gebühren.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:06": {
+  "text": "Dieser Einzelplan bezahlt die innere Sicherheit des Bundes und viele zentrale Verwaltungsaufgaben. Für 2026 sind 15,8 Mrd. € geplant, davon 9,5 Mrd. € für öffentliche Sicherheit und Ordnung. Größter Posten ist die Bundespolizei mit 5,07 Mrd. €, gefolgt vom Bundeskriminalamt mit 1,24 Mrd. €.\n\nFür Integration und Migration stehen 1,40 Mrd. € bereit, davon 1,06 Mrd. € für Integrationskurse; das Bundesamt für Migration und Flüchtlinge kostet weitere 999,4 Mio. €. Auch Technisches Hilfswerk (727,9 Mio. €), Verfassungsschutz (690,9 Mio. €) und Statistisches Bundesamt gehören dazu. Auf der Einnahmenseite bringt die Luftsicherheitsgebühr 518,0 Mio. €.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:07": {
+  "text": "Dieser Einzelplan bezahlt das Justizministerium, den Bundesgerichtshof, das Bundesverwaltungsgericht, den Bundesfinanzhof, das Bundespatentgericht, den Generalbundesanwalt und Behörden wie das Deutsche Patent- und Markenamt. Für 2026 sind 1,21 Mrd. € Ausgaben geplant, mehr als die Hälfte davon (689,7 Mio. €) für Personal.\n\nGrößte Einheit ist das Patent- und Markenamt mit 304,4 Mio. €. Es nimmt mehr ein, als es kostet: Seine Gebühren sind mit 507,0 Mio. € veranschlagt. Insgesamt erwartet der Einzelplan 749,8 Mio. € Einnahmen. Bundesarbeitsgericht und Bundessozialgericht stehen nicht hier, sie gehören zum Einzelplan 11.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:08": {
+  "text": "Dieser Einzelplan bezahlt das Finanzministerium und seine Behörden. Für 2026 sind 10,8 Mrd. € geplant. Größter Posten ist die Zollverwaltung mit 3,46 Mrd. €, gefolgt vom Informationstechnikzentrum Bund (1,61 Mrd. €) und dem Bundeszentralamt für Steuern (1,01 Mrd. €). Letzteres erstattet der Bundesagentur für Arbeit 511,6 Mio. € für die Durchführung des Familienleistungsausgleichs.\n\nUnter „Wiedergutmachungen des Bundes“ stehen 1,69 Mrd. €, davon 1,49 Mrd. € als abschließende Leistung zur Abgeltung von Härten in Einzelfällen. Versorgungsbezüge ehemaliger Beschäftigter kosten 946,1 Mio. €. Die Steuereinnahmen des Bundes verbucht der Einzelplan 60.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:09": {
+  "text": "Dieser Einzelplan bezahlt Wirtschaftsförderung, Innovationsprogramme und Behörden wie Bundesnetzagentur, Bundeskartellamt und Physikalisch-Technische Bundesanstalt. Für 2026 sind 5,90 Mrd. € geplant. Die größten Titel sind Zuweisungen an die Länder für die Gemeinschaftsaufgabe „Verbesserung der regionalen Wirtschaftsstruktur“ mit 640,1 Mio. € und das Zentrale Innovationsprogramm Mittelstand mit 558,4 Mio. €. Dazu kommen 250,3 Mio. € für „IPCEI Cloud und Datenverarbeitung“ und 202,5 Mio. € Anpassungsgeld für Beschäftigte des Braunkohlentagebaus und der Stein- und Braunkohleanlagen.\n\nDie großen Energiehilfen stehen woanders. Die Zuschüsse zur Entlastung beim Strompreis (16,2 Mrd. €) sind im Einzelplan 60 veranschlagt, weitere Programme im Klima- und Transformationsfonds.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:10": {
+  "text": "Dieser Einzelplan bezahlt Agrarpolitik, gesundheitlichen Verbraucherschutz und Ernährung sowie die Forschungsinstitute des Ministeriums. Für 2026 sind 6,99 Mrd. € geplant.\n\nMehr als die Hälfte geht in die landwirtschaftliche Sozialpolitik (4,17 Mrd. €): 2,42 Mrd. € Zuschüsse zur Alterssicherung der Landwirte und 1,59 Mrd. € zur Krankenversicherung der Landwirte. Die Gemeinschaftsaufgabe „Verbesserung der Agrarstruktur und des Küstenschutzes“ erhält 907,0 Mio. €. Für den Umbau der Tierhaltung sind 215,5 Mio. € vorgesehen. Bundesinstitute wie das Friedrich-Loeffler-Institut für Tiergesundheit (159,1 Mio. €) und das Julius Kühn-Institut (113,8 Mio. €) gehören ebenfalls dazu.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:11": {
+  "text": "Dies ist der größte Einzelplan des Bundes: 197,3 Mrd. € sind für 2026 geplant, 37,6 % aller Ausgaben. 98 % davon sind Zuweisungen und Zuschüsse an andere; eigenes Personal kostet nur 355,1 Mio. €.\n\nDer größte Block ist die Rentenversicherung. Der Bund zahlt ihr einen Zuschuss von 63,9 Mrd. €, einen zusätzlichen Zuschuss von 33,6 Mrd. € und 19,7 Mrd. € Beiträge für Kindererziehungszeiten. Für das Bürgergeld sind 28,1 Mrd. € vorgesehen, für die Beteiligung an den Leistungen für Unterkunft und Heizung 13,0 Mrd. € und für Erstattungen bei der Grundsicherung im Alter und bei Erwerbsminderung 12,5 Mrd. €. Auch Bundesarbeitsgericht und Bundessozialgericht stehen in diesem Einzelplan.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:12": {
+  "text": "Dieser Einzelplan bezahlt Bundesfernstraßen, Schienenwege, Wasserstraßen und Luftfahrt sowie Behörden wie das Kraftfahrt-Bundesamt und den Deutschen Wetterdienst. Für 2026 sind 27,9 Mrd. € geplant. Größtes Kapitel sind die Bundesfernstraßen mit 10,8 Mrd. €, darunter 4,26 Mrd. € für Investitionen und 2,04 Mrd. € für Betrieb, Planung und Verwaltung der Autobahn GmbH des Bundes.\n\nZweitgrößter Posten ist das Bundeseisenbahnvermögen mit 5,98 Mrd. €, fast vollständig Erstattungen von Verwaltungsausgaben (5,63 Mrd. €). Auf der Einnahmenseite steht die streckenbezogene Maut mit 13,5 Mrd. €. Weiteres Geld für die Schiene kommt aus dem Sondervermögen Infrastruktur und Klimaneutralität.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:14": {
+  "text": "Dieser Einzelplan bezahlt die Bundeswehr. Für 2026 sind 82,7 Mrd. € geplant, 15,8 % des Bundeshaushalts. Die Bezüge der Berufssoldatinnen, Berufssoldaten und Soldaten auf Zeit machen 9,90 Mrd. € aus, die Versorgung ehemaliger Soldatinnen und Soldaten 3,89 Mrd. €. Für militärische Beschaffungen stehen 19,5 Mrd. € bereit, allein für Munition 8,94 Mrd. €.\n\nRüstungskäufe bucht der Haushalt als militärische Beschaffungen in Hauptgruppe 5, nicht als Investitionen; deshalb entfallen 62 % des Einzelplans auf diese Hauptgruppe. Weitere Mittel liegen außerhalb: im Sondervermögen Bundeswehr (25,5 Mrd. €) und im Einzelplan 60 mit 11,5 Mrd. € für die Ertüchtigung von völkerrechtswidrig angegriffenen Staaten.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "ep:15": {
+  "text": "Dieser Einzelplan besteht vor allem aus Zahlungen an die Kranken- und Pflegeversicherung. Für 2026 sind 21,8 Mrd. € geplant. Der größte Titel ist die pauschale Abgeltung der Aufwendungen der Krankenkassen für gesamtgesellschaftliche Aufgaben an den Gesundheitsfonds mit 14,5 Mrd. €.\n\nDazu kommen zwei überjährige Darlehen: 3,20 Mrd. € an den Ausgleichsfonds der sozialen Pflegeversicherung und 2,30 Mrd. € an den Gesundheitsfonds. Darlehen zählen im Gruppierungsplan zu den Investitionsausgaben (Hauptgruppe 8), deshalb ist gut ein Viertel des Einzelplans dort ausgewiesen. Bundesinstitute wie das Robert Koch-Institut (210,2 Mio. €) und das Paul-Ehrlich-Institut (97,8 Mio. €) gehören ebenfalls dazu.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "ep:16": {
+  "text": "Dieser Einzelplan bezahlt Umwelt- und Naturschutz, nukleare Sicherheit und Behörden wie das Umweltbundesamt und das Bundesamt für Strahlenschutz. Für 2026 sind 2,77 Mrd. € geplant.\n\nMehr als die Hälfte entfällt auf Zwischen- und Endlagerung radioaktiver Abfälle (1,46 Mrd. €): 970,0 Mio. € für Endlagerung und Standortauswahlverfahren, 490,5 Mio. € für Zwischenlagerung. Dem stehen Einnahmen für End- und Zwischenlagerung von 607,1 Mio. € und 543,8 Mio. € gegenüber. Für den Bundesnaturschutzfonds sind 100,0 Mio. € vorgesehen. Große Klimaschutzprogramme, etwa die Förderung im Gebäudebereich, stehen im Klima- und Transformationsfonds.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:17": {
+  "text": "Dieser Einzelplan bezahlt vor allem gesetzliche Familienleistungen. Für 2026 sind 16,7 Mrd. € geplant, davon 13,0 Mrd. € im Kapitel „Gesetzliche Leistungen für die Familien“. Größter Titel ist das Elterngeld mit 7,51 Mrd. €, gefolgt vom Kinderzuschlag mit 3,38 Mrd. € und dem Unterhaltsvorschuss mit 1,31 Mrd. €.\n\nDas Kindergeld erscheint hier nur mit 227,5 Mio. € für Anspruchsberechtigte nach dem Bundeskindergeldgesetz. Aus dem Bildungsbereich stehen hier die Zuschüsse für berufliche Aufstiegsfortbildung (761,9 Mio. €) und 495,1 Mio. € für das Sondervermögen zum Ganztagsausbau an Grundschulen. Das BAföG für Studierende ist dagegen im Einzelplan 30 veranschlagt.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:19": {
+  "text": "Dieser Einzelplan bezahlt das Bundesverfassungsgericht. Für 2026 sind 46,4 Mio. € geplant, davon 32,8 Mio. € oder 71 % für Personal.\n\nDie Bezüge des Präsidenten, der Vizepräsidentin und der Bundesverfassungsrichterinnen und -richter sind mit 3,4 Mio. € veranschlagt. Größer ist ein anderer Personaltitel: 7,2 Mio. € erstattet das Gericht für Beamtinnen, Beamte, Richterinnen und Richter, die an das Gericht abgeordnet sind. Versorgungsbezüge ehemaliger Amtsträger und ihrer Hinterbliebenen kosten 4,0 Mio. €. Dazu kommen 3,2 Mio. € Zuweisungen an den Versorgungsfonds des Bundes.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:20": {
+  "text": "Dieser Einzelplan bezahlt den Bundesrechnungshof. Für 2026 sind 202,2 Mio. € geplant. Drei Viertel davon (150,5 Mio. €) sind Personalausgaben; größter Titel sind die Bezüge der Beamtinnen und Beamten mit 79,5 Mio. €.\n\nGut ein Viertel betrifft frühere Beschäftigte und ihre Hinterbliebenen: Versorgungsbezüge sind mit 46,5 Mio. € veranschlagt, Beihilfen für Versorgungsempfänger mit 8,6 Mio. €. Weitere 10,5 Mio. € gehen als Zuweisungen an den Versorgungsfonds des Bundes. Für Aufträge und Dienstleistungen im Bereich Informationstechnik stehen 10,7 Mio. € bereit. Einnahmen gibt es kaum, darunter Erstattungen aus internationalen Prüfungsmandaten.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:21": {
+  "text": "Dieser Einzelplan bezahlt die Bundesbeauftragte für den Datenschutz und die Informationsfreiheit mit ihrer Behörde. Für 2026 sind 52,2 Mio. € geplant. Knapp zwei Drittel davon (33,7 Mio. €) sind Personalausgaben; allein die Bezüge der Beamtinnen und Beamten machen 21,4 Mio. € aus.\n\nFür Mieten im Einheitlichen Liegenschaftsmanagement fallen 4,9 Mio. € an, für die Bewirtschaftung der Gebäude 2,7 Mio. €. Weitere 4,9 Mio. € gehen als Zuweisungen an den Versorgungsfonds des Bundes. Der Funktionenplan ordnet Datenschutzbeauftragte der politischen Führung zu, deshalb steht dieser Einzelplan fast vollständig in Oberfunktion 01.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   },
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "ep:22": {
+  "text": "Der Unabhängige Kontrollrat hat einen eigenen Einzelplan. Für 2026 sind 14,6 Mio. € geplant, überwiegend Sachausgaben (8,9 Mio. €); für Personal sind 2,7 Mio. € veranschlagt.\n\nGrößter Titel sind Mieten im Einheitlichen Liegenschaftsmanagement mit 4,9 Mio. €. Für Informationstechnik stehen 2,5 Mio. € für Aufträge und Dienstleistungen und 1,6 Mio. € für den Erwerb von Anlagen, Geräten und Software bereit. Die Bezüge der Beamtinnen und Beamten sind mit 1,8 Mio. € veranschlagt. Im Funktionenplan ist der Einzelplan fast vollständig der politischen Führung zugeordnet (Oberfunktion 01).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   },
+   {
+    "titel": "BMF: Funktionenplan (Stand 12.11.2024)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/funktionenplan.pdf?__blob=publicationFile&v=1"
+   }
+  ]
+ },
+ "ep:23": {
+  "text": "Dieser Einzelplan bezahlt die staatliche Entwicklungszusammenarbeit. Für 2026 sind 10,1 Mrd. € geplant. Größte Titel sind die bilaterale Finanzielle Zusammenarbeit mit 1,75 Mrd. € und die bilaterale Technische Zusammenarbeit mit 1,74 Mrd. €. An Einrichtungen der Weltbankgruppe gehen 909,9 Mio. €.\n\n61 % des Einzelplans sind als Investitionsausgaben ausgewiesen (Hauptgruppe 8). Das liegt vor allem an Zuschüssen für Investitionen an das Ausland (Gruppe 896) von 5,88 Mrd. €. Die Einnahmen von 679,0 Mio. € stammen überwiegend aus der Tilgung von Darlehen der bilateralen Finanziellen Zusammenarbeit und Rückflüssen aus Treuhandmitteln (600,0 Mio. €).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "ep:24": {
+  "text": "Dieser Einzelplan bezahlt Digitalpolitik und die IT-Infrastruktur des Bundes. Für 2026 sind 1,36 Mrd. € geplant, davon 956,2 Mio. € im Kapitel „IT-Infrastruktur des Bundes“.\n\nGrößter Empfänger ist die Bundesanstalt für den Digitalfunk der Behörden und Organisationen mit Sicherheitsaufgaben. Sie erhält 278,2 Mio. € für den Betrieb und 213,7 Mio. € für Investitionen in die Netze des Bundes. Für IT-Aufträge und Dienstleistungen stehen 153,6 Mio. € bereit, für „Souveräne Dateninfrastruktur und Künstliche Intelligenz“ 89,0 Mio. €. Staatsmodernisierung und Bürokratierückbau sind mit 62,9 Mio. € veranschlagt. Eigenes Personal kostet nur 42,9 Mio. €.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:25": {
+  "text": "Dieser Einzelplan bezahlt Wohnungsbau, Wohngeld und Stadtentwicklung. Für 2026 sind 7,75 Mrd. € geplant. Größter Titel ist der soziale Wohnungsbau mit 2,65 Mrd. €, den der Bund als Investitionszuweisungen an die Länder zahlt. Für das Wohngeld sind 2,43 Mrd. € veranschlagt, ebenfalls als Zuweisung an die Länder.\n\nWeitere große Posten sind Zuschüsse zum Wohneigentumserwerb (Baukindergeld) mit 807,9 Mio. €, die Städtebauförderung mit 504,3 Mio. € und Prämien nach dem Wohnungsbau-Prämiengesetz mit 220,0 Mio. €. Weil viele dieser Zahlungen Investitionen anderer fördern, zählen 60 % des Einzelplans zur Hauptgruppe 8.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ },
+ "ep:30": {
+  "text": "Dieser Einzelplan bezahlt Forschung, Wissenschaft und Raumfahrt. Für 2026 sind 21,8 Mrd. € geplant. Größte Titel sind der Betrieb der Helmholtz-Zentren mit 2,66 Mrd. €, die Deutsche Forschungsgemeinschaft mit 2,16 Mrd. € und der „Zukunftsvertrag Studium und Lehre stärken“ mit 2,14 Mrd. €.\n\nAuch das BAföG für Studierende steht hier (1,14 Mrd. €). Die Max-Planck-Gesellschaft erhält 1,06 Mrd. € für den Betrieb, die Europäische Weltraumorganisation ESA 981,8 Mio. €. 84 % des Einzelplans sind laufende Zuweisungen und Zuschüsse an Forschungseinrichtungen, Länder und Studierende; eigenes Personal kostet nur 157,8 Mio. €.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:32": {
+  "text": "Dieser Einzelplan zeigt die Schulden des Bundes: Zinsen, Kredite und Gewährleistungen. Für 2026 sind 33,6 Mrd. € Ausgaben geplant, davon 30,3 Mrd. € Zinsen. Allein die Zinsen für Bundesanleihen betragen 20,1 Mrd. €, für Bundesobligationen 3,19 Mrd. €. Für Bürgschaften, Garantien und sonstige Gewährleistungen sind 3,37 Mrd. € eingeplant.\n\nAuf der Einnahmenseite stehen 98,0 Mrd. € aus Krediten vom Kreditmarkt. Tilgungen enthält der Einzelplan nicht. Hier stehen auch die Zinsen für die Kredite des Sondervermögens Infrastruktur und Klimaneutralität (673,0 Mio. €); das Sondervermögen Bundeswehr trägt seine Zinsen dagegen selbst.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "ep:60": {
+  "text": "In diesem Einzelplan stehen die Steuereinnahmen des Bundes: 387,2 Mrd. € im Kapitel Steuern, darunter Umsatzsteuer mit 118,2 Mrd. € und Lohnsteuer mit 117,2 Mrd. €. Insgesamt erwartet der Einzelplan 403,0 Mrd. € Einnahmen.\n\nManche Einnahmen sind negativ gebucht. Die EU-Eigenmittel mindern die Steuereinnahmen um 39,9 Mrd. €, Regionalisierungsmittel für die Länder um 11,9 Mrd. €. Die Ausgaben von 47,4 Mrd. € umfassen die Zuschüsse zur Entlastung beim Strompreis (16,2 Mrd. €), die Ertüchtigung von völkerrechtswidrig angegriffenen Staaten (11,5 Mrd. €) und den Zuschuss an die Postbeamtenversorgungskasse (10,3 Mrd. €). Eine globale Minderausgabe von 8,00 Mrd. € senkt die Summe.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "kap:6093": {
+  "text": "Dieses Sondervermögen finanziert Investitionen in Infrastruktur und Klimaschutz. Für 2026 sind 58,1 Mrd. € geplant, vollständig über Kredite vom Kreditmarkt. Größter Posten sind Baukostenzuschüsse für die Erhaltung der Schienenwege der Eisenbahnen des Bundes mit 16,3 Mrd. €. Die Länder erhalten 8,33 Mrd. € als Investitionszuweisungen nach dem LuKIFG. Für Krankenhäuser sind zusammen 6,00 Mrd. € vorgesehen, für Brücken und Tunnel der Bundesfernstraßen 3,25 Mrd. €.\n\n10,0 Mrd. € reicht das Sondervermögen an den Klima- und Transformationsfonds weiter. Wer beide Fonds addiert, zählt diesen Betrag doppelt. Die Zinsen für die Kredite trägt der Kernhaushalt im Einzelplan 32 (673,0 Mio. €).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "kap:6092": {
+  "text": "Der Klima- und Transformationsfonds bezahlt Programme für Klimaschutz und Energiewende. Für 2026 sind 34,8 Mrd. € geplant. Größter Posten ist die Förderung von Energieeffizienz und erneuerbaren Energien im Gebäudebereich mit 12,0 Mrd. €. Dazu kommen 6,50 Mrd. € Zuschuss zu den Übertragungsnetzkosten und 4,00 Mrd. € für stromintensive Unternehmen als Ausgleich emissionshandelsbedingter Strompreiserhöhungen.\n\nAnders als die Sondervermögen Infrastruktur und Bundeswehr nimmt der Fonds keine Kredite auf. Er finanziert sich aus der CO2-Bepreisung nach dem Brennstoffemissionshandelsgesetz (16,7 Mrd. €), der Versteigerung von Emissionsberechtigungen (4,27 Mrd. €) und 10,0 Mrd. € aus dem Sondervermögen Infrastruktur und Klimaneutralität. Eine globale Minderausgabe von 2,58 Mrd. € ist eingeplant.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "kap:1491": {
+  "text": "Dieses Sondervermögen bezahlt Beschaffungen und Forschung für die Bundeswehr zusätzlich zum Einzelplan 14. Für 2026 sind 25,5 Mrd. € geplant, vollständig über Kredite vom Kreditmarkt. Die größten Titel sind „D-LBO“ mit 2,74 Mrd. €, Munition mit 2,13 Mrd. € und Feldzeug- und Quartiermeistermaterial mit 2,05 Mrd. €. Auch der Schützenpanzer PUMA (1,49 Mrd. €) und das Waffensystem F-35 (1,30 Mrd. €) haben eigene Titel.\n\nDie einzelnen Titel summieren sich auf 34,2 Mrd. €. Eine globale Minderausgabe von 8,74 Mrd. € senkt die Summe auf 25,5 Mrd. €. Die Zinsen für seine Kredite trägt das Sondervermögen selbst (1,13 Mrd. €).",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "kap:6098": {
+  "text": "Dieses Sondervermögen bezahlt Hilfen und Wiederaufbau nach Hochwasser und Starkregen. Für 2026 sind 2,50 Mrd. € geplant. Finanziert wird es vollständig durch eine Zuführung des Bundes aus dem Einzelplan 60.\n\nGrößter Posten ist das Programm zur Wiederherstellung der Infrastruktur in den Gemeinden mit 1,61 Mrd. €. Hilfen für betroffene Privathaushalte und Wohnungsunternehmen sind mit 560,3 Mio. € veranschlagt, für Selbständige und Unternehmen mit 205,3 Mio. €. Für die Beseitigung von Schäden am Schienennetz des Bundes stehen 212,3 Mio. € bereit. Eine globale Minderausgabe von 200,6 Mio. € ist eingeplant.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   }
+  ]
+ },
+ "kap:0691": {
+  "text": "Der Versorgungsfonds des Bundes erhält Zuweisungen aus fast allen Einzelplänen; seine Einnahmen sind der Funktion „Versorgung einschließlich Beihilfen“ zugeordnet. Im Kernhaushalt 2026 sind dafür 2,63 Mrd. € veranschlagt. Den größten Anteil trägt das Verteidigungsministerium mit 1,17 Mrd. €, gefolgt vom Innenministerium mit 600,5 Mio. € und dem Finanzministerium mit 331,1 Mio. €.\n\nEinen eigenen Wirtschaftsplan für 2026 enthalten die Daten der App nicht. Laut Haushaltsrechnung 2025 erhielt der Fonds 2,59 Mrd. € Zuweisungen aus dem Bundeshaushalt und 315,4 Mio. € Erträge aus deren Anlage. Beides legte die Bundesbank vollständig an.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   },
+   {
+    "titel": "Haushaltsrechnung des Bundes 2025 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2025/ist/rechnung_2025.xml"
+   }
+  ]
+ },
+ "kap:1791": {
+  "text": "Dieses Sondervermögen finanziert den Ausbau ganztägiger Bildungs- und Betreuungsangebote für Kinder im Grundschulalter. Im Kernhaushalt 2026 erhält es 495,1 Mio. € als Zuweisung aus dem Einzelplan 17.\n\nEinen eigenen Wirtschaftsplan für 2026 enthalten die Daten der App nicht. Die Haushaltsrechnung 2025 zeigt, wie der Fonds arbeitet: 313,7 Mio. € flossen als Finanzhilfen nach Artikel 104c Grundgesetz an die Länder für den investiven Ausbau. 1,95 Mrd. € wurden aus einer Rücklage entnommen und 1,64 Mrd. € wieder einer Rücklage zugeführt.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   },
+   {
+    "titel": "Haushaltsrechnung des Bundes 2025 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2025/ist/rechnung_2025.xml"
+   }
+  ]
+ },
+ "kap:6096": {
+  "text": "Dieses Sondervermögen zahlt Finanzhilfen an die Länder nach dem KInvFG, die als Investitionszuweisungen gebucht werden (Gruppe 882). Für 2026 enthalten die Daten der App weder einen eigenen Wirtschaftsplan noch eine Zuweisung aus dem Kernhaushalt.\n\nDie Haushaltsrechnung 2025 zeigt den Ablauf: Der Fonds entnahm 982,6 Mio. € aus seinen Rücklagen, zahlte 472,8 Mio. € Finanzhilfen nach § 10 KInvFG aus und führte 510,0 Mio. € wieder einer Rücklage zu. Weitere Einnahmen, etwa Zuweisungen oder Kredite, sind für 2025 nicht verbucht.",
+  "stand": "2026-11-30",
+  "quellen": [
+   {
+    "titel": "Haushaltsplan des Bundes 2026 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2026/soll/HH_2026_ALL.csv"
+   },
+   {
+    "titel": "Haushaltsrechnung des Bundes 2025 (BMF, bundeshaushalt.de)",
+    "url": "https://www.bundeshaushalt.de/static/daten/2025/ist/rechnung_2025.xml"
+   },
+   {
+    "titel": "BMF: Gruppierungsplan (Stand 10.11.2026)",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Haushaltsrecht-und-Haushaltssystematik/gruppierungsplan.pdf?__blob=publicationFile&v=6"
+   }
+  ]
+ }
+}
