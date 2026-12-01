@@ -46,6 +46,7 @@ function kurzname(k) {
 function anzeigeName(k) { return kurzname(k) || k.name; }
 /** Kürzerer Name für Kacheln: ohne Klammerzusätze und Abkürzungen wie „u. Ä.“. */
 function kachelName(k) {
+  if (k.synthetisch) return k.name;
   const n = anzeigeName(k).replace(/\s*\([^)]*\)/g, "").replace(/\s*einschl\.\s*/g, " mit ").replace(/\s*(u\. ?Ä\.|und dgl\.|dgl\.|usw\.)/g, "").replace(/\s+/g, " ").replace(/ und und /g, " und ").trim();
   return n || anzeigeName(k);
 }
@@ -300,6 +301,7 @@ async function renderHaushalt() {
   root.append(statuszeile(ds, hh));
   if (S.r === "AE") return renderBeides(root, ds, hh);
 
+  faltungSetzen(geschaetzteDiagrammBreite());
   const baum = D.buildTree(ds, S.s, S.r, PL);
   if (!baum.kinder.length) {
     root.append(h("p", { class: "hinweis" }, `Für diese Auswahl enthält die Quelle keine ${wort(S.r, hh)}. ${ds.meta.hinweis || ""}`));
@@ -328,6 +330,7 @@ async function renderHaushalt() {
     h("div", { class: "karte-knoepfe" }, ansichtWahl, teilenKnopf)));
   const flaeche = h("div", { class: "diagramm" + (S.r === "E" ? " ea-E" : "") });
   karte.append(flaeche);
+  if (S.v === "kacheln" && D.gefaltet(knoten).some((k) => k.synthetisch)) karte.append(h("p", { class: "hinweis" }, "Kleine Posten sind in der grauen Kachel „Übrige“ zusammengefasst. Tippe sie an, dann werden sie groß angezeigt. Alle Posten auf einen Blick zeigt die Liste."));
   if (S.v === "kacheln" && !settings.get("kachelGetippt")) karte.append(h("p", { class: "hinweis" }, "Tippe auf eine Kachel, um hineinzuschauen. Kacheln mit feinen Linien darin haben weitere Unterpunkte."));
   const zeichne = () => zeichneDiagramm(flaeche, knoten, gesamt, ds, hh);
   requestAnimationFrame(zeichne);
@@ -481,11 +484,25 @@ function anteilText(k, knoten, gesamt) {
   if (knoten.id === "root") return `${F.prozent(gesamt ? (k.wert / gesamt) * 100 : 0)} aller ${wort(S.r)}`;
   return `${F.prozent(knoten.wert ? (k.wert / knoten.wert) * 100 : 0)} von „${anzeigeName(knoten)}“`;
 }
+/** Kachelhöhe zur Breite (gleiche Formel für Faltung und Zeichnen). */
+function kachelHoehe(breite) {
+  return breite < 600 ? Math.round(breite * 1.15) : Math.min(Math.max(320, breite * 0.62), Math.max(360, innerHeight * 0.62));
+}
+/** Nur so viele Kacheln einzeln zeigen, dass jede Platz für eine Beschriftung hat (etwa 80 × 48 px). */
+function faltungSetzen(breite) {
+  const flaecheGesamt = breite * kachelHoehe(breite);
+  D.setzeFaltung({ max: breite < 600 ? 10 : 20, anteil: Math.min(0.07, (100 * 56) / flaecheGesamt) });
+}
+function geschaetzteDiagrammBreite() {
+  const w = Math.min(innerWidth, 1240);
+  return innerWidth <= 900 ? w - (innerWidth < 600 ? 52 : 72) : w - 32 - 360 - 20 - 40;
+}
 function zeichneDiagramm(flaeche, knoten, gesamt, ds, hh) {
   const breite = flaeche.clientWidth || 600;
   const wt = (k) => wertText(k.wert, gesamt, hh, ds.meta.jahr, true);
   if (S.v === "kacheln") {
-    const hoehe = breite < 600 ? Math.round(breite * 1.15) : Math.min(Math.max(320, breite * 0.62), Math.max(360, innerHeight * 0.62));
+    faltungSetzen(breite);
+    const hoehe = kachelHoehe(breite);
     renderTreemap(flaeche, knoten, {
       breite, hoehe, wertText: wt, label: kachelName, ausgewaehlt: S.f,
       onOpen: oeffne,

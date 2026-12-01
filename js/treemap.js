@@ -117,7 +117,7 @@ export function renderTreemap(container, knoten, opts) {
     el("rect", { x, y, width: w, height: h, rx: Math.min(6, w / 4, h / 4), class: "tm-flaeche" }, g);
     // feine Unterteilung (zweite Ebene)
     const enkel = k.kinder.length > 1 ? gefaltet(k) : [];
-    if (enkel.length > 1 && w > 40 && h > 40) {
+    if (enkel.length > 1 && w > 90 && h > 70) {
       const sub = squarify(enkel, x, y, w, h);
       for (const s of sub) {
         if (s.w < 3 || s.h < 3) continue;
@@ -132,7 +132,7 @@ export function renderTreemap(container, knoten, opts) {
     const start = w > 220 && h > 110 ? 15 : w > 110 && h > 60 ? 13.5 : 12;
     let px = start, zeilen = [];
     if (innen > 30 && h > 22) {
-      for (const groesse of [start, 12, 11].filter((v, i, a) => v <= start && a.indexOf(v) === i)) {
+      for (const groesse of [start, 12, 11, 10].filter((v, i, a) => v <= start && a.indexOf(v) === i)) {
         px = groesse;
         if (h < px * 2 + 10) continue;
         const maxZ = Math.max(1, Math.min(3, Math.floor((h - 2 * pad - px * 1.3) / (px * 1.25))));
@@ -157,6 +157,23 @@ export function renderTreemap(container, knoten, opts) {
         ts.textContent = wert;
       }
       if (!t.childNodes.length) t.remove();
+    } else if (w >= 16 && h >= 70) {
+      // schmale, hohe Kachel: Beschriftung senkrecht
+      const pxs = Math.min(12, w - 6);
+      let txt = name;
+      const verfuegbar = h - 12;
+      if (textBreite(txt, pxs, 600) > verfuegbar) {
+        const worte = name.split(" ");
+        while (worte.length > 1 && textBreite(worte.join(" ") + " …", pxs, 600) > verfuegbar) worte.pop();
+        txt = worte.join(" ").replace(/[,;:]$/, "") + (worte.length < name.split(" ").length ? " …" : "");
+      }
+      if (textBreite(txt, pxs, 600) > verfuegbar) txt = opts.wertText(k); // sonst wenigstens der Betrag
+      if (textBreite(txt, pxs, 600) <= verfuegbar) {
+        const cx = x + w / 2 + pxs * 0.35, cy = y + h - 6;
+        const t = el("text", { x: cx, y: cy, class: "tm-label", transform: `rotate(-90 ${cx} ${cy})`, "font-weight": 600 }, g);
+        t.style.fontSize = pxs + "px";
+        t.textContent = txt;
+      }
     }
     const open = () => opts.onOpen(k);
     g.addEventListener("click", open);

@@ -138,21 +138,29 @@ export function buildTree(ds, sicht, ea, pl) {
  * Kinder für die Kachelansicht: große Posten einzeln, der lange Schwanz kleiner Posten
  * wird zu „Übrige (n Posten)“ zusammengefasst. Das Ergebnis wird am Knoten gemerkt.
  */
-export function gefaltet(n, { max = 30, anteil = 0.004 } = {}) {
-  if (n._gefaltet) return n._gefaltet;
+// Wie stark kleine Posten zusammengefasst werden; die App setzt das passend zur Bildschirmgröße.
+let FALTUNG = { max: 30, anteil: 0.004 };
+export function setzeFaltung(f) { FALTUNG = { ...FALTUNG, ...f }; }
+
+/**
+ * Kinder für die Kachelansicht: große Posten einzeln, kleine werden zu „Übrige (n Posten)“
+ * zusammengefasst. Antippen von „Übrige“ zeigt diese Posten dann groß.
+ */
+export function gefaltet(n, f = FALTUNG) {
+  const key = `${f.max}|${f.anteil}`;
+  if (n._gefaltet && n._gefaltetKey === key) return n._gefaltet;
+  n._gefaltetKey = key;
   const pos = n.kinder.filter((k) => k.flaeche > 0);
-  if (pos.length <= max + 3) return (n._gefaltet = pos);
-  const grenze = n.flaeche * anteil;
-  const zeigen = [];
+  const grenze = n.flaeche * f.anteil;
   let i = 0;
-  for (; i < pos.length && zeigen.length < max && pos[i].flaeche >= grenze; i++) zeigen.push(pos[i]);
+  while (i < pos.length && i < f.max && pos[i].flaeche >= grenze) i++;
+  if (pos.length - i < 2) return (n._gefaltet = pos); // ein einzelner Rest lohnt keine Sammelkachel
+  const zeigen = pos.slice(0, i);
   const rest = pos.slice(i);
-  if (rest.length) {
-    const r = { id: `rest:${n.id}`, code: "", name: `Übrige (${rest.length} Posten)`, kinder: rest, eltern: n, ebene: n.ebene + 1, art: "rest", synthetisch: true };
-    r.wert = rest.reduce((s, k) => s + k.wert, 0);
-    r.flaeche = rest.reduce((s, k) => s + k.flaeche, 0);
-    zeigen.push(r);
-  }
+  const r = { id: `rest:${n.id}`, code: "", name: `Übrige (${rest.length} Posten)`, kinder: rest, eltern: n, ebene: n.ebene + 1, art: "rest", synthetisch: true };
+  r.wert = rest.reduce((s, k) => s + k.wert, 0);
+  r.flaeche = rest.reduce((s, k) => s + k.flaeche, 0);
+  zeigen.push(r);
   return (n._gefaltet = zeigen);
 }
 
