@@ -129,8 +129,9 @@ export function renderTreemap(container, knoten, opts) {
     el("rect", { x, y, width: w, height: h, rx: Math.min(6, w / 4, h / 4), class: "tm-flaeche" }, g);
     // feine Unterteilung (zweite Ebene)
     const enkel = k.kinder.length > 1 ? gefaltet(k) : [];
+    let sub = [];
     if (enkel.length > 1 && w > 90 && h > 70) {
-      const sub = squarify(enkel, x, y, w, h);
+      sub = squarify(enkel, x, y, w, h);
       for (const s of sub) {
         if (s.w < 3 || s.h < 3) continue;
         el("rect", { x: s.x + 0.5, y: s.y + 0.5, width: Math.max(0, s.w - 1), height: Math.max(0, s.h - 1), class: "tm-sub" }, g);
@@ -144,7 +145,7 @@ export function renderTreemap(container, knoten, opts) {
     const start = w > 220 && h > 110 ? 15 : w > 110 && h > 60 ? 13.5 : 12;
     let px = start, zeilen = [];
     if (innen > 30 && h > 22) {
-      for (const groesse of [start, 12, 11, 10].filter((v, i, a) => v <= start && a.indexOf(v) === i)) {
+      for (const groesse of [start, 12, 11, 10, 9].filter((v, i, a) => v <= start && a.indexOf(v) === i)) {
         px = groesse;
         if (h < px * 2 + 10) continue;
         const maxZ = Math.max(1, Math.min(3, Math.floor((h - 2 * pad - px * 1.3) / (px * 1.25))));
@@ -169,6 +170,30 @@ export function renderTreemap(container, knoten, opts) {
         ts.textContent = wert;
       }
       if (!t.childNodes.length) t.remove();
+      // Unterfelder in kleiner Schrift beschriften, wo Platz ist (nicht unter der Hauptbeschriftung)
+      if (sub.length && opts.unterLabel !== false) {
+        let box = null;
+        try { if (t.isConnected) { const b = t.getBBox(); box = { x2: b.x + b.width + 6, y2: b.y + b.height + 4 }; } } catch { /* ohne Maß */ }
+        if (!box && t.isConnected === false) box = null;
+        for (const sf of sub) {
+          // liegt das Unterfeld unter der Hauptbeschriftung, beginnt die kleine Schrift darunter
+          const versatz = box && sf.x < box.x2 && sf.y < box.y2 ? Math.max(0, box.y2 - sf.y + 2) : 0;
+          const sw = sf.w - 8, sh = sf.h - 6 - versatz;
+          if (sw < 56 || sh < 26 || sf.d.synthetisch) continue;
+          const fs = sf.w > 140 && sf.h > 60 ? 11 : 10;
+          const zl = umbrechen(opts.label ? opts.label(sf.d) : sf.d.name, sw, fs, Math.max(1, Math.min(3, Math.floor((sh - fs * 1.2) / (fs * 1.2)))), 500);
+          if (!zl.length) continue;
+          const st = el("text", { x: sf.x + 5, y: sf.y + versatz + 4 + fs, class: "tm-unter" }, g);
+          st.style.fontSize = fs + "px";
+          zl.forEach((z, i) => { const ts = el("tspan", { x: sf.x + 5, dy: i ? fs * 1.15 : 0 }, st); ts.textContent = z; });
+          const wtxt = opts.wertText(sf.d);
+          if (sh >= fs * 1.2 * (zl.length + 1) && textBreite(wtxt, fs - 1) <= sw) {
+            const ts = el("tspan", { x: sf.x + 5, dy: fs * 1.2, class: "tm-unter-wert" }, st);
+            ts.style.fontSize = fs - 1 + "px";
+            ts.textContent = wtxt;
+          }
+        }
+      }
     } else if (w >= 16 && h >= 70) {
       // schmale, hohe Kachel: Beschriftung senkrecht
       const pxs = Math.min(12, w - 6);

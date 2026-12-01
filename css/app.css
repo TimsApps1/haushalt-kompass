@@ -226,6 +226,9 @@ h1, h2, h3 { overflow-wrap: anywhere; }
 .tm-sub { fill: none; stroke: var(--tile-line); stroke-width: 1; pointer-events: none; }
 .tm-label { fill: var(--tile-ink); pointer-events: none; paint-order: stroke; stroke: var(--tf, var(--tile)); stroke-width: 4px; stroke-linejoin: round; }
 .tm-wert { font-weight: 400; opacity: .92; }
+.tm-unter { fill: var(--tile-ink); fill-opacity: .82; pointer-events: none; paint-order: stroke; stroke: var(--tf, var(--tile)); stroke-width: 3px; stroke-linejoin: round; font-weight: 500; }
+.tm-unter-wert { fill-opacity: .7; font-weight: 400; }
+.tm-rest .tm-unter { fill: var(--rest-ink); }
 .tm-kachel { cursor: pointer; outline: none; }
 .tm-kachel:hover .tm-flaeche, .tm-kachel:focus-visible .tm-flaeche, .tm-kachel:hover .tm-label { filter: brightness(1.13); }
 .tm-kachel:focus-visible .tm-flaeche, .tm-gewaehlt .tm-flaeche { stroke: var(--ink); stroke-width: 3px; }
