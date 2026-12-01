@@ -107,11 +107,23 @@ export function renderTreemap(container, knoten, opts) {
     return svg;
   }
   const rects = squarify(kinder, 0, 0, W, H);
+  // Vier Töne so verteilen, dass Nachbarn (gemeinsame Kante) verschieden sind
+  const benachbart = (a, b) => {
+    const ueberY = Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y);
+    const ueberX = Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x);
+    return ((Math.abs(a.x + a.w - b.x) < 1 || Math.abs(b.x + b.w - a.x) < 1) && ueberY > 1) ||
+      ((Math.abs(a.y + a.h - b.y) < 1 || Math.abs(b.y + b.h - a.y) < 1) && ueberX > 1);
+  };
+  rects.forEach((r, i) => {
+    const belegt = new Set(rects.slice(0, i).filter((q) => benachbart(q, r)).map((q) => q.ton));
+    r.ton = [0, 1, 2, 3].find((t) => !belegt.has(t)) ?? i % 4;
+  });
   for (const r of rects) {
     const k = r.d;
     const x = r.x + GAP / 2, y = r.y + GAP / 2, w = Math.max(0, r.w - GAP), h = Math.max(0, r.h - GAP);
     if (w < 1 || h < 1) continue;
     const g = el("g", { class: "tm-kachel" + (k.synthetisch ? " tm-rest" : "") + (k.kinder.length ? " tm-offen" : ""), role: "listitem", tabindex: 0 }, svg);
+    if (!k.synthetisch) g.style.setProperty("--tf", `var(--ton-${r.ton})`);
     g.setAttribute("aria-label", `${opts.label ? opts.label(k) : k.name}: ${opts.wertText(k)}${k.kinder.length ? ", hat Unterpunkte" : ""}`);
     if (opts.ausgewaehlt && k.id === opts.ausgewaehlt) g.classList.add("tm-gewaehlt");
     el("rect", { x, y, width: w, height: h, rx: Math.min(6, w / 4, h / 4), class: "tm-flaeche" }, g);

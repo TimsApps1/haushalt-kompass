@@ -1,6 +1,6 @@
 // Service Worker: App-Dateien offline verfügbar, Daten nach dem ersten Abruf aus dem Zwischenspeicher.
 // Bei jeder Änderung an App-Dateien CACHE_VERSION erhöhen.
-const CACHE_VERSION = "v5";
+const CACHE_VERSION = "v6";
 const CACHE = "hk-" + CACHE_VERSION;
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./css/app.css", "./js/app.js", "./js/data.js", "./js/format.js", "./js/treemap.js",
   "./js/charts.js", "./js/share.js", "./js/settings.js", "./js/ai.js", "./js/update.js", "./icons/icon.svg", "./icons/icon-192.png", "./data/haushalte.json", "./data/plaene.json"];

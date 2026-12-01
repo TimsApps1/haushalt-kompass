@@ -16,6 +16,8 @@
   --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
   --tile: #2f6fc4; --tile-hover: #3c7fd8; --tile-ink: #ffffff; --tile-line: rgba(255, 255, 255, 0.38);
   --tile-e: #c4561c; --tile-e-hover: #d6672b;
+  --ton-0: #2f6fc4; --ton-1: #4a58c0; --ton-2: #1d7590; --ton-3: #3d5f97;
+  --ton-e0: #b45318; --ton-e1: #9c4419; --ton-e2: #8e5a28; --ton-e3: #b3402a;
   --rest: #d7dce4; --rest-ink: #14181f;
   --bar: #2f6fc4;
   --b1: #1b4a93; --b2: #2f6fc4; --b3: #5b93dc; --b4: #94bbec; --b5: #c6daf5;
@@ -59,6 +61,7 @@
   --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
   --tile: #2f6fc4; --tile-hover: #2f6fc4; --tile-ink: #ffffff; --tile-line: rgba(255, 255, 255, 0.38);
   --tile-e: #c4561c; --rest: #d7dce4; --rest-ink: #14181f; --bar: #2f6fc4;
+  --ton-0: #2f6fc4; --ton-1: #4a58c0; --ton-2: #1d7590; --ton-3: #3d5f97;
   background: #fff; color: #14181f;
 }
 
@@ -219,25 +222,19 @@ h1, h2, h3 { overflow-wrap: anywhere; }
 
 /* Kacheln */
 .treemap { display: block; width: 100%; height: auto; touch-action: manipulation; }
-.tm-flaeche { fill: var(--tile); transition: filter .12s; }
+.tm-flaeche { fill: var(--tf, var(--tile)); transition: filter .12s; }
 .tm-sub { fill: none; stroke: var(--tile-line); stroke-width: 1; pointer-events: none; }
-.tm-label { fill: var(--tile-ink); pointer-events: none; paint-order: stroke; stroke: var(--tile); stroke-width: 4px; stroke-linejoin: round; }
-.tm-kachel:hover .tm-label, .tm-kachel:focus-visible .tm-label { stroke: var(--tile-hover); }
-.ea-E .tm-label { stroke: var(--tile-e); }
-.ea-E .tm-kachel:hover .tm-label { stroke: var(--tile-e-hover); }
-.tm-rest .tm-label, .ea-E .tm-rest .tm-label { stroke: var(--rest); }
+.tm-label { fill: var(--tile-ink); pointer-events: none; paint-order: stroke; stroke: var(--tf, var(--tile)); stroke-width: 4px; stroke-linejoin: round; }
 .tm-wert { font-weight: 400; opacity: .92; }
 .tm-kachel { cursor: pointer; outline: none; }
-.tm-kachel:hover .tm-flaeche, .tm-kachel:focus-visible .tm-flaeche { fill: var(--tile-hover); }
+.tm-kachel:hover .tm-flaeche, .tm-kachel:focus-visible .tm-flaeche, .tm-kachel:hover .tm-label { filter: brightness(1.13); }
 .tm-kachel:focus-visible .tm-flaeche, .tm-gewaehlt .tm-flaeche { stroke: var(--ink); stroke-width: 3px; }
-.tm-rest .tm-flaeche { fill: var(--rest); }
-.tm-rest:hover .tm-flaeche { fill: var(--rest); filter: brightness(.96); }
+.ea-E { --ton-0: var(--ton-e0); --ton-1: var(--ton-e1); --ton-2: var(--ton-e2); --ton-3: var(--ton-e3); }
+.ea-E .rang-balken { background: var(--o2); }
+.tm-rest { --tf: var(--rest); }
+.tm-rest:hover .tm-flaeche { filter: brightness(.96); }
 .tm-rest .tm-sub { stroke: rgba(0, 0, 0, .08); }
 .tm-rest .tm-label { fill: var(--rest-ink); }
-.ea-E .tm-flaeche { fill: var(--tile-e); }
-.ea-E .tm-kachel:hover .tm-flaeche { fill: var(--tile-e-hover); }
-.ea-E .tm-rest .tm-flaeche { fill: var(--rest); }
-.ea-E .rang-balken { background: var(--o2); }
 .tm-leer { fill: var(--ink-2); font-size: 14px; }
 
 /* Liste */
